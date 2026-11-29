@@ -136,4 +136,4 @@ Con este módulo, cada pago confirmado de un evento sale como **factura electró
 
 
 ## Súper usuario
-El súper usuario de Tukán entra por el login normal del programa (también en la app de iPhone) escribiendo su correo, su clave y su código de 2 pasos del Panel Tukán. La clave y el código se revisan en el Panel Tukán; el programa no los guarda.
+El panel del súper usuario tiene el mismo diseño gráfico que el resto: menú a la izquierda con emojis (☰ en el celular) y botones grandes «Ir a» en el Inicio. El súper usuario de Tukán entra por el login normal del programa (también en la app de iPhone) escribiendo su correo, su clave y su código de 2 pasos del Panel Tukán. La clave y el código se revisan en el Panel Tukán; el programa no los guarda.
