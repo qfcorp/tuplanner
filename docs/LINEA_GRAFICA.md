@@ -69,3 +69,7 @@ oscuro para que el texto blanco llegue a 4,5:1: da 4,7:1). Antes rosa antiguo `#
   confirmación llevan `data-sin-ocupado`).
 - **Contraste AA**: el puente oscurece dos colores del kit que no llegaban a 4,5:1 (texto gris sobre el fondo gris y blanco
   sobre el botón verde de WhatsApp). Cuando el kit lo corrija para todos, esas dos líneas del puente se quitan.
+
+## Panel del súper usuario (29 nov 2026)
+`app/vistas/_admin.php` usa el mismo kit que el resto: barra del color del programa, menú lateral azul noche con secciones y emoji (☰ en celular)
+y, en el Inicio, botones grandes «Ir a» (`public/assets/tukan-super.css`, igual en todos los programas). No hay menú de texto en una fila arriba.

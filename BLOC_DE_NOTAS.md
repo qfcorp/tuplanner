@@ -1,6 +1,12 @@
 # Bloc de notas — TuPlanner (wedding planners y organizadores de eventos · marca Tukán)
 
-Última actualización: 25 de noviembre de 2026
+Última actualización: 29 de noviembre de 2026
+
+## 29 nov 2026 — Panel del SUPERADMINISTRADOR con el kit gráfico común (menú lateral con emojis, ya no en una fila arriba)
+- Antes: `app/vistas/_admin.php` tenía el diseño viejo (barra con el menú de texto en una fila: Resumen · Negocios · Nueva demo · Planes y precios · Preguntas IA). Ahora usa el kit: barra de color del programa (Tk · Panel Tukán · usuario · Salir), menú lateral azul noche con secciones y emoji (en celular, botón ☰) y el Inicio (`admin.php`) con botones grandes «Ir a» (Negocios, Pedidos de demo, Nueva demo, Planes y precios, Preguntas IA).
+- Archivos: `app/vistas/_admin.php`, `app/vistas/admin.php`, nuevo `public/assets/tukan-super.css` (botones del Inicio y puente de pantallas viejas; no toca el kit `tukan-ui.css/js`, que sigue idéntico).
+- iPhone: el menú y los botones no muestran «Planes y precios». La pantalla de entrada del súper usuario no cambia. Panel de usuarios normales, portal público, PDF y correos: sin cambios.
+- Pruebas: capturas a 390 px y 1280 px de Resumen, Negocios, Planes y Nueva demo sin desplazamiento lateral; todos los enlaces del menú dan 200; pruebas de lógica 3077 OK (1 falla que ya existía: «Completo, y los 6 meses se suman…», de fechas) y pruebas de pantallas.
 
 ## 25 nov 2026 — Súper usuario: entra por el login normal con su clave y código de 2 pasos del Panel Tukán (también en la app de iPhone)
 - Antes: solo entraba con el botón «Entrar» del Panel Tukán Central; en el login normal (el de la app de iPhone) decía «El correo o la contraseña no coinciden».
