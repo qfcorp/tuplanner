@@ -99,7 +99,7 @@ $nombreRol = fn(string $r): string => $r === 'admin' ? Usuarios::OPCION_ADMIN : 
                 <div class="opciones">
                     <?php foreach (Usuarios::ROLES_ASIGNABLES as $r): ?>
                         <label class="opcion"><input type="radio" name="rol" value="<?= $r ?>" <?= $form['rol'] === $r && $rolDisponible($r) ? 'checked' : '' ?> <?= $rolDisponible($r) ? '' : 'disabled' ?>>
-                            <span><strong><?= e($nombreRol($r)) ?></strong><small><?= e(Usuarios::ROLES_AYUDA[$r]) ?><?= $r === 'admin' ? ' Llevas ' . (int) $admins . ' de ' . Usuarios::MAX_ADMINS . '.' : '' ?></small></span></label>
+                            <span><strong><?= e($nombreRol($r)) ?></strong><small><?= e(en_app_ios() ? (string) preg_replace(['/, los usuarios, el plan y el dinero\. No cuenta en el límite de usuarios del plan\./u', '/, los usuarios y el plan\./u'], [', los usuarios y el dinero.', ' y los usuarios.'], Usuarios::ROLES_AYUDA[$r]) /* iPhone (Apple 3.1.1): sin «el plan» */ : Usuarios::ROLES_AYUDA[$r]) ?><?= $r === 'admin' ? ' Llevas ' . (int) $admins . ' de ' . Usuarios::MAX_ADMINS . '.' : '' ?></small></span></label>
                     <?php endforeach; ?>
                 </div>
             </fieldset>

@@ -30,7 +30,8 @@ get "r=login" > /dev/null
 no_contiene "Navegador normal: sin la marca tukan-ios" "$TMP/pag.html" "tukan-ios"
 iphone; get "r=login" > /dev/null
 contiene "Con TukanIOS en el navegador: <body> con la clase tukan-ios" "$TMP/pag.html" "tukan-ios"
-contiene "… la pantalla de entrar sigue igual" "$TMP/pag.html" "Solicitar demo"
+no_contiene "… Entrar sin «Solicitar demo» (29 nov 2026: la app no pide demos)" "$TMP/pag.html" "Solicitar demo"
+contiene "… texto neutro para quien no tiene cuenta" "$TMP/pag.html" "Pídesela al dueño"
 web; rm -f "$JAR"
 get "r=login&app=ios" > /dev/null
 contiene "?app=ios deja la cookie canal=ios" "$JAR" "canal"
@@ -53,9 +54,9 @@ no_contiene "Web: sin la marca tukan-ios" "$TMP/pag.html" "tukan-ios"
 iphone
 check "iPhone: Mi plan abre" "200" "$(get "r=planes")"
 contiene "iPhone: <body> con tukan-ios" "$TMP/pag.html" "tukan-ios"
-contiene "iPhone: muestra el plan" "$TMP/pag.html" "Plan <strong>Básico</strong>"
-contiene "iPhone: muestra hasta cuándo está activo" "$TMP/pag.html" "Pagado hasta el"
-contiene "iPhone: puede elegir los módulos incluidos en su plan (no cuesta más)" "$TMP/pag.html" "Elegir este módulo"
+contiene "iPhone: muestra el plan (Mi plan neutro, mi_plan_ios.php)" "$TMP/pag.html" "Tu plan: <strong>Básico</strong>"
+contiene "iPhone: muestra hasta cuándo está activo" "$TMP/pag.html" "activo hasta el"
+no_contiene "iPhone: Mi plan solo informa (sin botones, igual que TuGym)" "$TMP/pag.html" "Elegir este módulo"
 sin_venta "iPhone Mi plan"
 no_contiene "iPhone: sin el precio de su plan" "$TMP/pag.html" 'class="mp-precio"'
 no_contiene "iPhone: sin «Cuánto pagas»" "$TMP/pag.html" "Cuánto pagas"
@@ -86,7 +87,7 @@ check "Pasarse al Completo: el plan no cambia" "esencial" "$(sql "SELECT plan_co
 
 echo "4. Módulo que no está en el plan"
 check "iPhone: abre Invitados (apagado)" "403" "$(get "r=invitados")"
-contiene "… dice que no está en su plan" "$TMP/pag.html" "Este módulo no está en tu plan"
+contiene "… dice que no está activo (sin «plan»)" "$TMP/pag.html" "Este módulo no está activo en esta cuenta"
 sin_venta "iPhone módulo apagado"
 web; get "r=invitados" > /dev/null
 contiene "Web: sí ofrece Pedir cotización" "$TMP/pag.html" "Pedir cotización"
@@ -105,13 +106,13 @@ sql "UPDATE negocios SET activo_hasta=CURRENT_DATE + 3 WHERE id=$NID" > /dev/nul
 get "r=inicio" > /dev/null
 contiene "Web: Renovar" "$TMP/pag.html" ">Renovar<"
 iphone; get "r=inicio" > /dev/null
-contiene "iPhone: avisa cuándo vence (información neutra)" "$TMP/pag.html" "Tu plan vence en 3 días"
+contiene "iPhone: avisa cuándo vence (información neutra, sin «plan»)" "$TMP/pag.html" "Tu acceso vence en 3 días"
 no_contiene "… sin Renovar" "$TMP/pag.html" ">Renovar<"
 
 echo "7. Demo terminada, plan vencido y cuenta pausada en el iPhone"
 sql "UPDATE negocios SET estado='prueba', prueba_hasta=CURRENT_DATE - 1 WHERE id=$NID" > /dev/null
 get "r=prueba_terminada" > /dev/null
-contiene "Demo terminada (texto neutro)" "$TMP/pag.html" "Tu demo terminó"
+contiene "Demo terminada (texto neutro, sin «demo»)" "$TMP/pag.html" "Tu acceso terminó"
 contiene "… sus datos están guardados" "$TMP/pag.html" "Todo está guardado"
 sin_venta "iPhone demo terminada"
 sql "UPDATE negocios SET estado='activo', activo_hasta=CURRENT_DATE - 40 WHERE id=$NID" > /dev/null
@@ -131,8 +132,10 @@ sql "UPDATE negocios SET estado='activo', activo_hasta=CURRENT_DATE + 30 WHERE i
 
 echo "8. Pedir demo (registro) en el iPhone: el formulario sí, el WhatsApp de ventas no"
 rm -f "$JAR"; iphone
-check "iPhone: Solicitar demo abre" "200" "$(get "r=registro")"
-contiene "… con el formulario" "$TMP/pag.html" 'id="form-demo"'
+R=$(curl -s -b "$JAR" -c "$JAR" -o /dev/null -w '%{http_code} %{redirect_url}' "$BASE/?r=registro")
+check "iPhone: Solicitar demo lleva a Entrar (29 nov 2026: la app no pide demos)" "302 $BASE/?r=login" "$R"
+get "r=login" > /dev/null
+no_contiene "… sin el formulario de la demo" "$TMP/pag.html" 'id="form-demo"'
 sin_venta "iPhone registro"
 web; get "r=registro" > /dev/null
 contiene "Web: Pedir demo por WhatsApp" "$TMP/pag.html" "wa.me/"

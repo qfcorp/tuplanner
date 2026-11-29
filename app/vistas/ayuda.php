@@ -26,10 +26,15 @@ $waAyuda = 'https://wa.me/593983662181?text=' . rawurlencode('Hola, necesito ayu
     <section class="bloque tk-tarjeta ia-respuesta" aria-labelledby="ia-t-respuesta" aria-live="polite">
         <h2 id="ia-t-respuesta">Respuesta</h2>
         <div class="ia-texto"><?= Ia::html((string) $respuesta['respuesta']) ?></div>
+        <?php if (en_app_ios()): /* iPhone (Apple 3.1.1): sin el WhatsApp de Tukán (es el de ventas) */ ?>
+        <p class="ia-pie">¿Le sirvió? Si no, escríbanos a <a href="mailto:info@tukansoftware.com">info@tukansoftware.com</a>.</p>
+        <?php else: ?>
         <p class="ia-pie">¿Le sirvió? Si no, <a href="<?= e($waAyuda) ?>" target="_blank" rel="noopener">escríbanos por WhatsApp 098 366 2181</a>.</p>
+        <?php endif; ?>
     </section>
 <?php endif; ?>
 
+<?php if (!en_app_ios()): /* iPhone: sin los PDF (traen precios de Tukán) */ ?>
 <section class="bloque tk-tarjeta" id="ayuda-descargas" aria-labelledby="t-descargas">
     <h2 id="t-descargas">Manual y primeros pasos</h2>
     <p class="suave" style="margin:0 0 8px">Descárguelos para leerlos con calma o imprimirlos.</p>
@@ -38,12 +43,13 @@ $waAyuda = 'https://wa.me/593983662181?text=' . rawurlencode('Hola, necesito ayu
         <a data-ico="descargar" class="boton tk-boton boton-claro secundario boton-chico chico" href="/primeros_pasos.pdf" download="TuPlanner_Primeros_Pasos.pdf">Descargar primeros pasos</a>
     </div>
 </section>
+<?php endif; ?>
 
 <section class="bloque tk-tarjeta ia-consejos">
     <h2>Para preguntar mejor</h2>
     <ul>
         <li>Diga qué quiere hacer: «¿Cómo envío la cotización por WhatsApp?», «¿Cómo separo una fecha?».</li>
         <li>Una pregunta a la vez.</li>
-        <li>¿Algo urgente o que no funciona? <a href="<?= e($waAyuda) ?>" target="_blank" rel="noopener">Escríbanos por WhatsApp 098 366 2181</a>.</li>
+        <li>¿Algo urgente o que no funciona? <?php if (en_app_ios()): ?>Escríbanos a <a href="mailto:info@tukansoftware.com">info@tukansoftware.com</a><?php else: ?><a href="<?= e($waAyuda) ?>" target="_blank" rel="noopener">Escríbanos por WhatsApp 098 366 2181</a><?php endif; ?>.</li>
     </ul>
 </section>

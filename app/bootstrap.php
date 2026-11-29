@@ -99,6 +99,11 @@ function en_app_tienda(): bool
 
 /** Mensaje neutro cuando desde la app de iPhone llega una acción de pago, cancelación o cambio de plan. */
 const NO_EN_APP_IOS = 'Esta acción no está disponible en la app.';
+/** (29 nov 2026, igual que TuGym) Ayuda en el iPhone: si la respuesta (o la pregunta) habla de precios, planes, demo o cómo pagar/contratar Tukán, va la neutra. */
+const AYUDA_VENTA_IOS = '/\$\s?\d|\bUSD\b|d[oó]lares|precios? (del|de los|de tu) (plan|m[oó]dulo)|\bplanes\b|plan (B[aá]sico|Completo|Esencial)|Mi plan|contrat\w* (el|tu|su|un) plan|cotiz\w* (el|tu|su) plan|suscrip|recarg|renov\w* (el|tu|su) plan|'
+    . 'Plux|Payphone|Google Play|pagos\.tukanec|wa\.me|366 ?2181|\bdemo\b|grat[i]s|transferencia a Tuk|pag\w* (a|con) Tuk|TuFactura/iu';
+const AYUDA_PREGUNTA_PLAN_IOS = '/\bplan(es)?\b|suscrip|\bdemo\b|cu[aá]nto (cuesta|vale)|precio (de|del) (tuplanner|programa|sistema)|comprar/iu';
+const AYUDA_NEUTRA_IOS = 'Esa información no está disponible en la app. Pregúntenos cómo hacer algo en TuPlanner: eventos, cotizaciones, contratos, cobros y más.';
 
 /**
  * Cobro del software con Google Play dentro de la app: APAGADO en la versión 1.0.0 (la app es solo para entrar con la cuenta que da Tukán).

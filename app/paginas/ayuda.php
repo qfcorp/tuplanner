@@ -23,6 +23,10 @@ if (es_post()) {
         $error = 'Hizo muchas preguntas seguidas. Espere un minuto y vuelva a preguntar.';
     } else {
         $respuesta = ia()->ayuda($nid, $pregunta);
+        // App de iPhone (regla 3.1.1 de Apple, 29 nov 2026): la Ayuda no contesta con precios, planes, demo ni cómo pagar o contratar Tukán
+        if (en_app_ios() && is_array($respuesta) && (preg_match(AYUDA_VENTA_IOS, (string) ($respuesta['respuesta'] ?? '')) || preg_match(AYUDA_PREGUNTA_PLAN_IOS, $pregunta))) {
+            $respuesta['respuesta'] = AYUDA_NEUTRA_IOS;
+        }
     }
     $_SESSION['ayuda_marcas'] = $marcas;
 }

@@ -33,7 +33,7 @@ $coordinador = $u['rol'] === 'coordinador';
     <div class="tk-tira"><span>💳 <?= $cifras['comprobantes'] ?> <?= $cifras['comprobantes'] === 1 ? 'comprobante de pago subido por un cliente espera' : 'comprobantes de pago subidos por clientes esperan' ?> tu revisión.</span>
         <a class="tk-boton chico" href="<?= e(url('cobros')) ?>">Ver ahora</a></div>
 <?php endif; ?>
-<?php if (($u['estado'] ?? '') === 'prueba'): /* (10 nov 2026) tarjeta de la demo: hasta cuándo dura y dónde bajar el manual y los primeros pasos */ ?>
+<?php if (($u['estado'] ?? '') === 'prueba' && !en_app_ios()): /* (29 nov 2026) iPhone: sin la tarjeta de la demo ni los PDF (traen precios). (10 nov 2026) tarjeta de la demo: hasta cuándo dura y dónde bajar el manual y los primeros pasos */ ?>
     <section class="tk-tira" id="tarjeta-demo" aria-label="Tu demo">
         <span>📘 <strong>Tu demo dura hasta el <?= e(!empty($u['prueba_hasta']) ? (new DateTimeImmutable($u['prueba_hasta']))->format('d/m') : '—') ?>.</strong> Descarga el manual y la guía de primeros pasos.</span>
         <div class="tk-acciones">
