@@ -17,6 +17,10 @@ if ($enApp) {
     if ($estadoCuenta === 'vencido') $texto = "Tu plan estuvo activo hasta el $hasta.";
     if ($estadoCuenta === 'cancelado') $texto = 'Esta cuenta ya no está activa.';
 }
+if (en_app_ios() && $estadoCuenta === 'prueba_vencida') {   // (29 nov 2026) iPhone: sin «demo» ni «demostración» (igual que TuGym)
+    $titulo = 'Tu acceso terminó';
+    $texto = 'El acceso de esta cuenta terminó. Tus datos están guardados.';
+}
 if ($pausada) {   // Anexo A: cuenta pausada por Tukán, con el motivo (genérico en revisión y uso indebido) y el WhatsApp de Tukán
     $texto = \TuPlanner\Papelera::textoPausa($u['pausa_tipo'] ?? null, $u['pausa_motivo'] ?? null);
     if (en_app_ios()) $texto = 'Esta cuenta está pausada temporalmente.';   // iPhone: sin decir dónde escribir ni pagar

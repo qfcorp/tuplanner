@@ -1,14 +1,15 @@
+<?php $ios = en_app_ios();   // app de iPhone (regla 3.1.1 de Apple, 29 nov 2026): sin pagos del plan ni el WhatsApp de ventas ?>
 <article class="bloque legal">
 <h1>Política de privacidad de TuPlanner</h1>
 <p><small>Última actualización: 28 de octubre de 2026</small></p>
 
-<p>TuPlanner es un sistema de tareas, presupuestos, cotizaciones, contratos, cobros e invitados para wedding planners y organizadores de eventos, hecho por <b>Tukán Software</b> (QF Producciones, Ecuador). Esta política explica qué datos guarda TuPlanner, para qué y cómo puedes pedir que se borren. Se aplica a la página <b>tuplanner.tukanec.com</b> y a la app <b>TuPlanner</b> para Android (Google Play), que abre esa misma página.</p>
+<p>TuPlanner es un sistema de tareas, presupuestos, cotizaciones, contratos, cobros e invitados para wedding planners y organizadores de eventos, hecho por <b>Tukán Software</b> (QF Producciones, Ecuador). Esta política explica qué datos guarda TuPlanner, para qué y cómo puedes pedir que se borren. Se aplica a la página <b>tuplanner.tukanec.com</b><?= $ios ? ', a la app <b>TuPlanner</b> para Android y a la app de iPhone, que abren esa misma página.' : ' y a la app <b>TuPlanner</b> para Android (Google Play), que abre esa misma página.' ?></p>
 
 <h2>Quién es el responsable</h2>
 <ul>
 <li><b>Cada negocio</b> (organizador o agencia de eventos) es el responsable de los datos de sus clientes, invitados y personal. TuPlanner los guarda por cuenta del negocio.</li>
-<li><b>Tukán Software</b> es responsable de los datos de la cuenta del negocio (dueño, plan y pagos del plan).</li>
-<li>Contacto: <a href="mailto:info@tukansoftware.com">info@tukansoftware.com</a> · WhatsApp 098 366 2181.</li>
+<li><b>Tukán Software</b> es responsable de los datos de la cuenta del negocio <?= $ios ? '(dueño y datos de la cuenta).' : '(dueño, plan y pagos del plan).' ?></li>
+<li>Contacto: <a href="mailto:info@tukansoftware.com">info@tukansoftware.com</a><?= $ios ? '' : ' · WhatsApp 098 366 2181' ?>.</li>
 </ul>
 
 <h2>Qué datos guardamos</h2>
@@ -27,7 +28,7 @@
 <h2>Para qué los usamos</h2>
 <ul>
 <li>Para que el negocio pueda organizar sus fechas, cotizar, firmar contratos, cobrar, coordinar el día del evento y controlar el ingreso de invitados.</li>
-<li>Para cobrar y renovar el plan de TuPlanner.</li>
+<?php if (!$ios): ?><li>Para cobrar y renovar el plan de TuPlanner.</li><?php endif; ?>
 <li>No vendemos datos, no mostramos publicidad y no usamos los datos para otra cosa.</li>
 </ul>
 

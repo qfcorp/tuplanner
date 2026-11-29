@@ -2,6 +2,19 @@
 
 Última actualización: 29 de noviembre de 2026
 
+## 29 nov 2026 — App de iPhone: sin plan, demo ni precios de Tukán (revisión estricta, igual que TuGym y TuCondominio)
+- Regla 3.1.1 de Apple y del dueño: dentro de la app de iPhone (`en_app_ios()`) NO se ve nada de planes, precios de Tukán, demo, periodo de
+  prueba ni enlaces para pedir demo o comprar. Lo que el negocio cobra a sus clientes (cotizaciones, plan de pagos del evento) sí se ve.
+- Arriba solo «TuPlanner» (sin «Plan …»); tira de la demo «Tu acceso termina en N días» sin botón; «Tu acceso vence/venció» en vez de «Tu plan»;
+  «Borrar mi cuenta» en el menú (privacidad#borrar-cuenta); privacidad sin pagos del plan ni WhatsApp de ventas.
+- Entrar sin «Solicitar demo» («¿No tienes cuenta? Pídesela al dueño o al administrador de tu negocio.»); `?r=registro` (formulario y envío)
+  lleva a Entrar. Mi plan aparte: `app/vistas/mi_plan_ios.php` (cuenta, hasta cuándo, módulos encendidos; sin precios ni botones).
+- Inicio sin la tarjeta de la demo ni los PDF; /manual.pdf y /primeros_pasos.pdf dan 404 en el iPhone; Ayuda sin PDF ni WhatsApp de ventas y
+  con respuesta neutra si habla de planes, demo o precios (AYUDA_VENTA_IOS). Módulo apagado: «no está activo en esta cuenta»; demo terminada:
+  «Tu acceso terminó»; Usuarios sin «el plan» en la ayuda de los cargos.
+- Prueba nueva: `tests/web_122_iphone_estricto.sh` + `tests/prueba_app_iphone.py` (copia del de TuGym): `bash tests/run_web.sh iphone`
+  (171 OK con web_121 actualizada). run_web 2921 OK; lógica 3077 OK con 1 falla que ya existía en main (logica_114, un día de diferencia en una fecha).
+
 ## 29 nov 2026 — Panel del SUPERADMINISTRADOR con el kit gráfico común (menú lateral con emojis, ya no en una fila arriba)
 - Antes: `app/vistas/_admin.php` tenía el diseño viejo (barra con el menú de texto en una fila: Resumen · Negocios · Nueva demo · Planes y precios · Preguntas IA). Ahora usa el kit: barra de color del programa (Tk · Panel Tukán · usuario · Salir), menú lateral azul noche con secciones y emoji (en celular, botón ☰) y el Inicio (`admin.php`) con botones grandes «Ir a» (Negocios, Pedidos de demo, Nueva demo, Planes y precios, Preguntas IA).
 - Archivos: `app/vistas/_admin.php`, `app/vistas/admin.php`, nuevo `public/assets/tukan-super.css` (botones del Inicio y puente de pantallas viejas; no toca el kit `tukan-ui.css/js`, que sigue idéntico).

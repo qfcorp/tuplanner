@@ -12,6 +12,8 @@ if (parse_url((string) ($_SERVER['REQUEST_URI'] ?? '/'), PHP_URL_PATH) === '/.we
 $pdfPublicos = ['/manual.pdf' => 'Manual_TuPlanner.pdf', '/primeros_pasos.pdf' => 'TuPlanner_Primeros_Pasos.pdf'];
 $rutaPdf = (string) parse_url((string) ($_SERVER['REQUEST_URI'] ?? '/'), PHP_URL_PATH);
 if (isset($pdfPublicos[$rutaPdf])) {
+    // (29 nov 2026) App de iPhone (TukanIOS o cookie canal=ios): el manual trae precios de Tukán (regla 3.1.1 de Apple): no se da
+    if (str_contains((string) ($_SERVER['HTTP_USER_AGENT'] ?? ''), 'TukanIOS') || ($_COOKIE['canal'] ?? '') === 'ios') { http_response_code(404); header('Content-Type: text/plain; charset=utf-8'); exit('No disponible.'); }
     $archivoPdf = dirname(__DIR__) . '/docs/' . $pdfPublicos[$rutaPdf];
     if (!is_file($archivoPdf)) { http_response_code(404); header('Content-Type: text/plain; charset=utf-8'); exit('No encontrado.'); }
     header('Content-Type: application/pdf');

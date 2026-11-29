@@ -48,7 +48,7 @@ $modulosJs = glob(RAIZ . '/public/assets/mod_*.js') ?: [];
         <a class="tk-marca" href="<?= e(url($u ? 'inicio' : 'login')) ?>">
             <?php if ($u && !empty($u['logo'])): ?><img src="<?= e(url('archivo', ['tipo' => 'logo', 'id' => $u['negocio_id'], 'v' => substr((string) $u['logo'], 0, 6)])) ?>" alt="">
             <?php else: ?><span class="tk-logo" aria-hidden="true">TP</span><?php endif; ?>
-            <?php if ($u): ?><span><b><?= e($u['negocio']) ?></b><small>TuPlanner · Plan <?= e($u['plan_nombre'] ?? $u['plan_codigo']) ?></small></span>
+            <?php if ($u): ?><span><b><?= e($u['negocio']) ?></b><small>TuPlanner<?php if (!en_app_ios()): /* iPhone (Apple 3.1.1, 29 nov 2026): solo el nombre del programa, sin el plan */ ?> · Plan <?= e($u['plan_nombre'] ?? $u['plan_codigo']) ?><?php endif; ?></small></span>
             <?php else: ?><span><b>TuPlanner</b><small>Bodas, quince años y eventos</small></span><?php endif; ?>
         </a>
     </div>
@@ -74,25 +74,25 @@ $modulosJs = glob(RAIZ . '/public/assets/mod_*.js') ?: [];
             if ($r === 'notificaciones' && $campana > 0): ?> <span class="tk-globito" aria-label="<?= $campana ?> avisos sin leer"><?= $campana > 99 ? '99+' : $campana ?></span><?php endif; ?></a>
         <?php endforeach; ?>
         <?php endforeach; ?>
-        <p class="te-pie-legal"><?= TukanLegal::enlaces(url('privacidad')) ?></p>
+        <p class="te-pie-legal"><?= TukanLegal::enlaces(url('privacidad')) ?><?php if (en_app_ios()): /* Apple (5.1.1): pedir borrar la cuenta desde la app */ ?> · <a href="<?= e(url('privacidad')) ?>#borrar-cuenta" data-borrar-cuenta>Borrar mi cuenta</a><?php endif; ?></p>
     </nav>
     <div class="tk-fondo-menu"></div>
 <?php endif; ?>
 <main class="tk-contenido" id="contenido">
     <?php ob_start(); /* avisos de arriba: en el Inicio van debajo del saludo (donde la vista pone <!--tk-tiras-->); en las demás pantallas, arriba */ ?>
     <?php if ($diasPrueba !== null && $diasPrueba >= 0): ?>
-        <div class="tk-tira franja-prueba no-imprimir"><span>⏳ <b>Demo:</b> <?= $diasPrueba === 0 ? 'termina hoy' : "te quedan $diasPrueba " . ($diasPrueba === 1 ? 'día' : 'días') ?>.</span>
-            <?php if (es_admin_total($u)): ?><a class="tk-boton chico" href="<?= e(url('planes')) ?>">Ver Mi plan</a><?php endif; ?></div>
+        <div class="tk-tira franja-prueba no-imprimir"><span>⏳ <?php if (en_app_ios()): /* iPhone: sin «Demo» ni botón */ ?>Tu acceso <?= $diasPrueba === 0 ? 'termina hoy' : "termina en $diasPrueba " . ($diasPrueba === 1 ? 'día' : 'días') ?><?php else: ?><b>Demo:</b> <?= $diasPrueba === 0 ? 'termina hoy' : "te quedan $diasPrueba " . ($diasPrueba === 1 ? 'día' : 'días') ?><?php endif; ?>.</span>
+            <?php if (es_admin_total($u) && !en_app_ios()): ?><a class="tk-boton chico" href="<?= e(url('planes')) ?>">Ver Mi plan</a><?php endif; ?></div>
     <?php endif; ?>
     <?php if ($adminViendo): ?>
         <div class="tk-tira franja-admin no-imprimir"><span>🛠️ Estás viendo <strong><?= e($u['negocio']) ?></strong> como administrador de Tukán.</span>
             <a class="tk-boton oscuro chico" href="<?= e(url('admin_volver')) ?>">Volver al panel</a></div>
     <?php endif; ?>
     <?php if ($estadoCuenta === 'por_vencer'): ?>
-        <div class="tk-tira franja-prueba no-imprimir"><span>⚠️ Tu plan venció el <?= (new DateTimeImmutable($u['activo_hasta']))->format('d/m') ?>.<?php if (!$enApp): ?> Renueva en los próximos días para no perder el acceso.<?php endif; ?></span>
+        <div class="tk-tira franja-prueba no-imprimir"><span>⚠️ <?= en_app_ios() ? 'Tu acceso' /* iPhone: sin «plan» */ : 'Tu plan' ?> venció el <?= (new DateTimeImmutable($u['activo_hasta']))->format('d/m') ?>.<?php if (!$enApp): ?> Renueva en los próximos días para no perder el acceso.<?php endif; ?></span>
             <?php if (!$enApp): ?><a class="tk-boton chico" href="<?= e(url('planes')) ?>">Renovar</a><?php endif; ?></div>
     <?php elseif ($diasPlan !== null && $diasPlan <= 5): ?>
-        <div class="tk-tira franja-prueba no-imprimir"><span>⏰ Tu plan vence <?= $diasPlan === 0 ? 'hoy' : "en $diasPlan " . ($diasPlan === 1 ? 'día' : 'días') ?>.</span>
+        <div class="tk-tira franja-prueba no-imprimir"><span>⏰ <?= en_app_ios() ? 'Tu acceso' /* iPhone: sin «plan» */ : 'Tu plan' ?> vence <?= $diasPlan === 0 ? 'hoy' : "en $diasPlan " . ($diasPlan === 1 ? 'día' : 'días') ?>.</span>
             <?php if (!$enApp): ?><a class="tk-boton chico" href="<?= e(url('planes')) ?>">Renovar</a><?php endif; ?></div>
     <?php endif; ?>
     <?php if ($pideTerminos): ?><?= TukanLegal::aviso(campo_csrf(), url('planes'), url('privacidad')) ?><?php endif; ?>

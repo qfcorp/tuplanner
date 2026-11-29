@@ -9,6 +9,11 @@ use TuPlanner\{Modulos, PedidosDemo};
 if (usuario()) {
     redirigir('inicio');
 }
+// App de iPhone (regla 3.1.1 de Apple, 29 nov 2026; igual que TuGym): la app no registra negocios ni pide demos (las cuentas las crea Tukán).
+// Ni el formulario ni el envío: va a Entrar.
+if (en_app_ios()) {
+    redirigir('login');
+}
 // (10 nov 2026) Demos automáticas de 3 días: los 6 datos son obligatorios (un solo teléfono: el celular) (PedidosDemo::CAMPOS), la clave llega al correo y,
 // apenas se guarda el pedido, se avisa al Panel Tukán Central (demo_aviso.php) para que cree la demo en segundos.
 $errores = [];      // errores generales (arriba del formulario)

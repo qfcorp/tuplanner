@@ -1,5 +1,6 @@
 <?php
 use TuPlanner\{Modulos, PanelTukan, PagoPlan, Planes};
+if (en_app_ios()) { require __DIR__ . '/mi_plan_ios.php'; return; }   // iPhone (Apple 3.1.1, 29 nov 2026): Mi plan neutro aparte, sin nada de lo de abajo
 if (!empty($exterior)) ob_start();   // negocio del exterior: todo el texto sale sin IVA (PagoPlan::sinIva al final)
 /** Mi plan (Anexo B). @var array $estadoMod @var array $catalogo @var array $planesMod @var array $precios @var string $estadoCuenta
  *  @var array $pagos @var array $pedidos @var array $pedidosPendientes @var array $uso @var array $listaPlanes
