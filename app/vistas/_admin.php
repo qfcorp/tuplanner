@@ -26,6 +26,8 @@ $volverCentral = (!empty($_SESSION['desde_central']) && \TuPlanner\TukanCentral:
 <meta name="theme-color" content="#3678B4">
 <meta name="robots" content="noindex">
 <title><?= e($titulo) ?></title>
+<link rel="icon" type="image/png" href="/assets/icono-192.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="stylesheet" href="/assets/app.css?v=<?= filemtime(RAIZ . '/public/assets/app.css') ?>">
 <?php foreach (glob(RAIZ . '/public/assets/mod_*.css') ?: [] as $css): ?>
 <link rel="stylesheet" href="/assets/<?= e(basename($css)) ?>?v=<?= filemtime($css) ?>">
@@ -39,7 +41,7 @@ $volverCentral = (!empty($_SESSION['desde_central']) && \TuPlanner\TukanCentral:
 <header class="tk-arriba">
     <div style="display:flex;align-items:center;gap:10px;min-width:0">
         <button class="tk-boton-menu" type="button" aria-label="Abrir el menú" aria-expanded="false">☰</button>
-        <a class="tk-marca" href="<?= e(url('admin')) ?>"><span class="tk-logo" aria-hidden="true">Tk</span>
+        <a class="tk-marca" href="<?= e(url('admin')) ?>"><img src="/assets/icono-192.png" alt="" width="38" height="38">
             <span><b>Panel Tukán</b><small>TuPlanner · super administrador</small></span></a>
     </div>
     <div class="tk-usuario"><span class="tk-nombre">👤 <?= e($admin['nombre']) ?></span><span class="tk-rol">Súper usuario</span><a class="tk-salir" href="<?= e(url('admin_salir')) ?>">Salir</a></div>
