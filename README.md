@@ -242,3 +242,13 @@ Las pruebas escritas con los planes de antes (Esencial, el plan del medio y el m
 Español, inglés, francés, portugués e italiano con **Tukán Idiomas v2** (`src/tukan_idiomas.php`, `src/idioma.php`, `idiomas/`): selector 🌐, idioma del
 negocio (migración `121_idiomas.sql`) para los PDF, WhatsApp, portal, contratos y fechas del cliente final. El SRI y los textos legales siguen en español.
 Diccionarios: `php bin/idiomas.php`. Prueba: `php tests/run_tests.php logica_140_idiomas`. Guía completa: `docs/IDIOMAS.md`.
+
+## Avisos de Tukán
+Mensajes de Dimitry (Panel Tukán Central → Más → Avisos de Tukán) para el **dueño y los administradores** del negocio: ventana al entrar (una por día), urgentes
+que no se cierran hasta «Ya lo leí», franja de recordatorio y campanita 🔔. Pieza compartida `src/tukan_avisos.php` (copia **sin cambios** de
+`tukan-central/compartido`; guía `compartido/LEEME_AVISOS.md` de ese repo). Se conecta en `app/bootstrap.php` (`avisos_tukan_iniciar()`, llamada desde `public/index.php`)
+y en el diseño `app/vistas/_diseno.php` (`tukan_avisos_campanita()` en la barra de arriba y `tukan_avisos_html()` antes de `</body>`).
+No necesita tablas ni variables nuevas: usa `TUKAN_CENTRAL_ID`, `TUKAN_CENTRAL_SECRET` y `TUKAN_CENTRAL_URL` del conector con el Panel. `TUKAN_AVISOS=0` en `config/.env` los apaga en el servidor.
+No salen al súper usuario, a vendedor/coordinador/consulta ni en las apps de las tiendas (iPhone, Apple 3.1.1, y Google Play: sin promociones ni precios del software). Si el Panel no contesta, la página abre normal (copia de hasta 7 días).
+Probar en el servidor: `cd /var/www/tuplanner && set -a && . config/.env && set +a && php src/tukan_avisos.php probar` → «AVISOS: FUNCIONAN». Prueba: `bash tests/run_web.sh web_150` (`tests/web_150_avisos.sh`, Panel de mentira `tests/avisos_panel_simulado.php`).
+Esta app no tiene el módulo «avisos» en el catálogo de módulos (se venden y se cobran): los avisos son gratis para todos los planes; el interruptor es `TUKAN_AVISOS=0`.

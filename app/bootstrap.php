@@ -144,6 +144,26 @@ tukan_idioma_config([
     'faltantes' => getenv('IDIOMA_FALTANTES') ?: null,   // SOLO en pruebas: anota lo que no tiene traducción
 ]);
 
+// 5) Avisos de Tukán (5 dic 2026): copia SIN CAMBIOS de tukan-central/compartido/tukan_avisos.php. Dimitry escribe un aviso en el Panel
+//    Tukán Central y le aparece al dueño y a los administradores del negocio al entrar (ventana, franja o campanita 🔔).
+//    Solo ven los avisos el dueño y los administradores (es_admin_total); no el súper usuario, ni los demás roles, ni las apps de las tiendas
+//    (Apple 3.1.1: sin promociones ni precios dentro de la app). No necesita tablas. TUKAN_AVISOS=0 en config/.env lo apaga en el servidor.
+//    Se llama en public/index.php (avisos_tukan_iniciar) y el diseño de app/vistas/_diseno.php imprime la ventana y la campanita.
+require_once RAIZ . '/src/tukan_avisos.php';
+
+function avisos_tukan_iniciar(): void
+{
+    tukan_avisos_iniciar([
+        'es_admin' => function (): bool {
+            $u = usuario();
+            return $u !== null && es_admin_total($u) && empty($_SESSION['admin_viendo']) && !en_app_tienda();
+        },
+        'admin'    => fn () => ['id' => (string) (usuario()['id'] ?? ''), 'nombre' => (string) (usuario()['nombre'] ?? '')],
+        'cliente'  => fn () => (string) (usuario()['negocio_id'] ?? ''),   // el mismo id de cliente que usa el conector del Panel
+        'plan'     => fn () => (string) (usuario()['plan_codigo'] ?? ''),
+    ]);
+}
+
 require_once RAIZ . '/src/idioma.php';   // idioma del negocio y del cliente, nombres de días y meses, fechas escritas
 
 /** Frases que escribe el JavaScript (TR('…') en public/assets/*.js), para tukan_idioma_js(). */

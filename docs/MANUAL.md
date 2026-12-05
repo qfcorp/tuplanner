@@ -147,3 +147,10 @@ El panel del súper usuario tiene el mismo diseño gráfico que el resto: menú 
 - Siguen en español: los documentos del SRI (TuFactura), la política de privacidad y los términos, y el panel del súper administrador.
 - El inglés está completo; francés, portugués e italiano cubren lo más usado y lo que falta aparece en español.
 - Para agregar o corregir textos: `docs/IDIOMAS.md`.
+
+## Avisos de Tukán
+- Cuando Tukán tiene algo importante que contarte (una novedad, una promoción, un recordatorio o algo urgente) te aparece al entrar. **Solo lo ven el dueño y los administradores** del negocio; los demás usuarios no ven nada.
+- **Ventana al centro**: «Entendido» la cierra y «No mostrar más» no te la vuelve a mostrar. Sale **una sola vez al día**; lo demás queda en la campanita.
+- **Urgente**: la ventana no se cierra hasta que tocas «Ya lo leí».
+- **Campanita 🔔** (arriba, junto a tu nombre) con el número de avisos sin leer; al abrirla ves todos los avisos vigentes. Un aviso puede traer una imagen, un botón con enlace y una fecha de vencimiento.
+- Los avisos no salen dentro de las apps de iPhone ni de Google Play. No necesitas hacer nada para recibirlos ni se cobran.

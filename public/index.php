@@ -130,6 +130,8 @@ if (in_array($ruta, $publicas, true) && !in_array($ruta, \TuPlanner\Papelera::PU
 
 // Idiomas: el panel de Tukán (super administrador) queda en español; lo demás se traduce al idioma elegido (🌐)
 if (!in_array($ruta, $deAdmin, true) && $ruta !== 'admin_entrar') tukan_idioma_iniciar();
+// Avisos de Tukán (solo el dueño y los administradores del negocio; atiende también los clics ?tukan_avisos=evento)
+if (!in_array($ruta, $deAdmin, true) && $ruta !== 'admin_entrar') avisos_tukan_iniciar();
 
 if (in_array($ruta, $privadas, true)) {
     $u = requiere_sesion();
