@@ -1,0 +1,96 @@
+ (calculado con el mínimo de {s})
+ de 
+ de todo el catálogo
+ pase
+ pases
+. Se actualiza solo cada 20 segundos.
+Actualizado a las 
+Ancho
+Borrar
+Buscando…
+Cambian {s} {s}. 
+Cambios sin guardar…
+Cerrar
+Colores de las mesas
+Con lugar
+Copia este enlace:
+Cómo se usa
+Diámetro
+Duplicar
+Ejemplo: 
+Elige los productos
+Elige otra fecha, otra hora u otro lugar.
+Elige una fecha.
+Escribe el porcentaje para ver cómo quedan los precios.
+Ese día ya tenemos la agenda llena. Prueba con otra fecha o escríbenos.
+Están en invitados pero todavía no en el plano.
+Faltan {s} puestos para los {s} invitados esperados.
+Fondo
+Girado {s}° · {s} × {s} m. Arrástralo para moverlo.
+Guardado ✓
+Guardando…
+Libre
+Llena
+Los puestos alcanzan justo para los invitados esperados.
+Mesa nueva: al guardarse, aparece en invitados para sentar a la gente.
+Mesas sin ubicar ({s})
+Más 
+Nadie sentado todavía.
+No hay nadie con ese nombre en la lista. Revisa cómo se escribe o busca por el apellido.
+No pudimos revisar la fecha. Intenta otra vez o escríbenos.
+No se guardó
+No se pudo guardar (revisa el internet). Lo intento otra vez en unos segundos.
+No se pudo guardar.
+No se pudo guardar. Revisa tu conexión.
+Nombre (opcional)
+Nombre de la mesa
+Nos queda un solo cupo para ese día. Escríbenos pronto para separarlo.
+Ocultar
+Ojo: {s} invitados superan la capacidad de {s} {s} de lo que elegiste. Agrega otro lugar o revisa el número.
+Pedir información para esta fecha
+Plano
+Plano del salón: 
+Poner
+Prueba con otra fecha o escríbenos: te ayudamos a encontrar un día libre.
+Puestos
+Quedan pocos cupos
+Recargar
+Revisa los valores.
+Se pasa
+Se puede guardar: el primero que pague la reserva se queda con la fecha.
+Sentar invitados →
+Sin conexión. Se vuelve a intentar en 20 segundos.
+Sin conexión: no se guardó
+Sin conexión: tus cambios se guardan cuando vuelvas a tener internet.
+Sin cupo
+Sobran {s} puestos para los {s} invitados esperados.
+Su tarifa: 
+Tenemos disponibilidad para organizar tu evento ese día. ¡Escríbenos antes de que se llene!
+Texto
+Toca una mesa para ver quiénes están sentados. Pellizca o usa los botones para acercar.
+Toca “Agregar” para poner mesas, pista, tarima y más. Arrastra cada cosa con el dedo o el mouse; tócala para cambiarle el nombre, los puestos o girarla. Se guarda solo.
+Todavía no confirma
+Todavía no hay invitados en la lista.
+Tu fecha
+Ubicar todas
+Un plano puede tener hasta {s} elementos.
+Vacía
+Vacío = precio normal (${s} por {s} {s}).
+Ver
+Vista previa del logo
+Ya entró completo
+de pie
+dijo que no venía
+entraron 
+mes
+meses
+no confirmó
+persona sentada
+personas sentadas
+producto
+productos
+sentados
+{s} con IVA · {s} por persona
+{s} tiene {s} {s}. Si la quitas del plano, la mesa y sus invitados siguen en la lista (en "Mesas sin ubicar"). ¿Quitarla del plano?
+¡Copiado!
+¿Quitar «{s}» de la cotización?
