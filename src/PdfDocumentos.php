@@ -313,10 +313,6 @@ final class PdfDocumentos
 
     public static function fechaLarga(?string $f): string
     {
-        if (!$f) return '';
-        $d = new \DateTimeImmutable($f);
-        $dias = ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'];
-        $meses = ['', 'enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
-        return $dias[(int) $d->format('w')] . ' ' . $d->format('j') . ' de ' . $meses[(int) $d->format('n')] . ' de ' . $d->format('Y');
+        return fecha_en_idioma($f, 'larga');   // en el idioma del PDF (Pdf::nuevo lo fija en idioma_salida())
     }
 }

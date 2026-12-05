@@ -27,9 +27,7 @@ final class PdfCobros
 
     private static function fechaLarga(string $fecha): string
     {
-        $d = new DateTimeImmutable($fecha);
-        $meses = ['', 'enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
-        return $d->format('j') . ' de ' . $meses[(int) $d->format('n')] . ' de ' . $d->format('Y');
+        return fecha_en_idioma($fecha, 'dma');   // en el idioma del PDF (Pdf::nuevo lo fija en idioma_salida())
     }
 
     private static function fechaCorta(string $fecha): string

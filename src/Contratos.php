@@ -107,9 +107,11 @@ TXT;
     }
 
     /** Valores de las variables para un evento. */
-    public function valores(int $negocioId, int $eventoId, ?DateTimeImmutable $hoy = null): array
+    public function valores(int $negocioId, int $eventoId, ?DateTimeImmutable $hoy = null, ?string $idioma = null): array
     {
         $hoy ??= new DateTimeImmutable('today');
+        $idioma ??= idioma_negocio($negocioId, $this->db);   // el contrato sale en el idioma del negocio (el de su cliente)
+        $tr = fn (string $t): string => tukan_tr($t, $idioma);
         $n = $this->negocio($negocioId);
         $ev = (new Eventos($this->db))->obtener($negocioId, $eventoId);
         if (!$ev) throw new RuntimeException('No se encontró el evento.');
@@ -118,35 +120,36 @@ TXT;
         if ($cot) {
             foreach ($cot['items'] as $i) {
                 $cant = rtrim(rtrim(number_format((float) $i['cantidad'], 2, ',', '.'), '0'), ',');
-                $detalle[] = '• ' . $i['descripcion'] . ' — ' . $cant . ' ' . (Cotizaciones::UNIDADES[$i['unidad']] === 'por persona' ? 'personas' : 'x') . ' · $' . number_format((float) $i['total'], 2, ',', '.');
+                $detalle[] = '• ' . $i['descripcion'] . ' — ' . $cant . ' ' . (Cotizaciones::UNIDADES[$i['unidad']] === 'por persona' ? $tr('personas') : 'x') . ' · $' . number_format((float) $i['total'], 2, ',', '.');
             }
-            if ((float) $cot['descuento'] > 0) $detalle[] = '• Descuento: −$' . number_format((float) $cot['descuento'], 2, ',', '.');
+            if ((float) $cot['descuento'] > 0) $detalle[] = '• ' . $tr('Descuento') . ': −$' . number_format((float) $cot['descuento'], 2, ',', '.');
             if ((float) $cot['iva'] > 0) $detalle[] = '• IVA ' . rtrim(rtrim((string) $cot['iva_pct'], '0'), '.') . ' %: $' . number_format((float) $cot['iva'], 2, ',', '.');
         }
         $plan = [];
         foreach ((new Pagos($this->db))->cuotas($eventoId, $hoy) as $c) {
-            $plan[] = '• ' . $c['concepto'] . ': $' . number_format((float) $c['monto'], 2, ',', '.') . ' hasta el ' . (new DateTimeImmutable($c['vence']))->format('d/m/Y');
+            $plan[] = '• ' . $c['concepto'] . ': $' . number_format((float) $c['monto'], 2, ',', '.') . ' ' . $tr('hasta el') . ' ' . (new DateTimeImmutable($c['vence']))->format('d/m/Y');
         }
-        $fechaTxt = function (string $f): string {
-            $d = new DateTimeImmutable($f);
-            $dias = ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'];
-            $meses = ['', 'enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
-            return $dias[(int) $d->format('w')] . ' ' . $d->format('j') . ' de ' . $meses[(int) $d->format('n')] . ' de ' . $d->format('Y');
-        };
+        $fechaTxt = fn (string $f): string => fecha_en_idioma($f, 'larga', $idioma);
         $total = (float) $ev['total'];
         return [
             'negocio' => $n['nombre'], 'razon_social' => $n['razon_social'] ?: $n['nombre'], 'ruc' => $n['ruc'] ?: '—',
             'direccion_negocio' => $n['direccion'] ?: '—', 'ciudad' => $n['ciudad'] ?: 'Quito',
             'cliente' => $ev['cliente'], 'identificacion' => $ev['cliente_identificacion'] ?: '—',
             'telefono_cliente' => $ev['cliente_telefono'] ?: '—', 'direccion_cliente' => $ev['cliente_direccion'] ?: '—',
-            'evento' => $ev['nombre'], 'tipo_evento' => Eventos::TIPOS[$ev['tipo']], 'fecha' => $fechaTxt($ev['fecha']),
+            'evento' => $ev['nombre'], 'tipo_evento' => $tr(Eventos::TIPOS[$ev['tipo']]), 'fecha' => $fechaTxt($ev['fecha']),
             'hora_inicio' => substr($ev['hora_inicio'], 0, 5), 'hora_fin' => substr($ev['hora_fin'], 0, 5),
             'espacios' => $ev['espacios_texto'] ?: '—', 'invitados' => (string) $ev['invitados'],
-            'total' => '$' . number_format($total, 2, ',', '.'), 'total_letras' => Letras::dolares($total),
-            'detalle' => $detalle ? implode("\n", $detalle) : '(según cotización)', 'plan_pagos' => $plan ? implode("\n", $plan) : '(por definir)',
+            'total' => '$' . number_format($total, 2, ',', '.'), 'total_letras' => Letras::dolares($total, $idioma),
+            'detalle' => $detalle ? implode("\n", $detalle) : $tr('(según cotización)'), 'plan_pagos' => $plan ? implode("\n", $plan) : $tr('(por definir)'),
             'garantia' => '$' . number_format((float) $ev['garantia'], 2, ',', '.'), 'hora_limite' => substr($n['hora_limite'], 0, 5),
             'fecha_contrato' => $fechaTxt($hoy->format('Y-m-d')), 'codigo' => $ev['codigo'],
         ];
+    }
+
+    /** La plantilla del contrato en el idioma del negocio, línea por línea y con las {{variables}} intactas (lo que el negocio escribió distinto queda como está). */
+    public static function traducirTexto(string $texto, string $idioma): string
+    {
+        return $idioma === 'es' ? $texto : implode("\n", array_map(fn (string $l) => tukan_tr($l, $idioma), explode("\n", $texto)));
     }
 
     public static function reemplazar(string $texto, array $valores): string
@@ -177,7 +180,8 @@ TXT;
             $st->execute([$negocioId]);
             $texto = $st->fetchColumn() ?: self::plantillaDefecto();
         }
-        $final = self::reemplazar($texto, $this->valores($negocioId, $eventoId, $hoy));
+        $idioma = idioma_negocio($negocioId, $this->db);
+        $final = self::reemplazar(self::traducirTexto($texto, $idioma), $this->valores($negocioId, $eventoId, $hoy, $idioma));
         $cot = (new Cotizaciones($this->db))->aceptadaDe($eventoId);
         $propia = !$this->db->inTransaction();
         if ($propia) $this->db->beginTransaction();

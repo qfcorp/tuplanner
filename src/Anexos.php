@@ -53,12 +53,9 @@ final class Anexos
         return '$' . number_format($v, 2, ',', '.');
     }
 
-    private static function fechaLarga(string $f): string
+    private static function fechaLarga(string $f, ?string $idioma = null): string
     {
-        $d = new DateTimeImmutable($f);
-        $dias = ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'];
-        $meses = ['', 'enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
-        return $dias[(int) $d->format('w')] . ' ' . $d->format('j') . ' de ' . $meses[(int) $d->format('n')] . ' de ' . $d->format('Y');
+        return fecha_en_idioma($f, 'larga', $idioma);
     }
 
     // ------------------------------------------------------------------
@@ -127,8 +124,10 @@ TXT;
     /**
      * Valores de las variables para un pedido aprobado. $p = fila de extras_pedidos ya aprobada (cotizacion_id, cuota_id, monto_agregado).
      */
-    public function valores(int $negocioId, array $p, array $items, array $contrato, int $numeroAnexo, ?DateTimeImmutable $hoy = null): array
+    public function valores(int $negocioId, array $p, array $items, array $contrato, int $numeroAnexo, ?DateTimeImmutable $hoy = null, ?string $idioma = null): array
     {
+        $idioma ??= idioma_negocio($negocioId, $this->db);   // el anexo sale en el idioma del negocio (el de su cliente)
+        $tr = fn (string $t): string => tukan_tr($t, $idioma);
         $hoy ??= new DateTimeImmutable('today');
         $n = $this->q('SELECT * FROM negocios WHERE id = ?', [$negocioId])->fetch();
         $ev = (new Eventos($this->db))->obtener($negocioId, (int) $p['evento_id']);
@@ -137,27 +136,27 @@ TXT;
         $monto = round((float) $p['monto_agregado'], 2);
         $nuevo = round((float) ($cot['total'] ?? $ev['total']), 2);
         $subtotal = round(array_sum(array_map(fn($i) => (float) $i['total'], $items)), 2);
-        $lineas = array_map(function ($i) {
+        $lineas = array_map(function ($i) use ($tr) {
             $cant = rtrim(rtrim(number_format((float) $i['cantidad'], 2, ',', '.'), '0'), ',');
             return '• ' . $i['descripcion'] . ' — ' . $cant . ' × ' . self::plata((float) $i['precio_unitario'])
-                 . ($i['con_iva'] ? ' + IVA' : ' (0 % IVA)') . ' = ' . self::plata((float) $i['total']);
+                 . ($i['con_iva'] ? ' + ' . $tr('IVA') : ' (0 % ' . $tr('IVA') . ')') . ' = ' . self::plata((float) $i['total']);
         }, $items);
         $cuota = $p['cuota_id'] ? $this->q('SELECT * FROM cuotas WHERE id = ?', [$p['cuota_id']])->fetch() : null;
-        $plan = array_map(fn($c) => '• ' . $c['concepto'] . ': ' . self::plata((float) $c['monto']) . ' hasta el ' . (new DateTimeImmutable($c['vence']))->format('d/m/Y'),
+        $plan = array_map(fn($c) => '• ' . $c['concepto'] . ': ' . self::plata((float) $c['monto']) . ' ' . $tr('hasta el') . ' ' . (new DateTimeImmutable($c['vence']))->format('d/m/Y'),
                           (new Pagos($this->db))->cuotas((int) $p['evento_id'], $hoy));
         return [
             'negocio' => $n['nombre'], 'razon_social' => $n['razon_social'] ?: $n['nombre'], 'ruc' => $n['ruc'] ?: '—', 'ciudad' => $n['ciudad'] ?: 'Quito',
             'cliente' => $ev['cliente'], 'identificacion' => $ev['cliente_identificacion'] ?: '—', 'evento' => $ev['nombre'],
-            'fecha' => self::fechaLarga($ev['fecha']), 'codigo' => $ev['codigo'],
+            'fecha' => self::fechaLarga($ev['fecha'], $idioma), 'codigo' => $ev['codigo'],
             'numero_anexo' => (string) $numeroAnexo, 'numero_contrato' => (string) $contrato['numero'],
-            'fecha_contrato' => self::fechaLarga(substr((string) ($contrato['firmado_en'] ?: $contrato['creado_en']), 0, 10)),
-            'fecha_anexo' => self::fechaLarga($hoy->format('Y-m-d')),
+            'fecha_contrato' => self::fechaLarga(substr((string) ($contrato['firmado_en'] ?: $contrato['creado_en']), 0, 10), $idioma),
+            'fecha_anexo' => self::fechaLarga($hoy->format('Y-m-d'), $idioma),
             'extras' => implode("\n", $lineas), 'subtotal_extras' => self::plata($subtotal), 'iva_extras' => self::plata(round($monto - $subtotal, 2)),
-            'total_extras' => self::plata($monto), 'total_extras_letras' => Letras::dolares($monto),
-            'total_anterior' => self::plata(round($nuevo - $monto, 2)), 'nuevo_total' => self::plata($nuevo), 'nuevo_total_letras' => Letras::dolares($nuevo),
-            'cuota_extras' => $cuota ? $cuota['concepto'] : 'sin cuota nueva', 'cuota_monto' => self::plata($cuota ? (float) $cuota['monto'] : 0.0),
+            'total_extras' => self::plata($monto), 'total_extras_letras' => Letras::dolares($monto, $idioma),
+            'total_anterior' => self::plata(round($nuevo - $monto, 2)), 'nuevo_total' => self::plata($nuevo), 'nuevo_total_letras' => Letras::dolares($nuevo, $idioma),
+            'cuota_extras' => $cuota ? $cuota['concepto'] : $tr('sin cuota nueva'), 'cuota_monto' => self::plata($cuota ? (float) $cuota['monto'] : 0.0),
             'cuota_fecha' => $cuota ? (new DateTimeImmutable($cuota['vence']))->format('d/m/Y') : '—',
-            'plan_pagos' => $plan ? implode("\n", $plan) : '(por definir)',
+            'plan_pagos' => $plan ? implode("\n", $plan) : $tr('(por definir)'),
         ];
     }
 
@@ -176,7 +175,7 @@ TXT;
         $this->q('SELECT id FROM contratos WHERE id = ? FOR UPDATE', [$contrato['id']]);
         $numero = (int) $this->q('SELECT COALESCE(max(numero),0) + 1 FROM contrato_anexos WHERE contrato_id = ?', [$contrato['id']])->fetchColumn();
         $items = (new Extras($this->db))->items($pedidoId);
-        $texto = trim(Contratos::reemplazar((string) $this->plantilla($negocioId)['texto'], $this->valores($negocioId, $p, $items, $contrato, $numero, $hoy)));
+        $texto = trim(Contratos::reemplazar(Contratos::traducirTexto((string) $this->plantilla($negocioId)['texto'], idioma_negocio($negocioId, $this->db)), $this->valores($negocioId, $p, $items, $contrato, $numero, $hoy)));
         $id = (int) $this->q('INSERT INTO contrato_anexos (negocio_id, evento_id, contrato_id, pedido_id, numero, codigo_verificacion, texto, hash_sha256, monto, creado_por)
                               VALUES (?,?,?,?,?,?,?,?,?,?) RETURNING id',
                              [$negocioId, $p['evento_id'], $contrato['id'], $pedidoId, $numero, strtoupper(bin2hex(random_bytes(6))), $texto,

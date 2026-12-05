@@ -12,7 +12,7 @@ $mtProgreso = null;
 if (in_array($mtRol, ['dueno', 'admin', 'consulta', 'vendedor'], true)) {
     $mtProgreso = (new Metas(db()))->progreso((int) $u['negocio_id'], $mtRol === 'vendedor' ? (int) $u['id'] : null, $mtHoy);
 }
-$mtNombreMes = Reportes::MESES[(int) $mtHoy->format('n')];
+$mtNombreMes = mes_nombre((int) $mtHoy->format('n'));
 if ($mtProgreso):
     $mtP = $mtProgreso;
     $mtPct = (int) $mtP['pct'];

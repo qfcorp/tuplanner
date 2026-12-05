@@ -65,12 +65,9 @@ final class Cobranza
         return '$' . number_format($v, 2, ',', '.');
     }
 
-    private static function fechaTexto(string $fecha): string
+    private static function fechaTexto(string $fecha, ?string $idioma = null): string
     {
-        $d = new DateTimeImmutable($fecha);
-        $dias = ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'];
-        $meses = ['', 'enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
-        return $dias[(int) $d->format('w')] . ' ' . $d->format('j') . ' de ' . $meses[(int) $d->format('n')];
+        return fecha_en_idioma($fecha, 'dia_mes', $idioma ?? idioma_negocio());   // lo que sale para el cliente: en el idioma del negocio
     }
 
     private function evento(int $negocioId, int $eventoId): array

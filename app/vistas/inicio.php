@@ -5,7 +5,7 @@ use TuPlanner\{Eventos, Pagos, WhatsApp};
  *  @var array $negocio @var array $cifras @var array $noLeidos @var array $proximos @var array $seguimientos @var array $tareas
  *  @var array $cuotas @var array $retenidas @var array $consultas @var array $pasos @var bool $comercial @var bool $editar
  *  @var DateTimeImmutable $hoy @var bool $claveTemporal */
-$mesesCortos = ['', 'ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'];
+$mesesCortos = meses_lista(true);
 $nombre = explode(' ', trim($u['nombre']))[0];
 $hora = (int) date('G');
 [$saludo, $emojiHora] = $hora < 12 ? ['Buenos días', '☀️'] : ($hora < 19 ? ['Buenas tardes', '🌤️'] : ['Buenas noches', '🌙']);

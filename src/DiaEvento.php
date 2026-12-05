@@ -69,11 +69,7 @@ final class DiaEvento
     /** "sábado 14 de noviembre de 2026" (igual que fecha_larga(), pero sin depender del arranque web). */
     public static function fechaLarga(?string $fecha): string
     {
-        if (!$fecha) return '';
-        $d = new DateTimeImmutable($fecha);
-        $dias = ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'];
-        $meses = ['', 'enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
-        return $dias[(int) $d->format('w')] . ' ' . $d->format('j') . ' de ' . $meses[(int) $d->format('n')] . ' de ' . $d->format('Y');
+        return fecha_en_idioma($fecha, 'larga', function_exists('idioma_cliente') ? idioma_cliente() : null);
     }
 
     private static function minutos(string $hora): int

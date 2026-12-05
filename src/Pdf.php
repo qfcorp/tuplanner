@@ -3,6 +3,8 @@ declare(strict_types=1);
 
 namespace TuPlanner;
 
+require_once __DIR__ . '/idioma.php';
+
 use RuntimeException;
 
 /**
@@ -27,10 +29,35 @@ final class Pdf
         if (!self::disponible()) {
             throw new RuntimeException('Falta la librería de PDF en el servidor. Corre el instalador otra vez (instala composer y TCPDF).');
         }
+        // Idioma del documento: el de lo que ve el cliente final (el del negocio; si lo abre el cliente desde su enlace, el que eligió).
+        // Las fechas y los números en letras que se escriban mientras se arma el PDF salen en ese idioma (idioma_salida()).
+        $idioma = self::idioma($negocio);
+        $GLOBALS['idioma_salida'] = $idioma;
         $pdf = new class($orientacion, 'mm', 'A4', true, 'UTF-8', false) extends \TCPDF {
+            public string $idioma = 'es';
             public array $negocio = [];
             public string $titulo = '';
             public array $rgb = [107, 45, 60];
+
+            /** Todo texto del PDF pasa por el diccionario del idioma del documento (lo que no tiene traducción queda igual). */
+            public function Cell($w, $h = 0, $txt = '', ...$r)
+            {
+                return parent::Cell($w, $h, $this->idioma === 'es' ? $txt : tukan_tr_texto((string) $txt, $this->idioma), ...$r);
+            }
+
+            public function MultiCell($w, $h, $txt, ...$r)
+            {
+                return parent::MultiCell($w, $h, $this->idioma === 'es' ? $txt : tukan_tr_texto((string) $txt, $this->idioma), ...$r);
+            }
+
+            public function writeHTML($html, ...$r)
+            {
+                if ($this->idioma !== 'es') {
+                    $html = substr(tukan_traducir_html('<z>' . $html . '<z>', $this->idioma), 3, -3);
+                    $html = idioma_fechas_en_texto($html, $this->idioma);
+                }
+                return parent::writeHTML($html, ...$r);
+            }
 
             public function Header(): void
             {
@@ -74,7 +101,9 @@ final class Pdf
                 $this->Cell(0, 5, 'Página ' . $this->getAliasNumPage() . ' de ' . $this->getAliasNbPages(), 0, 0, 'R');
             }
         };
+        $pdf->idioma = $idioma;
         $pdf->negocio = $negocio;
+        $titulo = $idioma === 'es' ? $titulo : tukan_tr_texto($titulo, $idioma);
         $pdf->titulo = $titulo;
         $pdf->rgb = self::rgb((string) ($negocio['color'] ?? '#6B2D3C'));
         $pdf->SetCreator('TuPlanner');
@@ -87,6 +116,15 @@ final class Pdf
         $pdf->SetFont('dejavusans', '', 9.5);
         $pdf->AddPage();
         return $pdf;
+    }
+
+    /** Idioma de un PDF del negocio: el del negocio (staff) o el que eligió el cliente en su enlace. */
+    public static function idioma(array $negocio): string
+    {
+        if (!function_exists('idioma_cliente')) return 'es';
+        $id = isset($negocio['id']) ? (int) $negocio['id'] : null;
+        if (!empty($negocio['idioma']) && isset(tukan_idiomas()[$negocio['idioma']]) && PHP_SAPI === 'cli') return (string) $negocio['idioma'];
+        return idioma_cliente($id ?: null);
     }
 
     /** '#6B2D3C' -> [107, 45, 60] */

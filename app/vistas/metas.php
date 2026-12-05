@@ -41,11 +41,11 @@ $nombreDe = array_column($vendedores, 'nombre', 'id');
             <tbody>
             <?php for ($m = 1; $m <= 12; $m++): $mes = sprintf('%04d-%02d', $anio, $m); $f = $todas['local'][$mes] ?? null; $r = $rep['meses'][$mes]; ?>
                 <tr class="<?= $mes === $mesActual ? 'mt-actual' : '' ?>">
-                    <td><label for="mm-<?= $mes ?>"><?= e(ucfirst(Reportes::MESES[$m])) ?></label></td>
+                    <td><label for="mm-<?= $mes ?>"><?= e(ucfirst(mes_nombre((int) $m))) ?></label></td>
                     <td><input type="text" inputmode="decimal" id="mm-<?= $mes ?>" name="mes_monto[<?= $mes ?>]" value="<?= e($monto($f)) ?>"
-                               placeholder="<?= e($general ? $monto($general) : '—') ?>" aria-label="Meta de <?= e(Reportes::MESES[$m]) ?>"></td>
+                               placeholder="<?= e($general ? $monto($general) : '—') ?>" aria-label="Meta de <?= e(mes_nombre((int) $m)) ?>"></td>
                     <td><input type="number" min="0" max="10000" name="mes_eventos[<?= $mes ?>]" value="<?= e($evs($f)) ?>" placeholder="<?= e($general ? $evs($general) : '') ?>"
-                               aria-label="Eventos de <?= e(Reportes::MESES[$m]) ?>" class="mt-chico"></td>
+                               aria-label="Eventos de <?= e(mes_nombre((int) $m)) ?>" class="mt-chico"></td>
                     <td class="num"><?= $r['vendido'] > 0 ? dinero($r['vendido']) : '<span class="suave">—</span>' ?></td>
                     <td class="num suave"><?= $r['anterior'] > 0 ? dinero($r['anterior']) : '—' ?></td>
                 </tr>

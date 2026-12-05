@@ -82,12 +82,12 @@ final class Reportes
 
     public static function nombreMes(string $mes): string
     {
-        return self::MESES[(int) substr($mes, 5, 2)] . ' ' . substr($mes, 0, 4);
+        return mes_nombre((int) substr($mes, 5, 2)) . ' ' . substr($mes, 0, 4);
     }
 
     public static function mesCorto(string $mes): string
     {
-        return self::MESES_CORTOS[(int) substr($mes, 5, 2)] . ' ' . substr($mes, 2, 2);
+        return mes_nombre((int) substr($mes, 5, 2), true) . ' ' . substr($mes, 2, 2);
     }
 
     /** Meses (AAAA-MM) entre dos fechas. Si es un solo mes, se muestran los 6 anteriores para comparar. */

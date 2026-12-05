@@ -2,7 +2,7 @@
 use TuPlanner\Eventos;
 
 /** @var string $vistaCal @var int $anio @var int $mes @var array $espacios @var int $espacioId */
-$mesesLargos = ['', 'enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
+$mesesLargos = meses_lista();   // en el idioma de la pantalla
 $dispTexto = ['libre' => 'Libre', 'consulta' => 'Hay consultas', 'retenido' => 'Retenido', 'ocupado' => 'Ocupado', 'cerrado' => 'Cerrado'];
 $dispAyuda = [
     'libre'    => 'Nadie ha preguntado por esta fecha.',
@@ -91,7 +91,7 @@ $urlMes = fn(DateTimeImmutable $d, array $extra = []) => url('calendario', ['a' 
 <div class="cal-contenedor <?= $dia ? 'con-dia' : '' ?>">
     <div>
         <div class="cal" role="grid" aria-label="Eventos de <?= e($mesesLargos[$mes]) ?> <?= $anio ?>">
-            <?php foreach (['Lun', 'Mar', 'Mié', 'Jue', 'Vie', 'Sáb', 'Dom'] as $i => $n): ?>
+            <?php foreach ([1, 2, 3, 4, 5, 6, 0] as $i => $w): $n = ucfirst(dia_nombre($w, true)); /* Lun … Dom en el idioma de la pantalla */ ?>
                 <div class="cal-cab" role="columnheader"><?= $n ?></div>
             <?php endforeach; ?>
             <?php foreach ($cal['semanas'] as $semana): ?>
@@ -108,6 +108,7 @@ $urlMes = fn(DateTimeImmutable $d, array $extra = []) => url('calendario', ['a' 
                     if ($f < $hoyTxt) $clases[] = 'pasado';
                     $resumen = count($evs) ? count($evs) . (count($evs) === 1 ? ' evento' : ' eventos') : 'sin eventos';
                     if ($cer) $resumen .= ', cerrado';
+                    $resumen = tukan_tr_texto($resumen, idioma_salida());
                 ?>
                 <div class="<?= implode(' ', $clases) ?>" role="gridcell">
                     <a class="cal-num cal-abrir" href="<?= e(url('calendario', ['a' => $anio, 'm' => $mes, 'dia' => $f] + $filtroEsp)) ?>#dia"
