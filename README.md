@@ -237,3 +237,8 @@ PGPASSWORD=prueba bash tests/run_web.sh web_112
 # IA_PUERTO_LOGICA y SMTP_PUERTO_LOGICA (lógica). Ej.: PUERTO=8349 IA_PUERTO=8350 SMTP_PUERTO=8351 bash tests/run_web.sh
 ```
 Las pruebas escritas con los planes de antes (Esencial, el plan del medio y el más caro) los emulan con `planes_de_antes` (`tests/base.php` y `tests/web_base.sh`).
+
+## Idiomas
+Español, inglés, francés, portugués e italiano con **Tukán Idiomas v2** (`src/tukan_idiomas.php`, `src/idioma.php`, `idiomas/`): selector 🌐, idioma del
+negocio (migración `121_idiomas.sql`) para los PDF, WhatsApp, portal, contratos y fechas del cliente final. El SRI y los textos legales siguen en español.
+Diccionarios: `php bin/idiomas.php`. Prueba: `php tests/run_tests.php logica_140_idiomas`. Guía completa: `docs/IDIOMAS.md`.

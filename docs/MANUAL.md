@@ -137,3 +137,13 @@ Con este módulo, cada pago confirmado de un evento sale como **factura electró
 
 ## Súper usuario
 El panel del súper usuario tiene el mismo diseño gráfico que el resto: menú a la izquierda con emojis (☰ en el celular) y botones grandes «Ir a» en el Inicio. El súper usuario de Tukán entra por el login normal del programa (también en la app de iPhone) escribiendo su correo, su clave y su código de 2 pasos del Panel Tukán. La clave y el código se revisan en el Panel Tukán; el programa no los guarda.
+
+## Idiomas (español, inglés, francés, portugués e italiano)
+- El botón **🌐** (arriba, en la pantalla de entrar y en las páginas del cliente) cambia el idioma de lo que ves. Se recuerda en tu cuenta.
+- En **Configuración → Negocio → Idioma del negocio** eliges el idioma de lo que recibe tu **cliente final** cuando no escogió otro:
+  cotización, contrato, anexos, recibos, estado de cuenta, hoja del evento, lista de invitados, cronograma, plano y órdenes de compra en PDF,
+  los mensajes de WhatsApp, el portal y las fechas (días y meses) y el valor del contrato en letras (español e inglés; en francés, portugués e italiano va con cifras).
+- Lo que tú escribes (nombres, notas, descripciones, textos de contrato que cambiaste) **no se traduce**. Un contrato traducido es una traducción de cortesía del texto de fábrica.
+- Siguen en español: los documentos del SRI (TuFactura), la política de privacidad y los términos, y el panel del súper administrador.
+- El inglés está completo; francés, portugués e italiano cubren lo más usado y lo que falta aparece en español.
+- Para agregar o corregir textos: `docs/IDIOMAS.md`.

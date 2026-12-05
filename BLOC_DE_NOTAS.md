@@ -344,3 +344,9 @@ módulos de Tukán, ni botones, enlaces o formularios para pagar, contratar, cot
 - **Falta:** regenerar el PDF del manual (`bash docs/manual/generar/generar.sh`) en una máquina con el generador.
 
 - 13 nov 2026: **Aviso de datos reales en «Solicitar demo»** (pedido de Dimitry): «Usa tus datos reales. Los necesitamos para activar tu demo y, después, tu plan. Si están incompletos o no son verdaderos, no podremos preparar tu demo.» Prueba web nueva (`data-aviso-datos-reales`).
+
+## 5 dic 2026 — Idiomas: inglés, francés, portugués e italiano
+- Tukán Idiomas v2 (selector 🌐 en todos los diseños, `TR()`/`TRF()` en el JavaScript, diccionarios `idiomas/xx.php`).
+- `negocios.idioma` y `usuarios.idioma` (migración 121). Los PDF, el WhatsApp, el portal, los contratos y las fechas salen en el idioma del negocio o el que elija el cliente.
+- Inglés completo; francés, portugués e italiano parciales (lo que falta queda en español). SRI, privacidad y panel del súper administrador siguen en español.
+- Para actualizar el servidor: `deploy/instalar.sh` (aplica la migración 121).
