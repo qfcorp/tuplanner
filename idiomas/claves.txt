@@ -390,6 +390,7 @@ Bajar
 Bajar {s}
 Bajaste
 Banco
+Banco Pichincha
 Banquete
 Banquete o bocaditos
 Bar y bebidas
@@ -1017,6 +1018,7 @@ Daños registrados:
 De contado
 De hoy en adelante.
 De las consultas que llegaron en el periodo, cuántas se vendieron. Sirve para saber qué red social y qué tipo de evento te traen clientes de verdad.
+De los eventos que se hacen en el periodo: lo cobrado sin IVA, menos los gastos y las compras a proveedores del evento, y lo pagado al personal. Si todavía no registraste gastos ni compras, usamos el costo estimado de la cotización (marcado con *).
 De mi lista de proveedores
 De quién
 De qué compra se descuenta
@@ -2158,6 +2160,7 @@ Hay una cotización vigente que guarda la fecha unos días (no está bloqueada).
 Hecha
 Hecha el {s} · válida hasta el {s}
 Hecho
+Herradura
 Herramientas del plano
 Historia de la compra
 Historial de cambios
@@ -5652,6 +5655,10 @@ sentados
 {s} con IVA · {s} por persona
 {s} tiene {s} {s}. Si la quitas del plano, la mesa y sus invitados siguen en la lista (en "Mesas sin ubicar"). ¿Quitarla del plano?
 ¿Quitar «{s}» de la cotización?
+Ojo: {s} invitados superan la capacidad de {s} {s} de lo que elegiste. Agrega otro espacio o revisa el número.
+¿Bajar {s} % los precios de {s} {s}
+¿Subir {s} % los precios de {s} {s}
+✓ Libre: no hay otros eventos en ese espacio a esa hora.
 Usuarios
 Fecha
 Dirección
