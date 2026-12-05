@@ -16,6 +16,7 @@ spl_autoload_register(function (string $clase): void {
     }
 });
 if (is_file(RAIZ . '/vendor/autoload.php')) require RAIZ . '/vendor/autoload.php';
+require_once RAIZ . '/src/idioma.php';   // Tukán Idiomas: idioma del negocio, nombres de días y meses
 
 // Archivos subidos de las pruebas: carpeta temporal
 if (getenv('TUPLANNER_UPLOADS') === false) {

@@ -170,7 +170,7 @@ def rastrear(c, ua):
             href = html.unescape(href)
             if not href.startswith('/'):
                 href = '/' + href
-            if SALTAR.search(href):
+            if SALTAR.search(href) or 'lang=' in href:
                 continue
             cola.append(href)
     return salida
