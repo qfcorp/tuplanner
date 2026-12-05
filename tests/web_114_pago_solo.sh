@@ -44,7 +44,10 @@ no_contiene "Sin «Pagar con tarjeta»" "$TMP/pag.html" "Pagar con tarjeta"
 no_contiene "… ni la sección" "$TMP/pag.html" 'id="pagar-tarjeta"'
 contiene "Sigue «Cuánto pagas» con Pagar por WhatsApp" "$TMP/pag.html" "Cuánto pagas"
 contiene "… y los otros planes por cotización" "$TMP/pag.html" "Todos los módulos, con el Asistente IA · precio por cotización"
-sed -e 's/name="csrf" value="[^"]*"/CSRF/g' "$TMP/pag.html" > "$TMP/plan_sin_panel.html"
+# (4 dic 2026) La campanita de Avisos de Tukán (de «<style>.tkav-raiz» a «})();</script>») solo sale con el conector al Panel configurado:
+# no cuenta como diferencia de la página. Se comparan sin espacios ni saltos de línea (la campanita parte la línea del encabezado).
+normalizar_pagina() { sed -e 's/name="csrf" value="[^"]*"/CSRF/g' -e '/^<style>\.tkav-raiz/,/^})();<\/script>/d' "$1" | tr -d ' \n' | sed 's#<!--/\?notr-->##g' | sed 's/>/>\n/g'; echo; }
+normalizar_pagina "$TMP/pag.html" > "$TMP/plan_sin_panel.html"
 get "r=planes&plux=aprobado" > /dev/null
 no_contiene "Sin Panel, ?plux=aprobado no muestra nada" "$TMP/pag.html" "Pago recibido"
 r=$(post "r=planes" -d accion=pagar_tarjeta -d plan=esencial -d periodo=mensual)
@@ -58,7 +61,7 @@ panel_modo false
 entrar "$EB" claveSegura1
 check "Mi plan abre" "200" "$(get "r=planes")"
 no_contiene "Apagado: sin «Pagar con tarjeta»" "$TMP/pag.html" "Pagar con tarjeta"
-sed -e 's/name="csrf" value="[^"]*"/CSRF/g' "$TMP/pag.html" > "$TMP/plan_apagado.html"
+normalizar_pagina "$TMP/pag.html" > "$TMP/plan_apagado.html"
 check "Apagado: la página es EXACTAMENTE la misma que sin Panel" "" "$(diff "$TMP/plan_sin_panel.html" "$TMP/plan_apagado.html" | head -5)"
 check "El Panel recibió la pregunta «estado» firmada, con el negocio y el correo del dueño" "estado|$NB|$EB" "$(ps_pedido accion)|$(ps_pedido cliente_id)|$(ps_pedido _email)"
 r=$(post "r=planes" -d accion=pagar_tarjeta -d plan=esencial -d periodo=mensual)
@@ -67,7 +70,7 @@ get "r=planes" > /dev/null
 contiene "… y explica que no está disponible" "$TMP/pag.html" "El pago con tarjeta no está disponible por ahora"
 panel_modo true true true
 check "Panel caído (error 503): Mi plan abre" "200" "$(get "r=planes")"
-sed -e 's/name="csrf" value="[^"]*"/CSRF/g' "$TMP/pag.html" > "$TMP/plan_caido.html"
+normalizar_pagina "$TMP/pag.html" > "$TMP/plan_caido.html"
 check "Caído: la página es EXACTAMENTE la misma que sin Panel" "" "$(diff "$TMP/plan_sin_panel.html" "$TMP/plan_caido.html" | head -5)"
 
 echo "3. Prendido: el cliente Básico ve su plan, los períodos con su precio y «Pagar con tarjeta»"
@@ -222,7 +225,8 @@ TUPLANNER_DB_NAME=$DB TUPLANNER_DB_USER=tuplanner TUPLANNER_DB_PASS=$PGPASSWORD 
 rm -f "$JAR"
 post "r=admin_entrar" --data-urlencode "email=$ADM" --data-urlencode "clave=ClaveDelPanel123" > /dev/null
 check "Ficha del negocio con suscripción activa abre" "200" "$(get "r=admin_negocio&id=$NB")"
-mods_post() { local n=$1; shift; local a=(); for m in "$@"; do a+=(-d "modulo[$m]=1"); done; post_desde "r=admin_negocio&id=$n" "r=admin_negocio&id=$n&accion=modulos" "${a[@]}" -d precio_acordado= > /dev/null; }
+# (4 dic 2026) Avisos de Tukán va siempre encendido: la ficha del negocio lo manda marcado.
+mods_post() { local n=$1; shift; local a=(-d "modulo[avisos_tukan]=1"); for m in "$@"; do a+=(-d "modulo[$m]=1"); done; post_desde "r=admin_negocio&id=$n" "r=admin_negocio&id=$n&accion=modulos" "${a[@]}" -d precio_acordado= > /dev/null; }
 ps_cambiar() { grep -c '"accion":"cambiar"' "$PSIM/pedidos.log" 2>/dev/null || true; }
 HASTA=$(php -r 'echo date("d/m/Y", strtotime(json_decode((string) file_get_contents($argv[1]), true)[0]["pagado_hasta"]));' "$PSIM/cobros.json")
 mods_post $NB paquetes contratos portal_cliente plano asistente_ia

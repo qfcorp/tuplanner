@@ -152,7 +152,7 @@ if (es_post()) {
             $codigo = (string) ($_POST['plan'] ?? '');
             $pm = modulos()->planes()[$codigo] ?? null;
             if (!$pm || $codigo === (string) $u['plan_codigo']) throw new RuntimeException('Ese plan no existe.');
-            $faltan = array_values(array_diff($pm['todos'] ? array_keys(modulos()->catalogo()) : $pm['modulos'], modulos()->estado($nid)['pagados']));
+            $faltan = array_values(array_diff(Modulos::aLaVenta($pm['todos'] ? array_keys(modulos()->catalogo()) : $pm['modulos']), modulos()->estado($nid)['pagados']));
             if (!$faltan) throw new RuntimeException('Ese plan no te suma módulos. Escríbenos por WhatsApp y te ayudamos.');
             $nombrePlan = $pm['nombre'];
             modulos()->pedir($nid, (int) $u['id'], $faltan, trim('Pide cotización del plan ' . $nombrePlan . '. ' . campo('nota')));
@@ -162,7 +162,7 @@ if (es_post()) {
         }
         if ($accion !== 'pedir') throw new RuntimeException('Acción no válida.');
         $mid = (string) ($_POST['modulo'] ?? '');
-        if (!Modulos::existe($mid)) throw new RuntimeException('Ese módulo no existe.');
+        if (!Modulos::existe($mid) || in_array($mid, Modulos::INCLUIDOS_EN_TODOS, true)) throw new RuntimeException('Ese módulo no existe.');   // los que todo plan trae (Avisos de Tukán) no se piden
         // Planes de $20 y $45 (migración 112): si su plan aún tiene módulos por elegir, es uno de esos (incluido en su plan)
         $eligeIncluido = modulos()->estado($nid)['por_elegir'] > 0 && !in_array($mid, Modulos::FUERA_DEL_CUPO, true);
         if (en_app_ios() && !$eligeIncluido) throw new RuntimeException(NO_EN_APP_IOS);   // iPhone: solo se eligen los incluidos (no se cotiza)
@@ -180,7 +180,7 @@ if (es_post()) {
 $p = planes();
 $mods = modulos();
 $estadoMod = $mods->estado($nid);
-$catalogo = $mods->catalogo();
+$catalogo = array_diff_key($mods->catalogo(), array_flip(Modulos::INCLUIDOS_EN_TODOS));   // lo que se ofrece: sin los módulos que todo plan trae (Avisos de Tukán)
 $planesMod = $mods->planes();
 $precios = [];
 foreach (['mensual', 'semestral', 'anual'] as $per) $precios[$per] = $p->cotizarNegocio($nid, (string) $u['plan_codigo'], $per);

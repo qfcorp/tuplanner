@@ -5,8 +5,6 @@ declare(strict_types=1);
 if (parse_url((string) ($_SERVER['REQUEST_URI'] ?? '/'), PHP_URL_PATH) === '/.well-known/assetlinks.json') {
     define('TUKAN_SIN_SESION', true);
     require dirname(__DIR__) . '/app/bootstrap.php';
-tukan_idioma_iniciar();   // si el idioma no es español, la página se traduce al final (JSON, PDF y descargas no)
-i18n_fechas_iniciar();    // y las fechas salen en el idioma elegido
     \TuPlanner\AppAndroid::responder();
 }
 // (10 nov 2026) Manual y guía de primeros pasos, públicos y sin sesión: /manual.pdf y /primeros_pasos.pdf salen de docs/.
@@ -27,6 +25,9 @@ if (isset($pdfPublicos[$rutaPdf])) {
     exit;
 }
 require dirname(__DIR__) . '/app/bootstrap.php';
+tukan_avisos_iniciar();   // Avisos de Tukán: atiende ?tukan_avisos=lista|evento (JSON) y termina; va ANTES del idioma para que no se traduzca
+tukan_idioma_iniciar();   // si el idioma no es español, la página se traduce al final (JSON, PDF y descargas no)
+i18n_fechas_iniciar();    // y las fechas salen en el idioma elegido
 
 /*
  * Rutas de TuPlanner: /?r=<ruta>. Cada ruta es un archivo app/paginas/<ruta>.php

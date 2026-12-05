@@ -658,5 +658,19 @@
 "✓ Libre: no hay otros eventos en ese lugar a esa hora.": "✓ Free: there are no other events in that place at that time.",
 "✓ Suman 100 %": "✓ They add up to 100 %",
 "✓ agregado": "✓ added",
-"✓ igual al valor del evento": "✓ equal to the event value"
+"✓ igual al valor del evento": "✓ equal to the event value",
+"Avisos": "Alerts",
+"Entendido": "Understood",
+"No mostrar más": "Don't show again",
+"Urgente": "Urgent",
+"Novedad": "News",
+"Promoción": "Promotion",
+"Recordatorio": "Reminder",
+"No tienes avisos.": "You have no alerts.",
+"Marcar todo como leído": "Mark all as read",
+"Aviso nuevo": "New alert",
+"Aviso urgente sin leer": "Unread urgent alert",
+"Ver aviso": "View alert",
+"Avisos de Tukán": "Tukán notices",
+"Las novedades, promociones y recordatorios de Tukán Software llegan a los administradores en una ventana al entrar (una por día) y en la campanita. Va en todos los planes; se puede apagar.": "News, promotions and reminders from Tukán Software reach the administrators in a window when they sign in (one a day) and in the bell. It comes in every plan; it can be turned off."
 }

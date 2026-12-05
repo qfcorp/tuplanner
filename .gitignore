@@ -16,3 +16,6 @@ uploads/
 
 # Copias de los negocios borrados (papelera del Panel Tukán Central)
 respaldos/
+
+# Avisos de Tukán: copia local y lo leído por cada administrador (src/tukan_avisos.php)
+datos/

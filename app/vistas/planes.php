@@ -161,7 +161,7 @@ $conTarjeta = fn(string $cod) => !empty($tarjeta) && !$tarjeta['suscripcion'] &&
                 <fieldset class="mp-plan mp-plan-pagar <?= $suyo ? 'actual' : '' ?>" id="pagar-<?= e($cod) ?>">
                     <legend><strong>Plan <?= e($tarjeta['planes'][$cod]) ?></strong><?= $suyo ? ' <small class="suave">(el tuyo)</small>' : '' ?></legend>
                     <p class="mp-plan-que"><?= $tPm ? ($tPm['todos'] ? 'Todos los módulos' . (in_array('asistente_ia', $tPm['modulos'], true) ? ', con el Asistente IA' : '')
-                          : ($tPm['modulos_elegir'] > 0 ? 'La base + ' . (int) $tPm['modulos_elegir'] . ' módulos que tú eliges' : 'La base + ' . count($tPm['modulos']) . ' módulos')) : '' ?>.</p>
+                          : ($tPm['modulos_elegir'] > 0 ? 'La base + ' . (int) $tPm['modulos_elegir'] . ' módulos que tú eliges' : 'La base + ' . count(Modulos::aLaVenta($tPm['modulos'])) . ' módulos')) : '' ?>.</p>
                     <p class="mp-plan-cuenta"><?= $tInc['precio_acordado'] !== null ? 'Precio acordado con Tukán: '
                         : 'Plan ' . dinero($tInc['precio_plan']) . ($tInc['precio_extra'] > 0 ? ' + tus módulos extra ' . dinero($tInc['precio_extra']) : '') . ($tInc['descuento'] > 0 ? ' − módulos quitados ' . dinero($tInc['descuento']) : '') . ' = ' ?><strong><?= dinero($tInc['mensual']) ?> + IVA al mes</strong></p>
                     <?php foreach ($ops as $per => $c): $marcar = $cod . '|' . $per === $marcadoDef; ?>
@@ -270,7 +270,7 @@ $conTarjeta = fn(string $cod) => !empty($tarjeta) && !$tarjeta['suscripcion'] &&
             <div class="mp-plan <?= $pl['codigo'] === $u['plan_codigo'] ? 'actual' : '' ?>">
                 <h3>Plan <?= e($pl['nombre']) ?><?= $pl['codigo'] === $u['plan_codigo'] ? ' <small class="suave">(el tuyo)</small>' : '' ?></h3>
                 <p><?= $pm['todos'] ? 'Todos los módulos' . (in_array('asistente_ia', $pm['modulos'], true) ? ', con el Asistente IA' : '')
-                       : ($pm['modulos_elegir'] > 0 ? 'La base + ' . ($pm['modulos'] ? count($pm['modulos']) . ' módulos + ' : '') . $pm['modulos_elegir'] . ' módulos que tú eliges' : count($pm['modulos']) . ' módulos') ?><?= $pl['codigo'] === $u['plan_codigo'] || $conTarjeta($pl['codigo']) ? '' : ' · precio por cotización' ?></p>
+                       : ($pm['modulos_elegir'] > 0 ? 'La base + ' . (Modulos::aLaVenta($pm['modulos']) ? count(Modulos::aLaVenta($pm['modulos'])) . ' módulos + ' : '') . $pm['modulos_elegir'] . ' módulos que tú eliges' : count(Modulos::aLaVenta($pm['modulos'])) . ' módulos') ?><?= $pl['codigo'] === $u['plan_codigo'] || $conTarjeta($pl['codigo']) ? '' : ' · precio por cotización' ?></p>
                 <p><?= $pl['max_espacios'] ? 'Hasta ' . (int) $pl['max_espacios'] . ' espacios' : 'Espacios sin límite' ?> · <?= $pl['max_usuarios'] ? 'hasta ' . (int) $pl['max_usuarios'] . ' usuarios' : 'usuarios sin límite' ?></p>
                 <p><?= e($pl['descripcion'] ?? '') ?></p>
                 <?php if ($mejora && $pl['codigo'] === $mejora['plan']): ?>
@@ -280,7 +280,7 @@ $conTarjeta = fn(string $cod) => !empty($tarjeta) && !$tarjeta['suscripcion'] &&
                     <p><a data-ico="flecha" class="boton tk-boton boton-chico chico" href="#pagar-<?= e($pl['codigo']) ?>">Elegir este plan y pagar con tarjeta</a></p>
                 <?php endif; ?>
                 <?php if ($pl['codigo'] !== $u['plan_codigo']): ?>
-                    <?php $faltanPlan = array_diff($pm['todos'] ? array_keys($catalogo) : $pm['modulos'], $me['pagados']); ?>
+                    <?php $faltanPlan = array_diff(Modulos::aLaVenta($pm['todos'] ? array_keys($catalogo) : $pm['modulos']), $me['pagados']); ?>
                     <?php if ($faltanPlan): ?>
                         <form method="post"><?= campo_csrf() ?><input type="hidden" name="accion" value="pedir_plan"><input type="hidden" name="plan" value="<?= e($pl['codigo']) ?>">
                             <button data-ico="enviar" class="boton tk-boton boton-claro secundario boton-chico chico" type="submit">Pedir cotización</button></form>

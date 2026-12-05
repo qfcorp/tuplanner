@@ -60,7 +60,7 @@
             <fieldset class="adm-mod-grupo"><legend>Plan <?= e($pm['nombre']) ?> · <?= dinero($pm['precio_mensual']) ?></legend>
                 <label class="adm-mod-item"><input type="checkbox" name="plan_todos[<?= $pc ?>]" value="1" <?= $pm['todos'] ? 'checked' : '' ?>>
                     <span class="adm-mod-nombre"><strong>Todos los módulos</strong><small>También los que se agreguen después</small></span></label>
-                <?php foreach ($catalogo as $m): ?>
+                <?php foreach ($catalogo as $m): if (in_array($m['id'], TuPlanner\Modulos::INCLUIDOS_EN_TODOS, true)) continue; /* lo trae todo plan (Avisos de Tukán) */ ?>
                     <label class="adm-mod-item"><input type="checkbox" name="plan_mod[<?= $pc ?>][<?= e($m['id']) ?>]" value="1" <?= in_array($m['id'], $pm['modulos'], true) ? 'checked' : '' ?>>
                         <span class="adm-mod-nombre"><?= e($m['icono']) ?> <?= e($m['nombre']) ?></span></label>
                 <?php endforeach; ?>

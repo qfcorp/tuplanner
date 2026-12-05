@@ -130,7 +130,8 @@ def entrar(c, ua):
     return s
 
 
-SALTAR = re.compile(r'r=(salir|logout|cerrar|admin_salir|admin_volver|cliente_salir|exportar)\b|csv=1|pdf=1|descargar=1|imprimir=1|accion='
+# (4 dic 2026) «lang=» (el selector de idioma de la barra de arriba): esta revisión lee el texto en español; al cambiar de idioma todas las pantallas siguientes salen traducidas
+SALTAR = re.compile(r'r=(salir|logout|cerrar|admin_salir|admin_volver|cliente_salir|exportar)\b|csv=1|pdf=1|descargar=1|imprimir=1|accion=|[?&]lang='
                     + ''.join('|' + x for x in CFG.get('saltar', [])))
 
 

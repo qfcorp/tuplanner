@@ -101,6 +101,31 @@ tukan_idioma_config([
 ]);
 if (getenv('IDIOMA_FALTANTES')) register_shutdown_function(fn() => tukan_idioma_faltante('', true));   // pruebas: guardar también lo de los PDF
 
+// 5) Avisos de Tukán (copia sin cambios de tukan-central/compartido/tukan_avisos.php; guía: compartido/LEEME_AVISOS.md; docs/AVISOS_TUKAN.md).
+//    Solo el DUEÑO y los ADMINISTRADORES de un negocio real ven los avisos que Dimitry escribe en el Panel Tukán Central: una ventana al entrar
+//    (máximo una por día) y la campanita 🔔. No los ven: vendedores, coordinadores y consulta, las demos (estado «prueba», incluida la cuenta del
+//    revisor de Google Play), el súper usuario mirando un negocio ni la app de iPhone (Apple 3.1.1: nada de promociones ni pagos).
+//    El módulo «avisos_tukan» (sin precio, en todos los planes) se apaga por negocio desde el Panel Tukán Central o el panel de Tukán.
+//    Si el Panel Tukán Central no contesta, todo sigue igual: la consulta se hace desde el JavaScript, con tiempos cortos.
+require_once RAIZ . '/src/tukan_avisos.php';
+tukan_avisos_config([
+    'dir'     => getenv('TUPLANNER_AVISOS') ?: RAIZ . '/datos/avisos',   // fuera de public/, con permiso de escribir (deploy/instalar.sh la crea)
+    'admin'   => function (): ?array {
+        if (empty($_SESSION['usuario_id']) || !empty($_SESSION['admin_viendo']) || en_app_ios()) return null;
+        $u = usuario();
+        if (!$u || !es_admin_total($u) || ($u['estado'] ?? '') === 'prueba' || ($u['negocio'] ?? '') === \TuPlanner\DemoGoogle::NEGOCIO) return null;
+        return ['id' => (string) $u['id'], 'nombre' => (string) $u['nombre']];
+    },
+    'cliente' => function (): ?array {
+        $u = usuario();
+        return $u ? ['ref' => (string) $u['negocio_id'], 'plan' => (string) $u['plan_codigo']] : null;
+    },
+    'activo'  => function (): bool {
+        $u = usuario();
+        return $u !== null && modulo_activo($u, 'avisos_tukan');   // el módulo por negocio (sin precio, en todos los planes)
+    },
+]);
+
 /**
  * Idioma del cliente final: clientes.idioma › negocios.idioma › español. Para PDF, correos, WhatsApp y el portal.
  * Si no hay base de datos o falta la columna (antes de la migración 120) devuelve español.

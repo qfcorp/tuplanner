@@ -540,3 +540,18 @@ Evento {s} · {n}/{n}/{n} · Estado: Firmado
 Recibo N.º {n} · emitido el {n}/{n}/{n} {n} · {s}
 Cédula / RUC {n}
 Boda · {s}
+Avisos
+Entendido
+No mostrar más
+Cerrar
+Urgente
+Novedad
+Promoción
+Recordatorio
+No tienes avisos.
+Marcar todo como leído
+Aviso nuevo
+Aviso urgente sin leer
+Ver aviso
+Avisos de Tukán
+Las novedades, promociones y recordatorios de Tukán Software llegan a los administradores en una ventana al entrar (una por día) y en la campanita. Va en todos los planes; se puede apagar.

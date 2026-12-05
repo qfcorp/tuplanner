@@ -73,6 +73,8 @@ final class Modulos
         'telegram' => ['Avisos por Telegram', '📲', 'Pagos, firmas, consultas nuevas, cuotas por cobrar y seguimientos del día llegan solos al celular del equipo.', 5.0, [], 'conexiones'],
         'exportar' => ['Exportar a Excel y Google Calendar', '📤', 'Descarga eventos, cobros y reportes para Excel y ve tus eventos en Google Calendar.', 3.0, [], 'conexiones'],
         'facturacion' => ['Factura electrónica con TuFactura', '🧾', 'Próximamente. TuFactura (facturación electrónica del SRI): cada pago del evento saldrá como factura electrónica autorizada por el SRI, a nombre de tu cliente, con un toque o sola al registrarlo, y le llegará por correo con el PDF y el XML.', 0.0, [], 'gestion'],
+        // Avisos de Tukán (4 dic 2026): sin precio, en todos los planes (INCLUIDOS_EN_TODOS); Tukán lo apaga por cliente.
+        'avisos_tukan' => ['Avisos de Tukán', '🔔', 'Las novedades, promociones y recordatorios de Tukán Software llegan a los administradores en una ventana al entrar (una por día) y en la campanita. Va en todos los planes; se puede apagar.', 0.0, [], 'conexiones'],
         // Incluido en Completo. En Básico es un extra de $3 al mes que no cuenta entre los 3 módulos a elegir (migración 112).
         'asistente_ia' => ['Asistente IA', '✨', 'Lee fotos de documentos y llena los datos por usted, y responde las dudas al instante. Arma la cotización a partir del mensaje de WhatsApp del cliente.', 3.0, [], 'extras'],
     ];
@@ -83,6 +85,12 @@ final class Modulos
      * se encienden uno por uno como extra (súper usuario, Panel Tukán Central o pedido aprobado).
      */
     public const SOLO_A_PEDIDO = ['asistente_ia', 'facturacion'];   // facturacion (9 nov 2026): TuFactura se vende aparte; desde el 12 nov 2026 «Próximamente» (sin precio)
+
+    /**
+     * Módulos que TODO plan trae (aunque su lista de módulos sea corta o esté vacía), sin precio, sin gastar los «módulos a elegir» y
+     * sin ofrecerse a la venta: Tukán los apaga por cliente (entonces cuentan como «quitados», con descuento 0). Avisos de Tukán (4 dic 2026).
+     */
+    public const INCLUIDOS_EN_TODOS = ['avisos_tukan'];
 
     /**
      * Planes de $20 y $45 (migración 112): el plan Básico trae `planes.modulos_elegir` módulos a elección del cliente y cada
@@ -187,6 +195,18 @@ final class Modulos
         return array_values(array_intersect(array_keys(self::CATALOGO), $ids));
     }
 
+    /** Suma a una lista de módulos los que todo plan trae (INCLUIDOS_EN_TODOS), en el orden del catálogo. */
+    public static function conIncluidos(array $ids): array
+    {
+        return array_values(array_intersect(array_keys(self::CATALOGO), array_merge($ids, self::INCLUIDOS_EN_TODOS)));
+    }
+
+    /** Los módulos que se ofrecen y se comparan al vender (sin los que todo plan trae). */
+    public static function aLaVenta(array $ids): array
+    {
+        return array_values(array_diff($ids, self::INCLUIDOS_EN_TODOS));
+    }
+
     /** Los módulos que trae "*" (todos menos los que son solo a pedido). */
     public static function todos(): array
     {
@@ -196,7 +216,8 @@ final class Modulos
     /** Cómo se guarda la lista de un plan: "*" si trae todos, "*,asistente_ia" si además trae uno a pedido, o "a,b,c". */
     public static function csvPlan(array $ids): string
     {
-        if (array_diff(self::todos(), $ids)) return self::csv($ids);
+        $ids = self::aLaVenta($ids);   // los que todo plan trae no se guardan en la lista del plan
+        if (array_diff(self::aLaVenta(self::todos()), $ids)) return self::csv($ids);
         $extra = array_values(array_intersect(self::SOLO_A_PEDIDO, $ids));
         return '*' . ($extra ? ',' . self::csv($extra) : '');
     }
@@ -244,7 +265,7 @@ final class Modulos
         $r = [];
         foreach ($this->db->query('SELECT codigo, nombre, precio_mensual, modulos, modulos_elegir, precio_modulo_extra FROM planes ORDER BY precio_mensual, codigo')->fetchAll() as $p) {
             $r[$p['codigo']] = ['codigo' => (string) $p['codigo'], 'nombre' => (string) $p['nombre'], 'precio_mensual' => round((float) $p['precio_mensual'], 2),
-                                'modulos' => self::parse($p['modulos']), 'todos' => str_starts_with(trim((string) $p['modulos']), '*'),
+                                'modulos' => self::conIncluidos(self::parse($p['modulos'])), 'todos' => str_starts_with(trim((string) $p['modulos']), '*'),
                                 'modulos_elegir' => max(0, (int) $p['modulos_elegir']),
                                 'precio_modulo_extra' => $p['precio_modulo_extra'] === null ? null : round((float) $p['precio_modulo_extra'], 2)];
         }
@@ -324,7 +345,7 @@ final class Modulos
         $demo = self::enDemo($n);
         $demoTodos = $demo && $n['modulos_prueba'] === null;
         $activos = $demo ? ($demoTodos ? array_values(array_unique(array_merge(self::todos(), array_intersect($pagados, self::SOLO_A_PEDIDO))))
-                              : self::respetarDependencias(self::parse($n['modulos_prueba']))) : $pagados;
+                              : self::respetarDependencias(array_merge(self::parse($n['modulos_prueba']), array_diff(self::INCLUIDOS_EN_TODOS, $quitados)))) : $pagados;
         $activos = array_values(array_intersect(array_keys($cat), $activos));   // en el orden del catálogo
         // Planes de $20 y $45 (migración 112): los primeros `modulos_elegir` extra (en el orden del catálogo) van en el precio
         // del plan; los demás cuestan `precio_modulo_extra` (o su precio del catálogo). Los de FUERA_DEL_CUPO, a su precio del catálogo.

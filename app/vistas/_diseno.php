@@ -56,6 +56,7 @@ $modulosJs = glob(RAIZ . '/public/assets/mod_*.js') ?: [];
     <div class="tk-usuario">
         <?= tukan_idioma_selector() ?>
     <?php if ($u): ?>
+        <?= tukan_avisos_html() /* Avisos de Tukán: campanita 🔔 solo para dueño y administradores */ ?>
         <a class="tk-nombre" href="<?= e(url('mi_cuenta')) ?>" title="Mi cuenta">👤 <?= e($u['nombre']) ?></a>
         <span class="tk-rol"><?= e(\TuPlanner\Usuarios::ROLES[$u['rol']] ?? $u['rol']) ?></span>
         <a class="tk-salir" href="<?= e(url('salir')) ?>" title="Cerrar sesión">Salir</a>
