@@ -91,6 +91,7 @@ en Mi plan solo ve el precio de lo que ya paga). Se cambian en Panel Tukán → 
 | Metas y reportes avanzados | Metas de ventas, embudo, ganancia por evento, comisiones | — |
 | Avisos por Telegram | Pagos, firmas, consultas, cuotas y seguimientos al celular | — |
 | Exportar a Excel y Google Calendar | Descargas para Excel y calendario externo | — |
+| Avisos de Tukán (incluido en todos los planes, sin precio; Tukán lo apaga por negocio) | Novedades, promociones y recordatorios de Tukán Software para el dueño y los administradores: ventana al entrar (una por día) y campanita 🔔. Ver [docs/AVISOS_TUKAN.md](docs/AVISOS_TUKAN.md) | — |
 | Planificación | Lista de tareas por meses (organizador y cliente) y "Tu planificación" en el portal | — |
 | Presupuesto por proveedor | Partidas por proveedor, pagos directos del cliente, honorarios, dinero del evento | Planificación |
 | Comisiones de proveedores | Comisiones por cobrar y cobradas, recordatorio por WhatsApp | Presupuesto por proveedor |

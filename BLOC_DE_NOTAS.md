@@ -1,6 +1,15 @@
 # Bloc de notas — TuPlanner (wedding planners y organizadores de eventos · marca Tukán)
 
-Última actualización: 29 de noviembre de 2026
+Última actualización: 4 de diciembre de 2026
+
+## Avisos de Tukán (4 dic 2026)
+- Hecho: ventana al entrar (una por día) + campanita 🔔 para el dueño y los administradores, con los mensajes que Dimitry escribe en el Panel Tukán Central → Más → Avisos. Pieza compartida `src/tukan_avisos.php` (copia sin cambios); guía en `docs/AVISOS_TUKAN.md`.
+- Módulo `avisos_tukan` (sin precio, en todos los planes con `Modulos::INCLUIDOS_EN_TODOS`, apagable por negocio, no se ofrece en Mi plan, registro ni editor de planes, no gasta los 3 módulos a elegir del Básico). Hay un menú «Avisos» de siempre (notificaciones internas): son cosas distintas.
+- No lo ven: vendedor, coordinador, consulta, demos (estado «prueba» y la cuenta del revisor de Google), súper usuario mirando, app de iPhone.
+- **Arreglo de paso:** en `public/index.php` las líneas `tukan_idioma_iniciar()` e `i18n_fechas_iniciar()` habían quedado por error DENTRO del bloque de `assetlinks.json` y no corrían en las pantallas normales (el idioma no se aplicaba). Ahora van después de cargar el arranque, con `tukan_avisos_iniciar()` antes.
+- Pruebas: `tests/logica_140_avisos_tukan.php` y `tests/prueba_web_avisos.sh` (Chromium real con un Panel de prueba). Se actualizaron los conteos de módulos de las pruebas de lógica y `web_98_modulos.sh`.
+- Manual: capítulo 18c «Avisos de Tukán» (PDF regenerado). La presentación de ventas no se tocó.
+- Falta en el servidor: volver a correr `deploy/instalar.sh` (crea `datos/avisos`) y que el programa esté conectado al Panel (`deploy/conectar_central.sh`). No hay migración nueva.
 
 ## 29 nov 2026 — App de iPhone: sin plan, demo ni precios de Tukán (revisión estricta, igual que TuGym y TuCondominio)
 - Regla 3.1.1 de Apple y del dueño: dentro de la app de iPhone (`en_app_ios()`) NO se ve nada de planes, precios de Tukán, demo, periodo de
