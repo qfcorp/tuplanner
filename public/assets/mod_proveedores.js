@@ -83,7 +83,7 @@ document.addEventListener('DOMContentLoaded', () => {
             const j = await r.json();
             if (n !== pedido) return;   // llegó una respuesta vieja
             if (j.ok) { vista.innerHTML = j.html; error.hidden = true; }
-            else { error.textContent = j.error || 'Revisa los valores.'; error.hidden = false; }
+            else { error.textContent = j.error || TR('Revisa los valores.'); error.hidden = false; }
         } catch (e) { /* sin conexión: queda el botón "Ver cómo quedaría" */ }
     };
     form.addEventListener('input', () => {

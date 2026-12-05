@@ -2,5 +2,14 @@
 <title>Sin internet · TuPlanner</title>
 <style>body{font-family:system-ui,sans-serif;background:#F6F3F2;color:#1F1A1C;display:grid;place-items:center;min-height:100vh;margin:0;padding:16px;text-align:center}
 .caja{background:#fff;border-radius:12px;padding:28px;max-width:420px;box-shadow:0 1px 3px rgba(0,0,0,.1)}h1{color:#6B2D3C;font-size:1.4rem}button{background:#6B2D3C;color:#fff;border:0;border-radius:8px;padding:12px 20px;font-size:1rem}</style>
-</head><body><div class="caja"><h1>No hay conexión a internet</h1><p>TuPlanner necesita internet para mostrar tus eventos al día. Revisa tu conexión y vuelve a intentar.</p>
-<button onclick="location.reload()">Intentar de nuevo</button></div></body></html>
+</head><body><div class="caja"><h1 id="t">No hay conexión a internet</h1><p id="p">TuPlanner necesita internet para mostrar tus eventos al día. Revisa tu conexión y vuelve a intentar.</p>
+<button id="b" onclick="location.reload()">Intentar de nuevo</button></div>
+<script>
+// Sin internet no se puede traducir en el servidor: se elige por la cookie de idioma o el idioma del celular (si no hay, español).
+(function(){var T={en:['No internet connection','TuPlanner needs internet to show your events up to date. Check your connection and try again.','Try again'],
+fr:['Pas de connexion internet','TuPlanner a besoin d’internet pour afficher vos événements à jour. Vérifiez votre connexion et réessayez.','Réessayer'],
+pt:['Sem conexão com a internet','O TuPlanner precisa de internet para mostrar seus eventos atualizados. Verifique sua conexão e tente de novo.','Tentar de novo'],
+it:['Nessuna connessione a internet','TuPlanner ha bisogno di internet per mostrare i tuoi eventi aggiornati. Controlla la connessione e riprova.','Riprova']};
+var m=document.cookie.match(/(?:^|; )idioma=([a-z]{2})/);var l=m?m[1]:(navigator.language||'es').slice(0,2).toLowerCase();var x=T[l];
+if(x){document.documentElement.lang=l;document.getElementById('t').textContent=x[0];document.getElementById('p').textContent=x[1];document.getElementById('b').textContent=x[2];}})();
+</script></body></html>

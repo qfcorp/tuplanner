@@ -13,9 +13,9 @@ document.addEventListener('DOMContentLoaded', () => {
             try {
                 await navigator.clipboard.writeText(b.dataset.copiar);
                 const antes = b.textContent;
-                b.textContent = '¡Copiado!';
+                b.textContent = TR('¡Copiado!');
                 setTimeout(() => { b.textContent = antes; }, 1600);
-            } catch (e) { prompt('Copia este enlace:', b.dataset.copiar); }
+            } catch (e) { prompt(TR('Copia este enlace:'), b.dataset.copiar); }
         });
     });
 
@@ -110,7 +110,7 @@ document.addEventListener('DOMContentLoaded', () => {
             const c = cot[plan.value]?.[periodo.value];
             if (c) {
                 monto.placeholder = Number(c.monto).toFixed(2);
-                ayuda.textContent = `Vacío = precio normal ($${Number(c.monto).toFixed(2).replace('.', ',')} por ${c.meses_recibidos} ${c.meses_recibidos === 1 ? 'mes' : 'meses'}).`;
+                ayuda.textContent = TRF('Vacío = precio normal (${s} por {s} {s}).', Number(c.monto).toFixed(2).replace('.', ','), c.meses_recibidos, c.meses_recibidos === 1 ? TR('mes') : TR('meses'));
             }
             dominio.hidden = periodo.value !== 'anual';
         };

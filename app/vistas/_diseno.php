@@ -56,8 +56,11 @@ $modulosJs = glob(RAIZ . '/public/assets/mod_*.js') ?: [];
     <div class="tk-usuario">
         <a class="tk-nombre" href="<?= e(url('mi_cuenta')) ?>" title="Mi cuenta">👤 <?= e($u['nombre']) ?></a>
         <span class="tk-rol"><?= e(\TuPlanner\Usuarios::ROLES[$u['rol']] ?? $u['rol']) ?></span>
+        <?= tukan_idioma_selector() ?>
         <a class="tk-salir" href="<?= e(url('salir')) ?>" title="Cerrar sesión">Salir</a>
     </div>
+    <?php else: ?>
+    <div class="tk-usuario"><?= tukan_idioma_selector() ?></div>
     <?php endif; ?>
 </header>
 <div class="tk-cuerpo">
@@ -104,6 +107,7 @@ $modulosJs = glob(RAIZ . '/public/assets/mod_*.js') ?: [];
     else echo $tirasArriba . $contenido; ?>
 </main>
 </div>
+<?= idioma_js() ?>
 <script src="/assets/tukan-ui.js?v=<?= filemtime(RAIZ . '/public/assets/tukan-ui.js') ?>" defer></script>
 <script src="/assets/app.js?v=<?= filemtime(RAIZ . '/public/assets/app.js') ?>" defer></script>
 <?php foreach ($modulosJs as $js): ?>
