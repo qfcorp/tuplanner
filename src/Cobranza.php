@@ -224,9 +224,9 @@ final class Cobranza
         foreach ($st->fetchAll() as $g) {
             $g['saldo'] = (float) $g['saldo'];
             $g['dias'] = (int) (new DateTimeImmutable($g['fecha']))->diff($hoy)->format('%r%a');
-            $g['texto'] = 'Hola ' . self::primerNombre($g['cliente']) . ', te saludamos de ' . $this->nombreNegocio($negocioId)
+            $g['texto'] = Idioma::mensaje('Hola ' . self::primerNombre($g['cliente']) . ', te saludamos de ' . $this->nombreNegocio($negocioId)
                 . '. Queremos coordinar la devolución de tu garantía de ' . self::dinero($g['saldo'])
-                . ' del evento "' . $g['evento'] . '". ¿A qué cuenta te la transferimos? ¡Gracias!';
+                . ' del evento "' . $g['evento'] . '". ¿A qué cuenta te la transferimos? ¡Gracias!', Idioma::delEvento($this->db, (int) $g['id']));
             $res[] = $g;
         }
         return $res;
@@ -349,7 +349,11 @@ final class Cobranza
         $mods = (new Modulos($this->db))->activos($negocioId);   // Anexo B: cada grupo y cada enlace, según los módulos encendidos
         $con = fn(string $m) => in_array($m, $mods, true);
         $res = array_fill_keys(array_keys(self::MENSAJES), []);
-        $agregar = function (string $tipo, array $fila, string $para, ?string $tel, string $motivo, string $texto) use (&$res): void {
+        $idiomas = [];
+        $agregar = function (string $tipo, array $fila, string $para, ?string $tel, string $motivo, string $texto) use (&$res, &$idiomas, $negocioId): void {
+            // El mensaje sale en el idioma de quien lo recibe: el cliente (su ficha o, si no, el negocio); el personal, el del negocio
+            $l = $idiomas[$tipo === 'staff' ? 0 : (int) $fila['evento_id']] ??= ($tipo === 'staff' ? Idioma::delNegocio($this->db, $negocioId) : Idioma::delEvento($this->db, (int) $fila['evento_id']));
+            $texto = Idioma::mensaje($texto, $l);
             $res[$tipo][] = [
                 'tipo' => $tipo, 'ref_id' => (int) $fila['ref_id'], 'evento_id' => (int) $fila['evento_id'], 'codigo' => $fila['codigo'],
                 'evento' => $fila['evento'], 'para' => $para, 'telefono' => $tel, 'motivo' => $motivo, 'texto' => $texto,

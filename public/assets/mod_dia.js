@@ -64,7 +64,7 @@
                 if (!resultados.length) {
                     const li = document.createElement('li');
                     li.className = 'vacio';
-                    li.textContent = 'No hay nadie con ese nombre en la lista. Revisa cómo se escribe o busca por el apellido.';
+                    li.textContent = TR('No hay nadie con ese nombre en la lista. Revisa cómo se escribe o busca por el apellido.');
                     lista.appendChild(li);
                     return;
                 }
@@ -74,10 +74,10 @@
                     li.querySelector('strong').textContent = x.nombre;
                     const partes = [];
                     if (x.mesa) partes.push(x.mesa);
-                    partes.push(x.pases + (x.pases === 1 ? ' pase' : ' pases'));
-                    if (x.estado === 'no_asiste') partes.push('dijo que no venía');
-                    else if (x.estado === 'pendiente') partes.push('no confirmó');
-                    if (x.ingresaron) partes.push('entraron ' + x.ingresaron);
+                    partes.push(x.pases + ' ' + (x.pases === 1 ? TR('pase') : TR('pases')));
+                    if (x.estado === 'no_asiste') partes.push(TR('dijo que no venía'));
+                    else if (x.estado === 'pendiente') partes.push(TR('no confirmó'));
+                    if (x.ingresaron) partes.push(TR('entraron {n}').replace('{n}', x.ingresaron));
                     li.querySelector('small').textContent = partes.join(' · ');
                     const form = li.querySelector('form');
                     if (faltan <= 0) {
@@ -149,9 +149,9 @@
                     const r = await fetch(vivo.dataset.diaVivo, { headers: { Accept: 'application/json' }, credentials: 'same-origin' });
                     const d = await r.json();
                     if (d.version && d.version !== vivo.dataset.version) { location.reload(); return; }
-                    if (estado) estado.textContent = 'Actualizado a las ' + d.hora + '. Se actualiza solo cada 20 segundos.';
+                    if (estado) estado.textContent = TR('Actualizado a las {s}. Se actualiza solo cada 20 segundos.').replace('{s}', d.hora);
                 } catch (e) {
-                    if (estado) estado.textContent = 'Sin conexión. Se vuelve a intentar en 20 segundos.';
+                    if (estado) estado.textContent = TR('Sin conexión. Se vuelve a intentar en 20 segundos.');
                 }
             }, 20000);
         }

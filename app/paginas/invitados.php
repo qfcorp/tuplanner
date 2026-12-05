@@ -43,7 +43,7 @@ if (es_post()) {
             $i = $inv->invitado($nid, (int) ($_POST['invitado_id'] ?? 0));
             if (!$i || (int) $i['evento_id'] !== $id) throw new RuntimeException('No se encontró al invitado.');
             $inv->marcarInvitacionEnviada($nid, (int) $i['id']);
-            header('Location: ' . DiaEvento::wa($i['telefono'], Invitados::mensajeInvitacion($i, $ev, $negocio, url_completa('invitacion', ['t' => $i['token']]))));
+            header('Location: ' . DiaEvento::wa($i['telefono'], msg_evento(Invitados::mensajeInvitacion($i, $ev, $negocio, url_completa('invitacion', ['t' => $i['token']])), $ev['id'])));
             exit;
         }
         foreach ($inv->accion($nid, $id, $accion, $_POST) as [$texto, $tipo]) aviso($texto, $tipo);

@@ -94,6 +94,14 @@ final class Planos
     }
 
     /** "Mesa 12" -> "12" (para que se lea dentro del círculo); lo demás igual. */
+    /** Una etiqueta del plano en el idioma de quien lo mira (el del PDF si se está armando uno; si no, el de la página). */
+    public static function tr(string $texto): string
+    {
+        Idioma::asegurar();
+        $l = Pdf::$idioma ?? tukan_idioma_actual();
+        return $l === 'es' ? $texto : i18n_texto($texto, $l);
+    }
+
     public static function etiquetaCorta(?string $etq): string
     {
         $etq = trim((string) $etq);
@@ -677,7 +685,7 @@ final class Planos
         $n = fn(float $v) => rtrim(rtrim(number_format($v, 3, '.', ''), '0'), '.');
         $margen = 0.8;
         $svg = '<svg class="' . $h($op['clase'] ?? 'pl-svg-fijo') . '" viewBox="' . $n(-$margen) . ' ' . $n(-$margen) . ' ' . $n($A + 2 * $margen) . ' ' . $n($L + 2 * $margen)
-             . '" role="img" aria-label="' . $h('Plano: ' . $p['nombre'] . ', ' . self::m($A) . ' por ' . self::m($L) . ' metros') . '" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg">'
+             . '" role="img" aria-label="' . $h(self::tr('Plano: ' . $p['nombre'] . ', ' . self::m($A) . ' por ' . self::m($L) . ' metros')) . '" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg">'
              . '<defs><pattern id="pl-pista-' . $uid . '" width="1" height="1" patternUnits="userSpaceOnUse"><rect width="1" height="1" fill="#EFE4CF"/><rect width=".5" height=".5" fill="#E4D4B4"/><rect x=".5" y=".5" width=".5" height=".5" fill="#E4D4B4"/></pattern></defs>'
              . '<rect x="0" y="0" width="' . $n($A) . '" height="' . $n($L) . '" fill="#FBF9F8" stroke="#4A1E2A" stroke-width=".12"/>';
         // Cuadrícula cada metro (más marcada cada 5)
@@ -710,7 +718,7 @@ final class Planos
             $g .= '<rect x="' . $n(-$an / 2) . '" y="' . $n(-$al / 2) . '" width="' . $n($an) . '" height="' . $n($al) . '" rx="' . ($tipo === 'columna' ? '0' : '.08')
                 . '" fill="' . $fill . '" stroke="' . $borde . '" stroke-width=".06"/>';
         }
-        $texto = $mesa ? self::etiquetaCorta($el['etq']) : ($el['etq'] !== '' ? $el['etq'] : ($tipo === 'columna' ? '' : self::TIPOS[$tipo]['corto']));
+        $texto = $mesa ? self::etiquetaCorta($el['etq']) : ($el['etq'] !== '' ? $el['etq'] : ($tipo === 'columna' ? '' : self::tr(self::TIPOS[$tipo]['corto'])));
         if ($texto !== '') {
             $lado = $tipo === 'texto' ? $al : min($an, $al);
             $tam = max(0.22, min($mesa ? 0.62 : 0.55, $lado * ($mesa ? 0.36 : 0.42)));

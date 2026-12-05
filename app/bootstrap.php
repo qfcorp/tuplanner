@@ -69,6 +69,121 @@ if (PHP_SAPI !== 'cli') {
     }
 }
 
+// 4) Idiomas (Tukán Idiomas, copia sin cambios de tukan-central/compartido): español, inglés, francés, portugués e italiano.
+//    La página se arma en español y se traduce al final con idiomas/xx.php (docs/IDIOMAS.md).
+//    Orden: ?lang= (y se recuerda) › cookie › idioma del usuario › idioma del negocio › español.
+//    Lo que ve el cliente final (portal, PDF, correos, WhatsApp) sale en SU idioma (clientes.idioma › negocios.idioma).
+require_once RAIZ . '/src/tukan_idiomas.php';
+require_once RAIZ . '/src/idioma_extra.php';
+tukan_idioma_config([
+    'dir'       => RAIZ . '/idiomas',
+    'usuario'   => function (): ?string {
+        if (empty($_SESSION['usuario_id'])) return null;
+        $st = db()->prepare('SELECT idioma FROM usuarios WHERE id = ?');
+        $st->execute([(int) $_SESSION['usuario_id']]);
+        return ($v = $st->fetchColumn()) ? (string) $v : null;
+    },
+    'guardar'   => function (string $l): void {
+        if (!empty($_SESSION['usuario_id'])) db()->prepare('UPDATE usuarios SET idioma = ? WHERE id = ?')->execute([$l, (int) $_SESSION['usuario_id']]);
+    },
+    // Sin elegir: lo que fija la página (idioma del cliente en el portal), el del negocio del usuario, o IDIOMA_PRUEBA (solo pruebas)
+    'defecto'   => function (): ?string {
+        if ($p = getenv('IDIOMA_PRUEBA')) return (string) $p;
+        if (!empty($GLOBALS['te_idioma_pagina'])) return (string) $GLOBALS['te_idioma_pagina'];
+        if (!empty($_SESSION['usuario_id'])) {
+            $st = db()->prepare('SELECT n.idioma FROM usuarios u JOIN negocios n ON n.id = u.negocio_id WHERE u.id = ?');
+            $st->execute([(int) $_SESSION['usuario_id']]);
+            if ($v = $st->fetchColumn()) return (string) $v;
+        }
+        return null;
+    },
+    'faltantes' => getenv('IDIOMA_FALTANTES') ?: null,   // SOLO en pruebas: anota lo que no tiene traducción
+]);
+if (getenv('IDIOMA_FALTANTES')) register_shutdown_function(fn() => tukan_idioma_faltante('', true));   // pruebas: guardar también lo de los PDF
+
+/**
+ * Idioma del cliente final: clientes.idioma › negocios.idioma › español. Para PDF, correos, WhatsApp y el portal.
+ * Si no hay base de datos o falta la columna (antes de la migración 120) devuelve español.
+ */
+function idioma_del_cliente(?int $clienteId, ?int $negocioId = null): string
+{
+    return \TuPlanner\Idioma::delCliente(db(), $clienteId, $negocioId);
+}
+
+/**
+ * Idioma con el que sale un PDF pedido por el personal (/?r=pdf&tipo=…&id=…): los documentos del cliente final (cotización, contrato,
+ * anexo, recibo, estado de cuenta, formulario, plano, invitados, mesas) salen en el idioma de ESE cliente; los internos
+ * (hoja del evento, cronograma, orden de compra, estado del proveedor) en el idioma del negocio.
+ */
+function idioma_pdf(string $tipo, int $id, int $negocioId): string
+{
+    $sql = [
+        'cotizacion'    => 'SELECT e.cliente_id FROM cotizaciones x JOIN eventos e ON e.id = x.evento_id WHERE x.id = ? AND x.negocio_id = ?',
+        'contrato'      => 'SELECT e.cliente_id FROM contratos x JOIN eventos e ON e.id = x.evento_id WHERE x.id = ? AND x.negocio_id = ?',
+        'anexo'         => 'SELECT e.cliente_id FROM contrato_anexos x JOIN eventos e ON e.id = x.evento_id WHERE x.id = ? AND x.negocio_id = ?',
+        'recibo'        => 'SELECT e.cliente_id FROM pagos x JOIN eventos e ON e.id = x.evento_id WHERE x.id = ? AND x.negocio_id = ?',
+        'estado_cuenta' => 'SELECT cliente_id FROM eventos WHERE id = ? AND negocio_id = ?',
+        'formulario'    => 'SELECT cliente_id FROM eventos WHERE id = ? AND negocio_id = ?',
+        'invitados'     => 'SELECT cliente_id FROM eventos WHERE id = ? AND negocio_id = ?',
+        'mesas'         => 'SELECT cliente_id FROM eventos WHERE id = ? AND negocio_id = ?',
+        'plano'         => 'SELECT e.cliente_id FROM planos x JOIN eventos e ON e.id = x.evento_id WHERE x.id = ? AND x.negocio_id = ?',
+    ];
+    try {
+        if (isset($sql[$tipo])) {
+            $st = db()->prepare($sql[$tipo]);
+            $st->execute([$id, $negocioId]);
+            if ($c = $st->fetchColumn()) return idioma_del_cliente((int) $c, $negocioId);
+        }
+    } catch (\Throwable) { /* sin dato: el idioma del negocio */ }
+    return idioma_del_negocio($negocioId);
+}
+
+/** Idioma del cliente de un evento (clientes.idioma › negocios.idioma). */
+function idioma_del_evento(int $eventoId): string
+{
+    return \TuPlanner\Idioma::delEvento(db(), $eventoId);
+}
+
+/**
+ * Para las respuestas JSON de las páginas del cliente final (cuestionario, puerta, cronograma en vivo, disponibilidad):
+ * si la persona no eligió idioma, usa el de ese cliente (o el del negocio).
+ */
+function fijar_idioma_publico(?array $ev, ?int $negocioId = null): void
+{
+    if (!empty($_COOKIE['idioma']) || isset(tukan_idiomas()[(string) ($_GET['lang'] ?? '')]) || getenv('IDIOMA_PRUEBA')) return;
+    $GLOBALS['te_idioma_pagina'] = idioma_del_cliente(isset($ev['cliente_id']) ? (int) $ev['cliente_id'] : null, $negocioId ?? (isset($ev['negocio_id']) ? (int) $ev['negocio_id'] : null));
+    tukan_idioma_actual(true);
+}
+
+/** Un mensaje (WhatsApp, correo) para el cliente de un evento: sale en el idioma de ese cliente. */
+function msg_evento(string $texto, int|string|null $eventoId): string
+{
+    return $eventoId ? \TuPlanner\Idioma::mensaje($texto, idioma_del_evento((int) $eventoId)) : $texto;
+}
+
+/** Un mensaje para el personal o los proveedores: sale en el idioma del negocio. */
+function msg_negocio(string $texto, int|string|null $negocioId): string
+{
+    return $negocioId ? \TuPlanner\Idioma::mensaje($texto, idioma_del_negocio((int) $negocioId)) : $texto;
+}
+
+/** Idioma del negocio (para lo que no es de un cliente: proveedores, personal, documentos internos). */
+function idioma_del_negocio(?int $negocioId): string
+{
+    return $negocioId ? \TuPlanner\Idioma::delNegocio(db(), $negocioId) : 'es';
+}
+
+/** Frases que escribe el JavaScript con TR('…') (public/assets/*.js). La lista sale de idiomas/js.txt (la arma bin/idiomas.php). */
+function frases_js(): array
+{
+    static $f = null;
+    if ($f === null) {
+        $a = RAIZ . '/idiomas/js.txt';
+        $f = is_file($a) ? array_values(array_filter(array_map(fn($l) => rtrim($l, "\r\n"), file($a) ?: []), fn($l) => $l !== '')) : [];
+    }
+    return $f;
+}
+
 /**
  * ¿Se está usando dentro de la app de Android (Google Play)? Ahí no se muestran precios del software, planes para comprar,
  * «Pedir cotización», «Renovar» ni enlaces para pagar el software por fuera (WhatsApp, transferencia, Payphone).
@@ -337,10 +452,28 @@ function vista_admin(string $nombre, array $datos = [], string $titulo = 'Panel 
 function vista_publica(string $nombre, array $datos = [], string $titulo = 'TuPlanner', ?array $marca = null): void
 {
     extract($datos, EXTR_SKIP);
+    // Idioma del cliente final: si no eligió uno (?lang= o cookie), el de su ficha de cliente o, si no, el del negocio
+    $i18nSin = empty($_COOKIE['idioma']) && !isset(tukan_idiomas()[(string) ($_GET['lang'] ?? '')]);
+    if ($i18nSin && !getenv('IDIOMA_PRUEBA')) {
+        $i18nCid = $i18nNid = null;
+        $i18nFuentes = $datos + ['marca' => $marca];
+        foreach (['ev', 'c', 'k', 'i', 'oc', 'negocio', 'neg', 'marca'] as $i18nK) {
+            $i18nF = $i18nFuentes[$i18nK] ?? null;
+            if (!is_array($i18nF)) continue;
+            $i18nCid ??= isset($i18nF['cliente_id']) ? (int) $i18nF['cliente_id'] : null;
+            $i18nNid ??= isset($i18nF['negocio_id']) ? (int) $i18nF['negocio_id'] : (in_array($i18nK, ['negocio', 'neg'], true) && isset($i18nF['id']) ? (int) $i18nF['id'] : null);
+        }
+        $GLOBALS['te_idioma_pagina'] = idioma_del_cliente($i18nCid, $i18nNid);
+        tukan_idioma_actual(true);
+    }
     ob_start();
     require RAIZ . "/app/vistas/$nombre.php";
     $contenido = ob_get_clean();
+    // Si el idioma no se pudo saber al arrancar (se sabe recién aquí), la página pública se traduce aquí mismo
+    $i18nManual = !isset($GLOBALS['__tukan_traduciendo']) && tukan_idioma_actual() !== 'es';
+    if ($i18nManual) ob_start();
     require RAIZ . '/app/vistas/_publico.php';
+    if ($i18nManual) echo i18n_html((string) ob_get_clean(), tukan_idioma_actual());
 }
 
 function planes(): \TuPlanner\Planes

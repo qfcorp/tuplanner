@@ -32,7 +32,7 @@ $pdf = url('firmar_anexo', ['t' => $token, 'pdf' => 1]);
 </section>
 <details class="bloque doc-desplegar">
     <summary><strong>Ver el texto del anexo</strong></summary>
-    <div class="texto-contrato"><?= e($k['texto']) ?></div>
+    <div class="texto-contrato"><!--notr--><?= e($k['texto']) ?><!--/notr--></div>
 </details>
 <?php elseif (!$k['firmable']): ?>
 <section class="bloque doc-pub-estado doc-pub-aviso">
@@ -44,7 +44,7 @@ $pdf = url('firmar_anexo', ['t' => $token, 'pdf' => 1]);
 <section class="bloque">
     <h2>1. Lee el anexo</h2>
     <p class="suave">Suma a tu contrato N.º <?= (int) $k['contrato_numero'] ?> los extras que aprobamos. Todo lo demás de tu contrato sigue igual.</p>
-    <div class="texto-contrato" tabindex="0" aria-label="Texto del anexo"><?= e($k['texto']) ?></div>
+    <div class="texto-contrato" tabindex="0" aria-label="Texto del anexo"><!--notr--><?= e($k['texto']) ?><!--/notr--></div>
     <p class="suave" style="margin-top:8px"><a href="<?= e($pdf) ?>" target="_blank" rel="noopener">Abrir en PDF</a> para leerlo con calma o guardarlo.</p>
 </section>
 

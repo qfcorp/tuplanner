@@ -51,7 +51,7 @@ use TuPlanner\Contratos;
         <h2>Vista previa: <?= e($previa['nombre']) ?> <small>(con datos de ejemplo)</small></h2>
         <a data-ico="candado" class="boton tk-boton boton-claro secundario boton-chico chico" href="<?= e(url('contrato')) ?>">Cerrar</a>
     </div>
-    <div class="texto-contrato"><?= e($textoPrevia) ?></div>
+    <div class="texto-contrato"><!--notr--><?= e($textoPrevia) ?><!--/notr--></div>
 </section>
 <?php endif; ?>
 

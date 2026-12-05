@@ -18,6 +18,15 @@
         <button data-ico="guardar" class="boton tk-boton" type="submit">Guardar mis datos</button>
     </form>
 
+    <form method="post" action="<?= e(url('mi_cuenta', ['accion' => 'idioma'])) ?>" class="bloque tk-tarjeta" id="idioma-cuenta">
+        <?= campo_csrf() ?>
+        <h2>Mi idioma</h2>
+        <div class="campo tk-campo"><label for="idioma">Idioma de las pantallas</label>
+            <select id="idioma" name="idioma"><?= tukan_idioma_opciones((string) ($yo['idioma'] ?? '') ?: tukan_idioma_actual()) ?></select>
+            <small>También lo cambias con el botón 🌐 de arriba.</small></div>
+        <button data-ico="guardar" class="boton tk-boton" type="submit">Guardar mi idioma</button>
+    </form>
+
     <form method="post" action="<?= e(url('mi_cuenta', ['accion' => 'clave'])) ?>" class="bloque tk-tarjeta" id="clave">
         <?= campo_csrf() ?>
         <h2>Cambiar mi contraseña</h2>

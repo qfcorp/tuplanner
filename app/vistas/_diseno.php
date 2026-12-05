@@ -40,6 +40,7 @@ $modulosJs = glob(RAIZ . '/public/assets/mod_*.js') ?: [];
 <?php /* Identidad gráfica común Tukán: el kit va AL FINAL (idéntico en todos los programas) y en la línea de abajo, lo único propio: el color */ ?>
 <link rel="stylesheet" href="/assets/tukan-ui.css?v=<?= filemtime(RAIZ . '/public/assets/tukan-ui.css') ?>">
 <style>:root{ --tk-color:#3678B4; --tk-color-claro:#629BD0; --tk-color-texto:#ffffff; }</style>
+<?= tukan_idioma_js(frases_js()) ?>
 </head>
 <body class="tk <?= ($u ? 'con-sesion' : 'sin-sesion') . ($enApp ? ' en-app' : '') . (en_app_ios() ? ' tukan-ios' : '') ?>">
 <header class="tk-arriba no-imprimir">
@@ -52,13 +53,14 @@ $modulosJs = glob(RAIZ . '/public/assets/mod_*.js') ?: [];
             <?php else: ?><span><b>TuPlanner</b><small>Bodas, quince años y eventos</small></span><?php endif; ?>
         </a>
     </div>
-    <?php if ($u): ?>
     <div class="tk-usuario">
+        <?= tukan_idioma_selector() ?>
+    <?php if ($u): ?>
         <a class="tk-nombre" href="<?= e(url('mi_cuenta')) ?>" title="Mi cuenta">👤 <?= e($u['nombre']) ?></a>
         <span class="tk-rol"><?= e(\TuPlanner\Usuarios::ROLES[$u['rol']] ?? $u['rol']) ?></span>
         <a class="tk-salir" href="<?= e(url('salir')) ?>" title="Cerrar sesión">Salir</a>
-    </div>
     <?php endif; ?>
+    </div>
 </header>
 <div class="tk-cuerpo">
 <?php if ($u): ?>

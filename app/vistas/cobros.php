@@ -14,7 +14,7 @@ $metodosRapidos = ['transferencia', 'efectivo', 'deuna', 'tarjeta', 'cheque', 'o
 /** Fila de una cuota (vencida o por vencer) con WhatsApp, ir al evento y pago rápido. */
 $filaCuota = function (array $c) use ($u, $puede, $metodosRapidos): void {
     $portal = url_completa('portal', ['t' => $c['token_cliente']]);
-    $wa = WhatsApp::enlace($c['telefono'], Pagos::textoRecordatorio($c['cliente'], $u['negocio'], $c['concepto'], (float) $c['saldo'], $c['vence'], $portal));
+    $wa = WhatsApp::enlace($c['telefono'], msg_evento(Pagos::textoRecordatorio($c['cliente'], $u['negocio'], $c['concepto'], (float) $c['saldo'], $c['vence'], $portal), $c['evento_id']));
     $cuando = $c['dias'] < 0 ? 'venció hace ' . -$c['dias'] . ($c['dias'] === -1 ? ' día' : ' días') : ($c['dias'] === 0 ? 'vence hoy' : 'vence en ' . $c['dias'] . ($c['dias'] === 1 ? ' día' : ' días'));
     $fid = 'rp' . (int) $c['id'];
     ?>

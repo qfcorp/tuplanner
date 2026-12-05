@@ -6,7 +6,7 @@ $nid = (int) $u['negocio_id'];
 $eventos = new Eventos(db());
 $q = mb_substr(trim((string) ($_GET['q'] ?? '')), 0, 80);
 $error = null;
-$d = ['nombre' => '', 'telefono' => '', 'identificacion' => '', 'email' => '', 'origen' => '', 'pais' => 'Ecuador', 'ciudad' => ''];
+$d = ['nombre' => '', 'telefono' => '', 'identificacion' => '', 'email' => '', 'origen' => '', 'pais' => 'Ecuador', 'ciudad' => '', 'idioma' => ''];
 
 if (es_post()) {
     exigir(es_comercial($u), 'Solo el dueño y los vendedores pueden crear clientes.');
@@ -18,6 +18,7 @@ if (es_post()) {
         }
         $antes = (int) db()->query('SELECT count(*) FROM clientes WHERE negocio_id = ' . $nid)->fetchColumn();
         $id = $eventos->guardarCliente($nid, $d);
+        if ($d['idioma'] !== '') \TuPlanner\Idioma::guardarCliente(db(), $nid, $id, $d['idioma']);   // idioma del cliente final (PDF, mensajes, portal)
         $despues = (int) db()->query('SELECT count(*) FROM clientes WHERE negocio_id = ' . $nid)->fetchColumn();
         aviso($despues > $antes ? 'Cliente guardado.' : 'Ese celular o cédula ya era de un cliente: abrimos su ficha.');
         redirigir('cliente', ['id' => $id]);

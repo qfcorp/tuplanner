@@ -78,6 +78,7 @@ final class Configuracion
                             self::enlace(self::texto($d, 'mapa_url', 400), 'Google Maps'), $instagram,
                             self::enlace(self::texto($d, 'facebook', 200), 'Facebook'),
                             self::texto($d, 'descripcion', 3000), strtoupper($color), $negocioId]);
+        if (array_key_exists('idioma', $d)) Idioma::guardarNegocio($this->db, $negocioId, (string) $d['idioma']);
         if (array_key_exists('resenas_url', $d)) {
             $this->db->prepare('UPDATE negocios SET resenas_url = ? WHERE id = ?')
                      ->execute([self::enlace(self::texto($d, 'resenas_url', 300), 'reseñas de Google'), $negocioId]);

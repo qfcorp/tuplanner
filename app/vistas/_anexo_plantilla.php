@@ -42,7 +42,7 @@ use TuPlanner\Anexos;
     </div>
     <?php elseif ($textoPreviaAnexo !== null): ?>
         <h3>Vista previa <small class="suave">(con datos de ejemplo)</small></h3>
-        <div class="texto-contrato"><?= e($textoPreviaAnexo) ?></div>
+        <div class="texto-contrato"><!--notr--><?= e($textoPreviaAnexo) ?><!--/notr--></div>
         <form method="post" action="<?= e(url('contrato', ['accion' => 'restaurar_anexo'])) ?>" style="margin-top:10px">
             <?= campo_csrf() ?>
             <button data-ico="refrescar" class="boton tk-boton boton-claro secundario boton-chico chico" type="submit" data-confirmar="¿Volver al texto de fábrica del anexo? Se pierden tus cambios.">Restaurar el texto de fábrica</button>

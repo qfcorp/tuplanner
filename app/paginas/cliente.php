@@ -1,5 +1,5 @@
 <?php
-use TuPlanner\{Eventos, Ventas};
+use TuPlanner\{Eventos, Idioma, Ventas};
 
 /**
  * Ficha del cliente: datos editables, sus eventos, actividades, WhatsApp, total contratado y pagado.
@@ -28,6 +28,7 @@ if (es_post()) {
         if ($accion === 'guardar') {
             foreach (['nombre', 'telefono', 'identificacion', 'email', 'direccion', 'origen', 'notas', 'pais', 'ciudad'] as $k) $d[$k] = campo($k);
             $ventas->editarCliente($nid, $id, $d);
+            Idioma::guardarCliente(db(), $nid, $id, (string) ($_POST['idioma'] ?? ''));
             aviso('Ficha guardada.');
             redirigir('cliente', ['id' => $id]);
         }

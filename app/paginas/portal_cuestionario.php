@@ -15,11 +15,12 @@ if ($ev) {
     $st->execute([$ev['negocio_id']]);
     $negocio = $st->fetch();
 }
+fijar_idioma_publico($ev ?: null);
 $ajax = es_post() && !empty($_POST['ajax']);
 $responderJson = function (array $datos, int $codigo = 200): never {
     http_response_code($codigo);
     header('Content-Type: application/json; charset=utf-8');
-    echo json_encode($datos, JSON_UNESCAPED_UNICODE);
+    echo json_encode(tr_json($datos), JSON_UNESCAPED_UNICODE);
     exit;
 };
 if (!$ev || in_array($negocio['estado'], ['cancelado'], true)) {

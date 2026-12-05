@@ -1,0 +1,542 @@
+Celebra tu boda, tus quince años o el evento de tu empresa con nosotros, hasta {n} invitados.
+Consulta tu fecha
+¿Está libre tu fecha?
+Elige el día y te decimos al instante qué espacios están disponibles.
+Fecha de tu evento
+Para ver la disponibilidad, escríbenos en el formulario de abajo.
+Nuestros espacios
+sentados · {n} de pie
+Celebramos
+Boda
+Quince años
+Graduación
+Bautizo
+Primera comunión
+Cumpleaños
+Evento corporativo
+Aniversario
+Pide información
+Déjanos tus datos y te escribimos por WhatsApp con precios y disponibilidad. Sin compromiso.
+¿Qué vas a celebrar?
+Invitados
+(aproximado)
+Espacio preferido
+Sin preferencia
+Enviar consulta
+Usamos tus datos solo para responderte.
+{s} · con
+de Tukán
+Hola Cliente, esta es tu cotización
+Total con IVA
+Por persona
+✓ Cotización aceptada
+La aceptó
+el {n}/{n}/{n} a las {n}.
+En tu portal puedes ver el plan de pagos, pagar la reserva para separar la fecha y seguir todo tu evento.
+Ir a mi portal del evento
+Menú y comida
+Bebidas
+Decoración
+Música y sonido
+Foto y video
+Base IVA {n} %
+IVA {n} %
+({n} invitados, IVA incluido)
+• Precios en dólares, válidos hasta la fecha indicada.
+• La fecha se separa con el pago de la reserva; sin pago, la fecha no queda asegurada.
+• El número final de invitados se confirma {n} días antes del evento.
+• El saldo se cancela hasta {n} días antes del evento.
+• Se pide una garantía por daños que se devuelve después del evento.
+Cotización N.º {n} · hecha el {s} · válida hasta el
+Descargar en PDF
+Tengo dudas · WhatsApp
+Mi evento · {s}
+Portal de tu evento
+Hola, Cliente 👋
+horas
+min
+Evento confirmado
+Tu evento
+Formulario de tu evento
+Cuéntanos la música, la decoración, el menú y los detalles para preparar todo a tu gusto.
+respondidas · hasta el {s}
+Llenar el formulario
+Tus documentos
+Cotización N.º {n}
+${n} · Aceptada
+Contrato N.º {n}
+Firmado el {s}
+Tus pagos
+Valor del evento
+Falta pagar
+{n} % pagado
+Plan de pagos
+Reserva
+Hasta el {s}
+Cuota {n}
+Pagar
+Para pagar, escríbele a {s} y te enviará los datos.
+Historial de pagos
+Pago del evento
+{s} · Transferencia
+Recibo PDF
+Tus invitados
+Confirmados
+En la lista
+Ver y editar mi lista de invitados
+Cronograma del evento
+Recepción de invitados
+· {n} min
+Ceremonia
+Cóctel y fotos con los novios
+Entrada de los novios
+Vals
+Cena
+Brindis
+Partir la torta
+Hora loca
+Baile
+Cierre y despedida
+¿Quieres cambiar algo? Escríbele al local.
+¿Tienes alguna duda?
+Escríbele a {s} o llama al {n}.
+Este enlace es solo para ti: no lo compartas en redes sociales.
+Avance del formulario
+Avance de pagos
+Firma del contrato · {s}
+Valor total
+✓ Contrato firmado
+Lo firmó
+(cédula/RUC {n}) el {n}/{n}/{n} a las {n}.
+Código de verificación:
+Descargar mi contrato firmado (PDF)
+Ver el texto del contrato
+Formulario · {s}
+← Volver a mi evento
+Hola, Cliente
+Formulario de boda
+preguntas respondidas
+Puedes llenarlo y cambiarlo hasta el
+Se guarda solo mientras escribes. Responde lo que ya sepas y vuelve cuando quieras.
+Tipo de ceremonia
+Religiosa
+Civil
+Simbólica
+No habrá ceremonia en el local
+Sin definir
+Canción de entrada de la novia
+Música
+Canción del primer baile
+Canción del vals
+Estilos de música para la fiesta
+Salsa
+Merengue
+Bachata
+Cumbia
+Reguetón
+Pop y rock en español
+Música nacional
+Electrónica
+Crossover
+Canciones que NO quieren que suenen
+Preguntas respondidas
+Momentos especiales
+Hora del vals
+Aproximada, la ajustamos en el cronograma.
+¿Habrá brindis? ¿Quién dará unas palabras?
+Momentos que quieren tener
+Lanzamiento del ramo
+Lanzamiento de la liga
+Video o fotos de los novios
+Baile sorpresa
+Pirotecnia fría
+Colores de la decoración
+Por ejemplo: blanco y dorado, verde salvia y rosa palo.
+Estilo de la decoración
+Clásico y elegante
+Moderno
+Rústico o campestre
+Bohemio
+Temático
+Mesa de los novios
+Mesa de honor con padres y padrinos
+Mesa solo para los novios
+Sin mesa especial
+Comida y bebida
+Menú elegido (entrada, plato fuerte y postre)
+Si todavía no lo eligen, déjalo en blanco: lo vemos en la degustación.
+¿Hay invitados con alergias o dietas especiales?
+Vegetarianos, veganos, celíacos, alergia al maní o mariscos… Cuántos y cuáles.
+¿Cuántos niños asistirán?
+Menores de {n} años.
+¿Quieren menú especial para los niños?
+¿Hasta qué fecha nos confirman el número final de invitados?
+Proveedores
+¿Traen proveedores externos?
+Fotógrafo, DJ, decoración, torta, mariachis… Nombre, servicio y celular de cada uno.
+El día del evento
+¿A qué hora llegan los novios al local?
+Persona de contacto el día del evento (nombre y celular)
+A quién llamamos si hay que decidir algo en el momento.
+¿Algo más que debamos saber?
+Listo, enviar al local
+Las preguntas con
+son necesarias para enviar.
+Extras · {s}
+Extras para tu evento
+¿Quieres sumar algo más? Elige y envía tu pedido: {s} lo revisa y, si lo aprueba, se suma a tu plan de pagos.
+Por ahora el local no tiene extras para pedir en línea. Si quieres agregar algo, escríbele por WhatsApp.
+Invitados · {s}
+Arma tu lista, las mesas y manda las invitaciones por WhatsApp. Cada invitado confirma desde su celular y recibe su código QR para la entrada.
+Lista
+Mesas
+Invitaciones
+No asisten
+Agregar invitado
+Comida especial
+Sin mesa
+Mesa {n} ({n}/{n})
+Pegar lista
+Un invitado por línea
+Partes de la lista de invitados
+Familia de la novia
+Vegetariano, alergia al maní…
+Nombre; celular; pases; grupo. Puedes separar con punto y coma, coma o copiar las columnas de Excel. Solo el nombre es obligatorio (si no pones pases, es {n}).
+Grupo para los que no tienen
+Agregar a la lista
+No se repiten los que ya están (mismo nombre o mismo celular).
+Buscar invitado
+Todas las respuestas
+Confirmado
+No asiste
+Familia ({n})
+Todas las mesas
+Mesa {n}
+Familia
+{n} pases · {n}
+Invitar
+Ok
+Copiar su invitación
+Ver invitación
+Quitar de la lista
+{n} pase · {n}
+Amigos del novio
+Buscar por nombre o celular
+Mandar invitación a {s} por WhatsApp
+Mesa de {s}
+¿Quitar a {s} de la lista?
+Plano: Plano de {s}, {n} por {n} metros
+{n} mesas · {n} de {n} puestos ocupados · {n} invitados todavía sin mesa.
+Plano del salón
+{n} mesas · {n} puestos · en cada mesa: sentados / puestos
+Agregar mesas
+¿Cuántas mesas?
+Puestos por mesa
+Crear mesas
+Se numeran solas (Mesa {n}, Mesa {n}…). Después puedes renombrar una como “Mesa de honor”.
+Mesa vacía
+Borrar mesa
+Sentar invitados
+Elige la mesa de cada invitado. Primero salen los que todavía no tienen mesa. Entre paréntesis: ocupados / puestos.
+{n} pases · Familia
+{n} pase · Familia
+¿Borrar Mesa {n}? Sus invitados quedan sin mesa.
+¿Cómo te fue? · {s}
+Tu opinión nos ayuda a mejorar
+Encuesta
+La encuesta se abre el día de tu evento. ¡Te esperamos!
+{s} · Invitación
+Invitación para
+· {n} personas
+Cómo llegar (mapa)
+¿Nos acompañas?
+Sí, voy
+¡Con gusto!
+No podré asistir
+Gracias por la invitación
+¿Cuántos van?
+(tu invitación es para {n})
+¿Alguna comida especial?
+Un mensaje para los anfitriones
+Enviar mi respuesta
+Vegetariano, alergia al maní, sin gluten…
+¡Felicidades!
+ingresaron
+El evento es el {s}. Puedes probar el modo puerta, pero lo que marques cuenta como ingreso.
+También puedes escanear el código QR de la invitación con la cámara de este celular.
+{n} pases
+Cuántos entran
+Entra
+Escribe el nombre…
+En vivo · {s}
+Todavía no empieza
+Toca el botón cuando empiece el primer momento.
+Sigue
+Planificado a las
+· Coordinación y meseros
+Empezar: Recepción de invitados
+Todo el cronograma
+Coordinación y meseros
+Oficiante
+Meseros y fotógrafo
+DJ
+Cocina y meseros
+Padrinos
+Cocina
+DJ y animadores
+Coordinación
+Se actualiza solo cada {n} segundos.
+Mis eventos · {s}
+Hola, María
+Tus eventos en {s}
+Ver en el mapa
+Escribir al local
+Próximos eventos
+Llegas
+Sales
+Haces
+Capitán de meseros
+El evento es de {n} a {n}.
+¿Puedes ir?
+No puedo
+Ya cobrado
+Aquí verás tus pagos después de cada evento.
+Guarda este enlace: es solo tuyo.
+Portal del proveedor · {s}
+Hola, DJ
+{s} · tus trabajos con {s}
+Tus próximos eventos
+El evento
+¿Nos confirmas que vas?
+Sí, confirmo
+Tus órdenes de compra
+Todavía no tienes órdenes de compra con nosotros.
+Te debemos
+Ya te pagamos
+Aquí verás cada pago que te hagamos.
+Verificar contrato · TuEvento
+Verificar un contrato
+Comprueba que un contrato de TuEvento es auténtico y que nadie cambió su texto.
+No encontramos ese código
+Revisa que esté bien escrito ({n} letras y números, como aparece al pie del contrato) o escanea el código QR del PDF.
+Código de verificación
+El código está al pie de cada contrato, junto al código QR.
+con
+Validez
+Esta cotización es válida hasta el {s}. Pasada esa fecha, los precios pueden cambiar. La fecha del evento se asegura únicamente con el pago de la reserva.
+Generado con TuEvento · Tukán Software
+Página {s} de {s}
+Mírala y acéptala desde tu celular
+Escanea el código con la cámara para verla en línea, aceptarla o escribirnos por WhatsApp.
+TOTAL
+Precio por persona
+{n} invitados, IVA incluido
+personas
+evento
+unidades
+Fecha: {n}/{n}/{n} · Válida hasta: {n}/{n}/{n} · Estado: Aceptada
+CLIENTE
+Cédula/RUC: {n}
+Celular: {n}
+Correo: {s}
+EVENTO
+Horario: {n} a {n} · {s}
+Invitados: {n}
+Solicitar demo · TuEvento
+Salones de eventos, quintas y haciendas
+Prueba TuEvento {n} días: la clave te llega al correo
+La demo dura {n} días.
+Preparar tu demo toma entre {n} y {n} minutos aproximadamente.
+Usa tus datos reales.
+Los necesitamos para activar tu demo y, después, tu plan. Si están incompletos o no son verdaderos, no podremos preparar tu demo.
+Tu nombre y apellido
+Nombre de tu salón, quinta o hacienda
+Dirección de tu negocio
+Te enviaremos la clave de tu demo a este correo: escríbelo bien.
+¿Qué necesitas?
+¿Qué módulos te interesan?
+Paquetes y simulador
+Contratos con firma
+Portal del cliente
+Cobros en línea (Payphone)
+Formulario, extras y encuesta
+Día del evento
+Invitados con QR
+Mobiliario y menaje
+Boda en vivo
+Proveedores y compras
+Portal del proveedor
+Incidencias y puntaje de proveedores
+Metas y reportes avanzados
+Factura electrónica con TuFactura
+Exportar a Excel y Google Calendar
+Sitio web
+Pedir demo por WhatsApp
+Powered by TCPDF (www.tcpdf.org)
+Recibo N.º {n}
+FECHA DEL PAGO
+VALOR RECIBIDO
+Recibimos de
+Cédula / RUC
+La cantidad de
+Abono al evento
+Saldo después de este pago
+PLAN DE PAGOS DEL EVENTO (HOY)
+Por concepto de
+Evento
+Forma de pago
+Transferencia
+Concepto
+Vence
+Valor
+Estado
+Pagada
+Pendiente
+Recibí conforme · {s}
+Cliente · {s}
+Este recibo no reemplaza a la factura. Si necesitas factura, pídela al local con tus datos.
+VALOR DEL EVENTO
+PAGADO
+SALDO
+VENCIDO
+PLAN DE PAGOS
+PAGOS RECIBIDOS
+Estado de cuenta al {s}. Este documento no reemplaza a la factura.
+Pagado
+Fecha
+Recibo
+Lista de invitados
+invitados ·
+pases ·
+confirmados · {n} no asisten · {n} pendientes
+Familia ({n} · {n} pases)
+Entró
+Nombre
+Pases
+Respuesta
+Ingresó
+Plano de mesas
+{n} invitados sin mesa
+Sin mesa asignada
+= {n} metro
+{n} mesas · {n} puestos · {n} confirmados · {n} esperados · {n} sin mesa
+En cada mesa: sentados / puestos (los que no confirman cuentan con todos sus pases).
+Mesas e invitados
+Sentados
+no está en el plano
+? = todavía no confirma. Entre paréntesis: cuántas personas van con esa invitación.
+Formulario del evento · {s}
+de {n} preguntas respondidas
+El cliente todavía no responde el formulario.
+Sin responder:
+Detalle
+Cantidad
+Precio
+Personal
+Saldo
+Estado de cuenta
+Qué incluye
+Notas
+Condiciones
+Hora
+Lugar
+Código
+Dirección
+Verificar
+Por responder
+Escribir por WhatsApp
+Llamar
+Obligatoria
+Guardar
+Pendientes
+Celular
+Grupo
+(opcional)
+Agregar
+Todos los grupos
+Buscar
+Quitar filtros
+Editar
+Cambiar
+Ahora
+Hola {s}, te saludamos de {s}.
+Te recordamos que tu pago "{s}" por ${n} vence el {n}/{n}.
+Puedes ver tu plan de pagos y subir tu comprobante aquí:
+¡Gracias!
+Este es tu portal del evento, donde ves tu plan de pagos, tus documentos y puedes subir tus comprobantes:
+Con mucha alegría te invitamos a *{s}*.
+Tu invitación es para {n} personas.
+Confirma tu asistencia aquí (ahí también está tu código QR para la entrada):
+¡Te esperamos!
+¡Hola, {s}!
+Mesa redonda
+Redonda
+Mesa rectangular
+Rectangular
+Mesa imperial o de honor
+Imperial
+Pista de baile
+Pista
+Tarima o escenario
+Tarima
+Barra
+Buffet
+Dulces
+Cabina DJ
+Entrada
+Baños
+Columna u obstáculo
+Columna
+Texto libre
+Por definir
+Lugar por definir
+Dónde
+Pago
+Mis pagos
+Por cobrar
+Hasta
+Tu nombre
+Celular (WhatsApp)
+Correo
+— Elegir —
+Otro
+Mensaje
+Privacidad
+Lugar preferido
+{n} personas × ${n}
+{n} unidades × ${n}
+{n} evento × ${n}
+Tu planificación
+Tus tareas:
+hechas.
+Ver mis tareas y presupuesto
+Ideas para tu evento
+Sube fotos de lo que te gusta (decoración, flores, vestido, pastel) y marca las que te encantan.
+Abrir el tablero de ideas
+¿Quieres cambiar algo? Escríbele al negocio.
+No habrá ceremonia en el negocio
+¿A qué hora llegan los novios al negocio?
+Listo, enviar al negocio
+Por ahora el negocio no tiene extras para pedir en línea. Si quieres agregar algo, escríbele por WhatsApp.
+Este recibo no reemplaza a la factura. Si necesitas factura, pídela al negocio con tus datos.
+Escribir al negocio
+Organizamos tu boda, tus quince años o el evento de tu empresa de principio a fin: proveedores, presupuesto y todo el día del evento.
+Elige el día y te decimos al instante si podemos organizar tu evento.
+Lugares donde trabajamos
+Pedida de mano
+Baby shower
+Despedida de soltera/o
+Ojo: {n} invitados superan la capacidad de {c} {t} de lo que elegiste. Agrega otro lugar o revisa el número.
+✓ Libre: no hay otros eventos en ese lugar a esa hora.
+Elige otra fecha, otra hora u otro lugar.
+Quedan pocos cupos
+Sin cupo
+Tenemos disponibilidad para organizar tu evento ese día. ¡Escríbenos antes de que se llene!
+Nos queda un solo cupo para ese día. Escríbenos pronto para separarlo.
+Ese día ya tenemos la agenda llena. Prueba con otra fecha o escríbenos.
+Tu fecha
+Cotización · {s}
+Evento {s} · {n}/{n}/{n} · Estado: Firmado
+Recibo N.º {n} · emitido el {n}/{n}/{n} {n} · {s}
+Cédula / RUC {n}
+Boda · {s}

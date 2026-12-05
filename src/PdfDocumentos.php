@@ -142,7 +142,7 @@ final class PdfDocumentos
 
         // Texto del contrato
         $pdf->SetTextColor(30, 26, 28);
-        $pdf->writeHTML(self::htmlContrato((string) $c['texto'], $hex), true, false, false, false, '');
+        $pdf->writeHTML('<!--notr-->' . self::htmlContrato((string) $c['texto'], $hex) . '<!--/notr-->', true, false, false, false, '');
         $pdf->Ln(4);
 
         // Firmas

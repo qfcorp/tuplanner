@@ -275,7 +275,7 @@ $pv = fn(string $k, $def = '') => e($previo[$k] ?? $def);
 <div class="rejilla rejilla-2">
     <section class="bloque tk-tarjeta">
         <h2>Así llega por WhatsApp</h2>
-        <pre class="dia-mensaje"><?= e(Invitados::mensajeInvitacion($ejemplo ?? ['nombre' => 'Ana Pérez', 'pases' => 2], $ev, $negocio, url_completa('invitacion', ['t' => $ejemplo['token'] ?? str_repeat('0', 32)]))) ?></pre>
+        <pre class="dia-mensaje"><?= e(msg_evento(Invitados::mensajeInvitacion($ejemplo ?? ['nombre' => 'Ana Pérez', 'pases' => 2], $ev, $negocio, url_completa('invitacion', ['t' => $ejemplo['token'] ?? str_repeat('0', 32)])), $ev['id'])) ?></pre>
         <?php if ($ejemplo): ?><a data-ico="ojo" class="boton tk-boton boton-claro secundario" href="<?= e(url_completa('invitacion', ['t' => $ejemplo['token']])) ?>" target="_blank" rel="noopener">Ver la invitación de <?= e($ejemplo['nombre']) ?></a><?php endif; ?>
         <p class="suave" style="margin-top:10px"><small>Al abrirla, cada invitado ve la fecha, la hora y el mapa, confirma cuántos van y recibe su código QR para la entrada.
             <?= $ev['transmision_url'] ? 'También ve el botón “Ver en vivo” de la transmisión.' : '' ?></small></p>

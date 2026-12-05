@@ -205,7 +205,7 @@ $telServicio = function (string $servicio) use ($proveedoresEv): ?string {
     <?php else: ?>
     <ul class="dia-tarjetas">
         <?php foreach ($personalEv as $p):
-            $msg = DiaEvento::mensajeStaff($p, $p, $ev, $negocio, url_completa('staff', ['t' => $p['token']]));
+            $msg = msg_negocio(DiaEvento::mensajeStaff($p, $p, $ev, $negocio, url_completa('staff', ['t' => $p['token']])), $ev['negocio_id']);
             $wa = WhatsApp::enlace($p['telefono'], $msg); ?>
         <li class="dia-tarjeta">
             <div class="dia-tarjeta-cab">
@@ -305,7 +305,7 @@ $telServicio = function (string $servicio) use ($proveedoresEv): ?string {
         <p class="vacio tk-vacio">Sin proveedores todavía. Agrega al DJ, al fotógrafo, la florería… y también los que trae el cliente, con su hora de llegada.</p>
     <?php else: ?>
     <ul class="dia-tarjetas">
-        <?php foreach ($proveedoresEv as $p): $wa = WhatsApp::enlace($p['telefono'], DiaEvento::mensajeProveedor($p, $ev, $negocio)); ?>
+        <?php foreach ($proveedoresEv as $p): $wa = WhatsApp::enlace($p['telefono'], msg_negocio(DiaEvento::mensajeProveedor($p, $ev, $negocio), $ev['negocio_id'])); ?>
         <li class="dia-tarjeta">
             <div class="dia-tarjeta-cab">
                 <div>

@@ -20,6 +20,7 @@ $negocio = $st->fetch();
 $marca = ['nombre' => $negocio['nombre'], 'color' => $negocio['color'], 'slug' => $negocio['slug'], 'logo' => $negocio['logo']];
 
 if (!empty($_GET['pdf'])) {
+    Pdf::$idioma = idioma_del_evento((int) $k['evento_id']);
     Pdf::enviar(PdfDocumentos::contrato($negocio, $k, url_completa('verificar', ['c' => $k['codigo_verificacion']])), PdfDocumentos::nombreArchivo('anexo', $k));
     return;
 }

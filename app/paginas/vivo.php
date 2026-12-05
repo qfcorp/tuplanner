@@ -53,9 +53,10 @@ if (!empty($_GET['json'])) {
         'plan' => $hora($v['bloques'][$k]['plan']), 'real' => $v['bloques'][$k]['inicio_real'] ? substr((string) $v['bloques'][$k]['inicio_real'], 11, 5) : null,
         'duracion' => (int) $v['bloques'][$k]['duracion_min'],
     ];
-    echo json_encode(['version' => $v['version'], 'atraso' => $v['atraso'], 'prueba' => $v['prueba'], 'texto_atraso' => DiaEvento::textoAtraso($v), 'actual' => $b($v['actual']), 'siguiente' => $b($v['siguiente']),
+    fijar_idioma_publico($ev);
+    echo json_encode(tr_json(['version' => $v['version'], 'atraso' => $v['atraso'], 'prueba' => $v['prueba'], 'texto_atraso' => DiaEvento::textoAtraso($v), 'actual' => $b($v['actual']), 'siguiente' => $b($v['siguiente']),
                       'min_en_bloque' => $v['min_en_bloque'], 'min_restantes' => $v['min_restantes'], 'terminado' => $v['terminado'],
-                      'hora' => date('H:i')], JSON_UNESCAPED_UNICODE);
+                      'hora' => date('H:i')]), JSON_UNESCAPED_UNICODE);
     return;
 }
 vista_publica('vivo', ['ev' => $ev, 'negocio' => $negocio, 'v' => $v, 'token' => $token, 'hora' => $hora],

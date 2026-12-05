@@ -115,7 +115,7 @@ final class PdfPlano
                 }
             }
             // Texto (siempre derecho)
-            $texto = $mesa ? Planos::etiquetaCorta($el['etq']) : ($el['etq'] !== '' ? $el['etq'] : ($el['tipo'] === 'columna' ? '' : Planos::TIPOS[$el['tipo']]['corto']));
+            $texto = $mesa ? Planos::etiquetaCorta($el['etq']) : ($el['etq'] !== '' ? $el['etq'] : ($el['tipo'] === 'columna' ? '' : Planos::tr(Planos::TIPOS[$el['tipo']]['corto'])));
             if ($texto === '') continue;
             $lado = $el['tipo'] === 'texto' ? $al : min($an, $al);
             $tamM = max(0.22, min($mesa ? 0.62 : 0.55, $lado * ($mesa ? 0.36 : 0.42)));

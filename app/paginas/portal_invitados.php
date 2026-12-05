@@ -24,6 +24,7 @@ $inv = new Invitados(db());
 $editable = $ev['fecha'] >= date('Y-m-d');
 // Plano del salón en PDF (solo mirar): /?r=portal_invitados&t=…&plano=pdf
 if (($_GET['plano'] ?? '') === 'pdf') {
+    \TuPlanner\Pdf::$idioma = idioma_del_cliente((int) ($ev['cliente_id'] ?? 0) ?: null, $nid);
     $plPlano = (new \TuPlanner\Planos(db()))->delEvento($nid, $id);
     if (!$plPlano) {
         http_response_code(404);
@@ -46,7 +47,7 @@ if (es_post()) {
             $i = $inv->invitado($nid, (int) ($_POST['invitado_id'] ?? 0));
             if (!$i || (int) $i['evento_id'] !== $id) throw new RuntimeException('No se encontró al invitado.');
             $inv->marcarInvitacionEnviada($nid, (int) $i['id']);
-            header('Location: ' . DiaEvento::wa($i['telefono'], Invitados::mensajeInvitacion($i, $ev, $negocio, url_completa('invitacion', ['t' => $i['token']]))));
+            header('Location: ' . DiaEvento::wa($i['telefono'], msg_evento(Invitados::mensajeInvitacion($i, $ev, $negocio, url_completa('invitacion', ['t' => $i['token']])), $ev['id'])));
             exit;
         }
         $antes = $inv->contadores($nid, $id)['invitados'];

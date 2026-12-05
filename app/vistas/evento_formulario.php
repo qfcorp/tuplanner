@@ -143,7 +143,7 @@ $f = $borradorPregunta ?? [];
                 <?php endif; ?>
             <?php endif; ?>
             <?php if ($p['nota_negocio']): ?><p class="pt-pedido-nota"><strong>Nota para el cliente:</strong> <?= e($p['nota_negocio']) ?></p><?php endif; ?>
-            <?php if (in_array($p['estado'], ['aprobado', 'rechazado'], true) && ($wa = WhatsApp::enlace($ev['cliente_telefono'], Extras::textoRespuesta($p, (string) $u['negocio'], $portal)))): ?>
+            <?php if (in_array($p['estado'], ['aprobado', 'rechazado'], true) && ($wa = WhatsApp::enlace($ev['cliente_telefono'], msg_evento(Extras::textoRespuesta($p, (string) $u['negocio'], $portal), $ev['id'])))): ?>
                 <a class="boton tk-boton boton-wa ok boton-chico chico" href="<?= e($wa) ?>" target="_blank" rel="noopener">Avisar al cliente por WhatsApp</a>
             <?php endif; ?>
             <?php if ($p['estado'] === 'pendiente' && $comercial): ?>

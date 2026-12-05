@@ -344,3 +344,10 @@ módulos de Tukán, ni botones, enlaces o formularios para pagar, contratar, cot
 - **Falta:** regenerar el PDF del manual (`bash docs/manual/generar/generar.sh`) en una máquina con el generador.
 
 - 13 nov 2026: **Aviso de datos reales en «Solicitar demo»** (pedido de Dimitry): «Usa tus datos reales. Los necesitamos para activar tu demo y, después, tu plan. Si están incompletos o no son verdaderos, no podremos preparar tu demo.» Prueba web nueva (`data-aviso-datos-reales`).
+
+
+## Idiomas (4 dic 2026)
+- Español, inglés, francés, portugués e italiano con la pieza compartida Tukán Idiomas v2 (ver `docs/IDIOMAS.md`).
+- El cliente final (portal, cotización, contrato, invitados, WhatsApp, PDF) ve todo en SU idioma; texto legal del contrato y SRI quedan en español.
+- Pendiente: pantallas internas del equipo, política de privacidad, Telegram, cuestionarios/encuestas propios del negocio. Migración nueva: `121_idiomas.sql`.
+- Pruebas: `php tests/prueba_idiomas.php` y `IDIOMA=en bash tests/idiomas_recorrido.sh`.

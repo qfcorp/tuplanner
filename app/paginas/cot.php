@@ -18,6 +18,7 @@ $st->execute([$c['negocio_id']]);
 $negocio = $st->fetch();
 $marca = ['nombre' => $negocio['nombre'], 'color' => $negocio['color'], 'slug' => $negocio['slug'], 'logo' => $negocio['logo']];
 $ev = (new Eventos(db()))->obtener((int) $c['negocio_id'], (int) $c['evento_id']);
+Pdf::$idioma = idioma_del_cliente((int) ($ev['cliente_id'] ?? 0) ?: null, (int) $c['negocio_id']);   // el PDF sale en el idioma del cliente
 
 if (!empty($_GET['pdf'])) {
     $pdf = PdfDocumentos::cotizacion($negocio, $c, url_completa('cot', ['t' => $c['token']]), (string) ($ev['espacios_texto'] ?? ''));

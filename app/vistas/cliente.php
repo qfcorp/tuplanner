@@ -48,6 +48,7 @@ $fmt = fn(?string $ts) => $ts ? fecha_corta(substr($ts, 0, 10), false) . ' ' . s
             </div>
             <div class="fila-campos">
                 <?php $pcPais = $d['pais'] ?? 'Ecuador'; $pcCiudad = $d['ciudad'] ?? ''; $pcId = ''; require RAIZ . '/app/vistas/_pais_ciudad.php'; ?>
+                <?php $icSel = (string) ($d['idioma'] ?? ''); $icPrefijo = ''; require RAIZ . '/app/vistas/_idioma_cliente.php'; ?>
             </div>
             <div class="campo tk-campo">
                 <label for="email">Correo</label>

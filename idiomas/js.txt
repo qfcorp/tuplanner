@@ -1,0 +1,117 @@
+(calculado con el mínimo de {n})
+1 producto
+Actualizado a las {s}. Se actualiza solo cada 20 segundos.
+Ancho
+Borrar
+Buscando…
+Cambia 1 producto.
+Cambian {n} productos.
+Cambios sin guardar…
+Cerrar
+Colores de las mesas
+Con lugar
+Copia este enlace:
+Cómo se usa
+Diámetro
+Duplicar
+Ejemplo:
+Elige los productos
+Elige otra fecha, otra hora u otro lugar.
+Elige una fecha.
+Escribe el porcentaje para ver cómo quedan los precios.
+Escribe o elige una categoría para ver los productos.
+Ese día ya tenemos la agenda llena. Prueba con otra fecha o escríbenos.
+Están en invitados pero todavía no en el plano.
+Faltan {d} puestos para los {e} invitados esperados.
+Fondo
+Ganas {s} por cada uno · margen {n}
+Girado {r}° · {a} × {l} m. Arrástralo para moverlo.
+Girar
+Guardado ✓
+Guardando…
+IVA
+Libre
+Llena
+Los puestos alcanzan justo para los invitados esperados.
+Menos
+Mesa
+Mesa de honor
+Mesa nueva: al guardarse, aparece en invitados para sentar a la gente.
+Mesas sin ubicar ({n})
+Más
+Nadie sentado todavía.
+No hay nadie con ese nombre en la lista. Revisa cómo se escribe o busca por el apellido.
+No hay productos con esa búsqueda. Usa la línea libre de arriba.
+No pudimos revisar la fecha. Intenta otra vez o escríbenos.
+No se guardó
+No se pudo guardar (revisa el internet). Lo intento otra vez en unos segundos.
+No se pudo guardar.
+No se pudo guardar. Revisa tu conexión.
+Nombre (opcional)
+Nombre de la mesa
+Nos queda un solo cupo para ese día. Escríbenos pronto para separarlo.
+Ojo: {n} invitados superan la capacidad de {c} {t} de lo que elegiste. Agrega otro lugar o revisa el número.
+Pedir información para esta fecha
+Plano
+Plano del salón:
+Poner
+Prueba con otra fecha o escríbenos: te ayudamos a encontrar un día libre.
+Puestos
+Quedan pocos cupos
+Recargar
+Revisa los valores.
+Se pasa
+Se puede guardar: el primero que pague la reserva se queda con la fecha.
+Sentar invitados →
+Sin conexión. Se vuelve a intentar en 20 segundos.
+Sin conexión: no se guardó
+Sin conexión: tus cambios se guardan cuando vuelvas a tener internet.
+Sin cupo
+Sin resultados
+Sobran {d} puestos para los {e} invitados esperados.
+Subtotal
+Suma:
+Suman {n} %: deben sumar 100 %
+Tenemos disponibilidad para organizar tu evento ese día. ¡Escríbenos antes de que se llene!
+Texto
+Toca una mesa para ver quiénes están sentados. Pellizca o usa los botones para acercar.
+Toca “Agregar” para poner mesas, pista, tarima y más. Arrastra cada cosa con el dedo o el mouse; tócala para cambiarle el nombre, los puestos o girarla. Se guarda solo.
+Todavía no confirma
+Todavía no hay invitados en la lista.
+Total
+Tu fecha
+Ubicar todas
+Un plano puede tener hasta {n} elementos.
+Vacía
+Ver
+de pie
+dijo que no venía
+entraron {n}
+faltan
+no confirmó
+pase
+pases
+por confirmar
+por evento
+por hora
+por persona
+por unidad
+sentados
+sobran
+{a} de {b} sentados
+{m} mesas · {p} puestos · {e} elementos
+{n} productos
+{n} puestos
+{s} tiene 1 persona sentada. Si la quitas del plano, la mesa y sus invitados siguen en la lista (en "Mesas sin ubicar"). ¿Quitarla del plano?
+{s} tiene {n} personas sentadas. Si la quitas del plano, la mesa y sus invitados siguen en la lista (en "Mesas sin ubicar"). ¿Quitarla del plano?
+{t} con IVA · {p} por persona
+¡Copiado!
+¿Bajar {p} % los precios de {c} de todo el catálogo?
+¿Bajar {p} % los precios de {c} de {g}?
+¿Quitar «{s}» de la cotización?
+¿Subir {p} % los precios de {c} de todo el catálogo?
+¿Subir {p} % los precios de {c} de {g}?
+✓ Libre: no hay otros eventos en ese lugar a esa hora.
+✓ Suman 100 %
+✓ agregado
+✓ igual al valor del evento

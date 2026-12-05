@@ -14,7 +14,7 @@ if (!$anexosEv) return;
     <ul class="filas">
         <?php foreach ($anexosEv as $a):
             $enlace = url_completa('firmar_anexo', ['t' => $a['token']]);
-            $wa = $a['firmable'] ? WhatsApp::enlace($ev['cliente_telefono'], Anexos::textoFirma($a, (string) $u['negocio'], $enlace)) : null;
+            $wa = $a['firmable'] ? WhatsApp::enlace($ev['cliente_telefono'], msg_evento(Anexos::textoFirma($a, (string) $u['negocio'], $enlace), $ev['id'])) : null;
             $etq = $a['firmable'] ? 'Por firmar' : ($a['estado'] === 'firmado' ? 'Firmado' : ($a['estado'] === 'enviado' ? 'Sin efecto (contrato anulado)' : 'Anulado')); ?>
         <li class="pt-anexo-fila">
             <div><strong><?= e($a['titulo']) ?></strong>

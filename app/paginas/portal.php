@@ -21,6 +21,7 @@ $st = db()->prepare('SELECT * FROM negocios WHERE id = ?');
 $st->execute([$nid]);
 $negocio = $st->fetch();
 $marca = ['nombre' => $negocio['nombre'], 'color' => $negocio['color'], 'slug' => $negocio['slug'], 'logo' => $negocio['logo']];
+Pdf::$idioma = idioma_del_cliente((int) ($ev['cliente_id'] ?? 0) ?: null, $nid);   // los PDF del portal salen en el idioma del cliente
 $pagos = new Pagos(db());
 $contratos = new Contratos(db());
 

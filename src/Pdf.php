@@ -16,6 +16,13 @@ use RuntimeException;
  */
 final class Pdf
 {
+    /**
+     * Idioma del PDF que se va a armar (es, en, fr, pt, it). Lo fija quien lo pide ANTES de armarlo (app/paginas/pdf.php, el portal, los correos):
+     * los documentos del cliente final salen en SU idioma (idioma_del_cliente()); los internos, en el del negocio. Vacío = el del negocio.
+     * Todo texto de cabecera, celdas y HTML pasa por el diccionario (idiomas/xx.php); lo que no tiene traducción queda en español.
+     */
+    public static ?string $idioma = null;
+
     public static function disponible(): bool
     {
         return class_exists(\TCPDF::class);
@@ -24,6 +31,7 @@ final class Pdf
     /** @return \TCPDF */
     public static function nuevo(array $negocio, string $titulo, string $orientacion = 'P'): object
     {
+        Idioma::asegurar();   // diccionarios y fechas (también fuera de la web)
         if (!self::disponible()) {
             throw new RuntimeException('Falta la librería de PDF en el servidor. Corre el instalador otra vez (instala composer y TCPDF).');
         }
@@ -31,6 +39,48 @@ final class Pdf
             public array $negocio = [];
             public string $titulo = '';
             public array $rgb = [107, 45, 60];
+            public string $idioma = 'es';
+
+            /** Texto suelto en el idioma del documento (fechas + diccionario). */
+            private function tr(mixed $t): mixed
+            {
+                return ($this->idioma === 'es' || !is_string($t) || $t === '') ? $t : i18n_texto($t, $this->idioma);
+            }
+
+            private function trh(mixed $h): mixed
+            {
+                return ($this->idioma === 'es' || !is_string($h) || $h === '') ? $h : i18n_html($h, $this->idioma);
+            }
+
+            public function Cell(...$a)
+            {
+                if (isset($a[2])) $a[2] = $this->tr($a[2]);
+                return parent::Cell(...$a);
+            }
+
+            public function MultiCell(...$a)
+            {
+                if (isset($a[2])) $a[2] = $this->tr($a[2]);
+                return parent::MultiCell(...$a);
+            }
+
+            public function Write(...$a)
+            {
+                if (isset($a[1])) $a[1] = $this->tr($a[1]);
+                return parent::Write(...$a);
+            }
+
+            public function writeHTML(...$a)
+            {
+                if (isset($a[0])) $a[0] = $this->trh($a[0]);
+                return parent::writeHTML(...$a);
+            }
+
+            public function writeHTMLCell(...$a)
+            {
+                if (isset($a[4])) $a[4] = $this->trh($a[4]);
+                return parent::writeHTMLCell(...$a);
+            }
 
             public function Header(): void
             {
@@ -76,10 +126,12 @@ final class Pdf
         };
         $pdf->negocio = $negocio;
         $pdf->titulo = $titulo;
+        $idioma = self::$idioma ?? (string) ($negocio['idioma'] ?? 'es');
+        $pdf->idioma = isset(tukan_idiomas()[$idioma]) ? $idioma : 'es';
         $pdf->rgb = self::rgb((string) ($negocio['color'] ?? '#6B2D3C'));
         $pdf->SetCreator('TuPlanner');
         $pdf->SetAuthor((string) ($negocio['nombre'] ?? 'TuPlanner'));
-        $pdf->SetTitle($titulo);
+        $pdf->SetTitle($pdf->idioma === 'es' ? $titulo : i18n_texto($titulo, $pdf->idioma));
         $pdf->SetMargins(15, 36, 15);
         $pdf->SetHeaderMargin(8);
         $pdf->SetFooterMargin(10);

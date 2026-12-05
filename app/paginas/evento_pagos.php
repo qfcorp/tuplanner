@@ -114,11 +114,11 @@ $proveedores = $cob->proveedores($nid);
 $portal = url_completa('portal', ['t' => $ev['token_cliente']]);
 $recordatorio = null;
 if ($res['proxima'] && in_array($ev['estado'], ['cotizado', 'separado', 'confirmado', 'realizado'], true)) {
-    $texto = Pagos::textoRecordatorio($ev['cliente'], $u['negocio'], $res['proxima']['concepto'], (float) $res['proxima']['saldo'], $res['proxima']['vence'], $portal);
+    $texto = msg_evento(Pagos::textoRecordatorio($ev['cliente'], $u['negocio'], $res['proxima']['concepto'], (float) $res['proxima']['saldo'], $res['proxima']['vence'], $portal), $ev['id']);
     $recordatorio = WhatsApp::enlace($ev['cliente_telefono'], $texto);
 }
-$waPortal = WhatsApp::enlace($ev['cliente_telefono'], 'Hola ' . trim(explode(' ', trim($ev['cliente']))[0]) . ', te saludamos de ' . $u['negocio']
-    . '. Este es tu portal del evento, donde ves tu plan de pagos, tus documentos y puedes subir tus comprobantes: ' . $portal);
+$waPortal = WhatsApp::enlace($ev['cliente_telefono'], msg_evento('Hola ' . trim(explode(' ', trim($ev['cliente']))[0]) . ', te saludamos de ' . $u['negocio']
+    . '. Este es tu portal del evento, donde ves tu plan de pagos, tus documentos y puedes subir tus comprobantes: ' . $portal, $ev['id']));
 $st = db()->prepare('SELECT reserva_pct FROM negocios WHERE id = ?');
 $st->execute([$nid]);
 $reservaPct = rtrim(rtrim((string) $st->fetchColumn(), '0'), '.');

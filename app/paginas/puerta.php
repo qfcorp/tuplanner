@@ -22,6 +22,7 @@ if (!$ev || !DiaEvento::publicoActivo(db(), $negocio, 'invitados') || in_array($
 }
 $id = (int) $ev['id'];
 $nid = (int) $ev['negocio_id'];
+fijar_idioma_publico($ev);
 $_SESSION['puerta'][$id] = true;
 $inv = new Invitados(db());
 
@@ -36,7 +37,7 @@ if (!empty($_GET['json'])) {
             'ingresaron' => (int) $x['ingresaron'], 'estado' => $x['estado'], 'confirmados' => $x['confirmados'] === null ? null : (int) $x['confirmados'],
         ], $inv->buscarPuerta($id, (string) $_GET['q']));
     }
-    echo json_encode($res, JSON_UNESCAPED_UNICODE);
+    echo json_encode(tr_json($res), JSON_UNESCAPED_UNICODE);
     return;
 }
 

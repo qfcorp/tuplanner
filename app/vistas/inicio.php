@@ -129,7 +129,7 @@ $coordinador = $u['rol'] === 'coordinador';
         <?php else: ?>
         <div class="tk-tabla-caja"><table class="tk-tabla tarjetas"><thead><tr><th>Evento</th><th>Vence</th><th class="num">Saldo</th><th>Recordar</th></tr></thead><tbody>
         <?php foreach (array_slice($cuotas, 0, 8) as $c):
-            $wa = es_comercial($u) && $c['telefono'] ? WhatsApp::enlace($c['telefono'], Pagos::textoRecordatorio((string) $c['cliente'], $negocio['nombre'], $c['concepto'], (float) $c['saldo'], $c['vence'], url_completa('portal', ['t' => $c['token_cliente']]))) : null; ?>
+            $wa = es_comercial($u) && $c['telefono'] ? WhatsApp::enlace($c['telefono'], msg_evento(Pagos::textoRecordatorio((string) $c['cliente'], $negocio['nombre'], $c['concepto'], (float) $c['saldo'], $c['vence'], url_completa('portal', ['t' => $c['token_cliente']])), $c['evento_id'])) : null; ?>
             <tr>
                 <td data-titulo="Evento"><a href="<?= e(url('evento_pagos', ['id' => $c['evento_id']])) ?>"><?= e($c['evento']) ?></a><small><?= e($c['concepto']) ?></small></td>
                 <td data-titulo="Vence"><span class="<?= $c['vencida'] ? 'g-vencida' : '' ?>"><?= $c['vencida'] ? 'venció ' : 'vence ' ?><?= e($cuando($c['vence'])) ?></span></td>

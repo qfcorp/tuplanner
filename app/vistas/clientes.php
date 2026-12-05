@@ -33,6 +33,7 @@ use TuPlanner\{Eventos, WhatsApp};
                 <label for="email">Correo <small>(opcional)</small></label>
                 <input type="email" id="email" name="email" value="<?= e($d['email']) ?>">
             </div>
+            <?php $icSel = (string) ($d['idioma'] ?? ''); $icPrefijo = ''; require RAIZ . '/app/vistas/_idioma_cliente.php'; ?>
             <div class="campo tk-campo">
                 <label for="origen">¿Cómo nos conoció?</label>
                 <select id="origen" name="origen">

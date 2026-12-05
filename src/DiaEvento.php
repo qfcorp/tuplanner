@@ -122,7 +122,7 @@ final class DiaEvento
     /** Marca del negocio para las páginas públicas (vista_publica). */
     public static function marca(array $negocio): array
     {
-        return ['nombre' => $negocio['nombre'], 'color' => $negocio['color'], 'slug' => $negocio['slug'], 'logo' => $negocio['logo']];
+        return ['nombre' => $negocio['nombre'], 'color' => $negocio['color'], 'slug' => $negocio['slug'], 'logo' => $negocio['logo'], 'negocio_id' => (int) $negocio['id']];
     }
 
     /** ¿Las páginas públicas del día del evento (invitación, puerta, en vivo, portal del proveedor) están activas? Cuenta al día y con el módulo encendido. */

@@ -22,6 +22,7 @@ if (!requiere_modulo($u, $moduloPdf)) return;
 $st = db()->prepare('SELECT * FROM negocios WHERE id = ?');
 $st->execute([$u['negocio_id']]);
 $negocio = $st->fetch();
+\TuPlanner\Pdf::$idioma = idioma_pdf($tipo, $id, (int) $u['negocio_id']);   // el cliente final recibe su documento en SU idioma
 try {
     require RAIZ . "/app/pdf/$tipo.php";
 } catch (RuntimeException $e) {

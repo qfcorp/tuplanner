@@ -12,13 +12,14 @@ header('Content-Type: application/json; charset=utf-8');
 header('Cache-Control: no-store');
 $salida = function (array $d, int $codigo = 200): void {
     http_response_code($codigo);
-    echo json_encode($d, JSON_UNESCAPED_UNICODE);
+    echo json_encode(tr_json($d), JSON_UNESCAPED_UNICODE);
 };
 $ventas = new Ventas(db());
 $fecha = (string) ($_GET['fecha'] ?? '');
 
 if (isset($_GET['s'])) {
     $neg = $ventas->negocioPorSlug((string) $_GET['s']);
+    if ($neg) fijar_idioma_publico(null, (int) $neg['id']);
     if (!$neg || !planes()->alDia($neg)) {
         $salida(['error' => 'Esta página no está disponible.'], 404);
         return;

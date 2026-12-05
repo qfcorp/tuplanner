@@ -237,3 +237,6 @@ PGPASSWORD=prueba bash tests/run_web.sh web_112
 # IA_PUERTO_LOGICA y SMTP_PUERTO_LOGICA (lógica). Ej.: PUERTO=8349 IA_PUERTO=8350 SMTP_PUERTO=8351 bash tests/run_web.sh
 ```
 Las pruebas escritas con los planes de antes (Esencial, el plan del medio y el más caro) los emulan con `planes_de_antes` (`tests/base.php` y `tests/web_base.sh`).
+
+## Idiomas
+Español, inglés, francés, portugués e italiano (el cliente final ve todo en su idioma). Ver `docs/IDIOMAS.md`. Prueba: `php tests/prueba_idiomas.php`.

@@ -28,7 +28,7 @@ $inicial = mb_strtoupper(mb_substr((string) $negocio['nombre'], 0, 1));
 </section>
 <details class="bloque doc-desplegar">
     <summary><strong>Ver el texto del contrato</strong></summary>
-    <div class="texto-contrato"><?= e($k['texto']) ?></div>
+    <div class="texto-contrato"><!--notr--><?= e($k['texto']) ?><!--/notr--></div>
 </details>
 <?php elseif ($k['estado'] === 'anulado'): ?>
 <section class="bloque doc-pub-estado doc-pub-aviso">
@@ -45,7 +45,7 @@ $inicial = mb_strtoupper(mb_substr((string) $negocio['nombre'], 0, 1));
 <?php else: ?>
 <section class="bloque">
     <h2>1. Lee tu contrato</h2>
-    <div class="texto-contrato" tabindex="0" aria-label="Texto del contrato"><?= e($k['texto']) ?></div>
+    <div class="texto-contrato" tabindex="0" aria-label="Texto del contrato"><!--notr--><?= e($k['texto']) ?><!--/notr--></div>
     <p class="suave" style="margin-top:8px"><a href="<?= e(url('firmar', ['t' => $token, 'pdf' => 1])) ?>" target="_blank" rel="noopener">Abrir en PDF</a> para leerlo con calma o guardarlo.</p>
 </section>
 

@@ -66,7 +66,7 @@ $formGenerar = function (string $boton) use ($ev, $plantillas): string {
 <details class="bloque tk-tarjeta doc-desplegar">
     <summary><strong>Ver el contrato anulado N.º <?= (int) $actual['numero'] ?></strong></summary>
     <p><a href="<?= e(url('pdf', ['tipo' => 'contrato', 'id' => $actual['id']])) ?>" target="_blank" rel="noopener">Ver PDF</a></p>
-    <div class="texto-contrato"><?= e($actual['texto']) ?></div>
+    <div class="texto-contrato"><!--notr--><?= e($actual['texto']) ?><!--/notr--></div>
 </details>
 <?php endif; ?>
 <?php else: ?>
@@ -134,7 +134,7 @@ $formGenerar = function (string $boton) use ($ev, $plantillas): string {
 <?php else: ?>
 <details class="bloque tk-tarjeta doc-desplegar" <?= $estado !== 'firmado' ? 'open' : '' ?>>
     <summary><strong>Texto del contrato</strong></summary>
-    <div class="texto-contrato"><?= e($actual['texto']) ?></div>
+    <div class="texto-contrato"><!--notr--><?= e($actual['texto']) ?><!--/notr--></div>
 </details>
 <?php endif; ?>
 
