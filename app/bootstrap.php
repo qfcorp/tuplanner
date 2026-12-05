@@ -115,6 +115,46 @@ function cobro_google_play(): bool
     return getenv('TUPLANNER_GOOGLE_PLAY_COBRO') === '1';
 }
 
+// 4) Idiomas (Tukán Idiomas v2, copia sin cambios de tukan-central/compartido): español, inglés, francés, portugués e italiano.
+//    La página se arma en español y se traduce al final con idiomas/xx.php (src/tukan_idiomas.php, docs/IDIOMAS.md).
+//    Idioma: ?lang= (y se recuerda en una cookie) › el de la cuenta (usuarios.idioma) › el del negocio (negocios.idioma) › español.
+//    tukan_idioma_iniciar() se llama en public/index.php, cuando ya se sabe de qué negocio es la página pública.
+require_once RAIZ . '/src/tukan_idiomas.php';
+tukan_idioma_config([
+    'dir'       => RAIZ . '/idiomas',
+    'usuario'   => function (): ?string {
+        if (empty($_SESSION['usuario_id'])) return null;
+        $st = db()->prepare('SELECT idioma FROM usuarios WHERE id = ?');
+        $st->execute([(int) $_SESSION['usuario_id']]);
+        return ($v = $st->fetchColumn()) ? (string) $v : null;
+    },
+    'guardar'   => function (string $l): void {
+        if (!empty($_SESSION['usuario_id'])) db()->prepare('UPDATE usuarios SET idioma = ? WHERE id = ?')->execute([$l, (int) $_SESSION['usuario_id']]);
+    },
+    // Sin elegir: el idioma del negocio (en su panel o en sus páginas públicas) o, en entrar/registrarse, el del navegador. En pruebas: IDIOMA_PRUEBA.
+    'defecto'   => function (): ?string {
+        if ($p = getenv('IDIOMA_PRUEBA')) return (string) $p;
+        if (!empty($_SESSION['usuario_id']) || !empty($GLOBALS['idioma_negocio_publico'])) return idioma_negocio();
+        foreach (explode(',', (string) ($_SERVER['HTTP_ACCEPT_LANGUAGE'] ?? '')) as $parte) {
+            $l = strtolower(substr(trim($parte), 0, 2));
+            if (isset(tukan_idiomas()[$l])) return $l;
+        }
+        return null;
+    },
+    'faltantes' => getenv('IDIOMA_FALTANTES') ?: null,   // SOLO en pruebas: anota lo que no tiene traducción
+]);
+
+require_once RAIZ . '/src/idioma.php';   // idioma del negocio y del cliente, nombres de días y meses, fechas escritas
+
+/** Frases que escribe el JavaScript (TR('…') en public/assets/*.js), para tukan_idioma_js(). */
+function frases_js(): array
+{
+    static $f = null;
+    if ($f !== null) return $f;
+    $f = array_values(array_filter(array_map('trim', @file(RAIZ . '/idiomas/frases_js.txt') ?: [])));
+    return $f;
+}
+
 // ---------------------------------------------------------------------
 // Funciones de ayuda
 // ---------------------------------------------------------------------
@@ -167,24 +207,18 @@ function dinero(float|string|null $v): string
     return ($v < 0 ? '−$' : '$') . number_format(abs($v), 2, ',', '.');
 }
 
-/** Fecha corta en español: "sáb 14 nov 2026". */
+/** Fecha corta ("sáb 14 nov 2026"), en el idioma de la pantalla. */
 function fecha_corta(?string $fecha, bool $conAnio = true): string
 {
     if (!$fecha) return '';
     $d = new DateTimeImmutable($fecha);
-    $dias = ['dom', 'lun', 'mar', 'mié', 'jue', 'vie', 'sáb'];
-    $meses = ['', 'ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'];
-    return $dias[(int) $d->format('w')] . ' ' . $d->format('j') . ' ' . $meses[(int) $d->format('n')] . ($conAnio ? ' ' . $d->format('Y') : '');
+    return dia_nombre((int) $d->format('w'), true) . ' ' . $d->format('j') . ' ' . mes_nombre((int) $d->format('n'), true) . ($conAnio ? ' ' . $d->format('Y') : '');
 }
 
-/** Fecha larga: "sábado 14 de noviembre de 2026". */
+/** Fecha larga ("sábado 14 de noviembre de 2026"), en el idioma de la pantalla. */
 function fecha_larga(?string $fecha): string
 {
-    if (!$fecha) return '';
-    $d = new DateTimeImmutable($fecha);
-    $dias = ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'];
-    $meses = ['', 'enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
-    return $dias[(int) $d->format('w')] . ' ' . $d->format('j') . ' de ' . $meses[(int) $d->format('n')] . ' de ' . $d->format('Y');
+    return fecha_en_idioma($fecha, 'larga');
 }
 
 function hora_corta(?string $hora): string

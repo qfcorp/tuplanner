@@ -76,6 +76,9 @@ $num = fn(string $k) => e(rtrim(rtrim(number_format((float) $n[$k], 2, '.', ''),
             <small>En tu perfil de Google → Pedir reseñas → copiar el enlace. Se usa en el mensaje de agradecimiento después del evento.</small></div>
         <div class="campo tk-campo"><label for="descripcion">Descripción para tu página pública</label>
             <textarea id="descripcion" name="descripcion" rows="5" maxlength="3000" placeholder="Ej.: Organizamos bodas, quince años y eventos en Quito y los valles. Nos encargamos de todo: proveedores, presupuesto, decoración y el día del evento."><?= $f('descripcion') ?></textarea></div>
+        <div class="campo tk-campo"><label for="idioma">Idioma del negocio</label>
+            <select id="idioma" name="idioma"><?= tukan_idioma_opciones((string) ($n['idioma'] ?? 'es')) ?></select>
+            <small>Es el idioma de lo que ve tu cliente: cotizaciones, contratos y recibos en PDF, mensajes de WhatsApp, avisos y su portal. Tu pantalla la cambias con el botón 🌐 de arriba. Los documentos del SRI y los textos legales de Ecuador siguen en español.</small></div>
         <fieldset class="campo tk-campo"><legend>Color de tu marca</legend>
             <div class="g-colores">
                 <?php foreach ($colores as $hex => $nom): ?>
