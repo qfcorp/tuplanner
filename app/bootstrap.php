@@ -126,6 +126,34 @@ tukan_avisos_config([
     },
 ]);
 
+// 6) Bienvenida de Tukán (11 dic 2026; copia sin cambios de tukan-central/compartido/tukan_bienvenida.php; guía: compartido/LEEME_BIENVENIDA.md; docs/BIENVENIDA_TUKAN.md).
+//    Al DUEÑO o ADMINISTRADOR de un negocio CREADO hace 30 días o menos (demo o de pago) le sale «Estamos para ayudarte en tus primeros pasos» con un
+//    botón al WhatsApp de Tukán, y luego un botoncito «¿Ayuda?». No la ven: vendedores, coordinadores y consulta, la cuenta del revisor de Google Play
+//    ni el súper usuario mirando un negocio. SÍ sale en las demos (justo cuando se crea la cuenta) y en la app de iPhone (es un contacto de soporte).
+//    «creado» = negocios.creado_en. El módulo «bienvenida_tukan» (sin precio, en todos los planes) se apaga por negocio. Sin CSP con nonce.
+require_once RAIZ . '/src/tukan_bienvenida.php';
+tukan_bienvenida_config([
+    'programa' => 'TuPlanner',
+    'usuario'  => function (): ?array {
+        if (empty($_SESSION['usuario_id']) || !empty($_SESSION['admin_viendo'])) return null;
+        $u = usuario();
+        if (!$u || !es_admin_total($u) || ($u['negocio'] ?? '') === \TuPlanner\DemoGoogle::NEGOCIO) return null;
+        return ['id' => (string) $u['id'], 'nombre' => (string) $u['nombre']];
+    },
+    'cliente'  => function (): ?array {
+        $u = usuario();
+        if (!$u) return null;
+        $st = db()->prepare('SELECT creado_en FROM negocios WHERE id = ?');
+        $st->execute([(int) $u['negocio_id']]);
+        $creado = $st->fetchColumn();
+        return $creado ? ['ref' => (string) $u['negocio_id'], 'nombre' => (string) $u['negocio'], 'creado' => (string) $creado] : null;
+    },
+    'activo'   => function (): bool {
+        $u = usuario();
+        return $u !== null && modulo_activo($u, 'bienvenida_tukan');   // el módulo por negocio (sin precio, en todos los planes)
+    },
+]);
+
 /**
  * Idioma del cliente final: clientes.idioma › negocios.idioma › español. Para PDF, correos, WhatsApp y el portal.
  * Si no hay base de datos o falta la columna (antes de la migración 120) devuelve español.

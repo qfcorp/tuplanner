@@ -16,7 +16,10 @@ sin_venta() {
   no_contiene "$1: sin «Contratar»" "$TMP/pag.html" "ontratar"
   no_contiene "$1: sin «cotización» del plan" "$TMP/pag.html" 'Pedir cotizaci\|por cotizaci\|cotizamos\|con el valor'
   no_contiene "$1: sin «Renovar»" "$TMP/pag.html" "Renov"
-  no_contiene "$1: sin WhatsApp de ventas" "$TMP/pag.html" "wa.me/"
+  # La Bienvenida de Tukán (11 dic 2026) SÍ sale en el iPhone a un negocio nuevo: es un contacto de soporte por WhatsApp, no una compra (Dimitry).
+  # Se quita solo su bloque (id="tkb") para revisar que el resto de la pantalla no traiga el WhatsApp de ventas.
+  perl -0pe 's/<!--notr--><div id="tkb".*?<!--\/notr-->//s' "$TMP/pag.html" > "$TMP/pag_sin_tkb.html"
+  no_contiene "$1: sin WhatsApp de ventas" "$TMP/pag_sin_tkb.html" "wa.me/"
   no_contiene "$1: sin pagos.tukanec.com" "$TMP/pag.html" "pagos.tukanec.com"
   no_contiene "$1: sin decir que se paga en Google Play" "$TMP/pag.html" "Google Play"
 }
