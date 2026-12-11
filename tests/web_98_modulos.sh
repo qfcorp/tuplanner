@@ -79,7 +79,7 @@ get "r=admin_negocio&id=$NM" > /dev/null
 contiene "Ahora paga plan + mobiliario" "$TMP/pag.html" "Paga <strong>\$44,00</strong> al mes"
 # Guardar interruptores: todo lo de Salón + mobiliario + invitados, sin metas, con precio acordado
 ARGS=()
-for m in planificacion presupuesto comisiones ideas paquetes contratos portal_cliente cobros_linea cuestionarios proveedores incidencias telegram exportar avisos_tukan mobiliario invitados; do ARGS+=(--data-urlencode "modulo[$m]=1"); done
+for m in planificacion presupuesto comisiones ideas paquetes contratos portal_cliente cobros_linea cuestionarios proveedores incidencias telegram exportar avisos_tukan bienvenida_tukan mobiliario invitados; do ARGS+=(--data-urlencode "modulo[$m]=1"); done
 r=$(post_desde "r=admin_negocio&id=$NM" "r=admin_negocio&id=$NM&accion=modulos" "${ARGS[@]}" --data-urlencode "precio_acordado=")
 check "Guardar módulos: extra y quitados" "invitados,mobiliario|metas" "$(sql "SELECT modulos_extra||'|'||modulos_quitados FROM negocios WHERE id=$NM")"
 check "Queda en el registro del panel" "1" "$(sql "SELECT count(*) FROM registro_admin WHERE negocio_id=$NM AND accion LIKE 'Módulos: Encendidos: Invitados%'")"

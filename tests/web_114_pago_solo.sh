@@ -226,7 +226,7 @@ rm -f "$JAR"
 post "r=admin_entrar" --data-urlencode "email=$ADM" --data-urlencode "clave=ClaveDelPanel123" > /dev/null
 check "Ficha del negocio con suscripción activa abre" "200" "$(get "r=admin_negocio&id=$NB")"
 # (4 dic 2026) Avisos de Tukán va siempre encendido: la ficha del negocio lo manda marcado.
-mods_post() { local n=$1; shift; local a=(-d "modulo[avisos_tukan]=1"); for m in "$@"; do a+=(-d "modulo[$m]=1"); done; post_desde "r=admin_negocio&id=$n" "r=admin_negocio&id=$n&accion=modulos" "${a[@]}" -d precio_acordado= > /dev/null; }
+mods_post() { local n=$1; shift; local a=(-d "modulo[avisos_tukan]=1" -d "modulo[bienvenida_tukan]=1"); for m in "$@"; do a+=(-d "modulo[$m]=1"); done; post_desde "r=admin_negocio&id=$n" "r=admin_negocio&id=$n&accion=modulos" "${a[@]}" -d precio_acordado= > /dev/null; }
 ps_cambiar() { grep -c '"accion":"cambiar"' "$PSIM/pedidos.log" 2>/dev/null || true; }
 HASTA=$(php -r 'echo date("d/m/Y", strtotime(json_decode((string) file_get_contents($argv[1]), true)[0]["pagado_hasta"]));' "$PSIM/cobros.json")
 mods_post $NB paquetes contratos portal_cliente plano asistente_ia

@@ -34,7 +34,7 @@ sql "UPDATE negocios SET modulos_quitados='' WHERE id=$NID" > /dev/null
 check "Vuelve a encenderse" "si" "$(pantalla "r=inicio")"
 
 echo "3. Cuenta del revisor de Google Play y pantalla de entrar"
-sql "UPDATE negocios SET nombre='Quinta Ejemplo Google Play' WHERE id=$NID" > /dev/null
+sql "UPDATE negocios SET nombre='Agencia Ejemplo Google Play' WHERE id=$NID" > /dev/null
 check "La cuenta del revisor de Google Play: no" "no" "$(pantalla "r=inicio")"
 sql "UPDATE negocios SET nombre='Quinta Bienvenida Normal' WHERE id=$NID" > /dev/null
 rm -f "$JAR"
