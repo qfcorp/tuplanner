@@ -75,6 +75,8 @@ final class Modulos
         'facturacion' => ['Factura electrónica con TuFactura', '🧾', 'Próximamente. TuFactura (facturación electrónica del SRI): cada pago del evento saldrá como factura electrónica autorizada por el SRI, a nombre de tu cliente, con un toque o sola al registrarlo, y le llegará por correo con el PDF y el XML.', 0.0, [], 'gestion'],
         // Avisos de Tukán (4 dic 2026): sin precio, en todos los planes (INCLUIDOS_EN_TODOS); Tukán lo apaga por cliente.
         'avisos_tukan' => ['Avisos de Tukán', '🔔', 'Las novedades, promociones y recordatorios de Tukán Software llegan a los administradores en una ventana al entrar (una por día) y en la campanita. Va en todos los planes; se puede apagar.', 0.0, [], 'conexiones'],
+        // Bienvenida de Tukán (11 dic 2026): igual que Avisos, sin precio y en todos los planes (INCLUIDOS_EN_TODOS); Tukán la apaga por cliente.
+        'bienvenida_tukan' => ['Bienvenida de Tukán', '👋', 'Al crear la cuenta, saluda al dueño y le ofrece ayuda de Tukán Software por WhatsApp en sus primeros pasos. Va en todos los planes; se puede apagar.', 0.0, [], 'conexiones'],
         // Incluido en Completo. En Básico es un extra de $3 al mes que no cuenta entre los 3 módulos a elegir (migración 112).
         'asistente_ia' => ['Asistente IA', '✨', 'Lee fotos de documentos y llena los datos por usted, y responde las dudas al instante. Arma la cotización a partir del mensaje de WhatsApp del cliente.', 3.0, [], 'extras'],
     ];
@@ -88,9 +90,9 @@ final class Modulos
 
     /**
      * Módulos que TODO plan trae (aunque su lista de módulos sea corta o esté vacía), sin precio, sin gastar los «módulos a elegir» y
-     * sin ofrecerse a la venta: Tukán los apaga por cliente (entonces cuentan como «quitados», con descuento 0). Avisos de Tukán (4 dic 2026).
+     * sin ofrecerse a la venta: Tukán los apaga por cliente (entonces cuentan como «quitados», con descuento 0). Avisos de Tukán (4 dic 2026) y Bienvenida de Tukán (11 dic 2026).
      */
-    public const INCLUIDOS_EN_TODOS = ['avisos_tukan'];
+    public const INCLUIDOS_EN_TODOS = ['avisos_tukan', 'bienvenida_tukan'];
 
     /**
      * Planes de $20 y $45 (migración 112): el plan Básico trae `planes.modulos_elegir` módulos a elección del cliente y cada

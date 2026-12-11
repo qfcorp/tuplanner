@@ -1,6 +1,12 @@
 # Bloc de notas — TuPlanner (wedding planners y organizadores de eventos · marca Tukán)
 
-Última actualización: 4 de diciembre de 2026
+Última actualización: 11 de diciembre de 2026
+
+## Bienvenida de Tukán (11 dic 2026)
+- Hecho: al crear la cuenta (demo o de pago) el dueño y los administradores ven una ventana «Estamos para ayudarte en tus primeros pasos» con botón al WhatsApp de Tukán (wa.me/593983662181), una sola vez, y luego un botoncito «¿Ayuda?» mientras el negocio tenga 30 días o menos (`negocios.creado_en`). Pieza compartida `src/tukan_bienvenida.php` (copia sin cambios); guía en `docs/BIENVENIDA_TUKAN.md`.
+- Módulo `bienvenida_tukan` (sin precio, en todos los planes con `Modulos::INCLUIDOS_EN_TODOS`, apagable por negocio, sin gastar los módulos a elegir del Básico; encendido por defecto, así que los negocios que ya existían lo tienen sin migración). Sí sale en demos y en la app de iPhone; no a vendedor, coordinador ni consulta, ni a la cuenta del revisor de Google Play, ni al súper usuario mirando.
+- Pruebas: `tests/logica_141_bienvenida_tukan.php` y `tests/web_141_bienvenida_tukan.sh`; se actualizaron los conteos y listas de módulos de las pruebas que los cuentan.
+- Falta en el servidor: solo actualizar el código. No hay migración ni carpeta nueva.
 
 ## Avisos de Tukán (4 dic 2026)
 - Hecho: ventana al entrar (una por día) + campanita 🔔 para el dueño y los administradores, con los mensajes que Dimitry escribe en el Panel Tukán Central → Más → Avisos. Pieza compartida `src/tukan_avisos.php` (copia sin cambios); guía en `docs/AVISOS_TUKAN.md`.

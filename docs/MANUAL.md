@@ -113,6 +113,10 @@ Tukán Software te manda **novedades, promociones, recordatorios y avisos urgent
 - Si el Panel de Tukán no contesta, TuPlanner funciona igual. No cuesta, no cuenta entre los módulos a elegir del plan Básico y Tukán lo puede apagar por cuenta. No se confunde con el menú **Avisos** (la lista interna de pagos, firmas y cuotas).
 - Las demos (mientras duran), la app de iPhone y el súper usuario de Tukán mirando tu cuenta no muestran estos avisos.
 
+## 18d. Bienvenida de Tukán (módulo «Bienvenida de Tukán», incluido en todos los planes)
+Cuando creas tu cuenta, TuPlanner te saluda con una ventana: **«Estamos para ayudarte en tus primeros pasos»**. Toca el botón verde de **WhatsApp** y escribes directo a Tukán Software (098 366 2181) con el mensaje ya listo. La ventana sale **una sola vez**; después queda un botoncito **💬 ¿Ayuda?** abajo a la izquierda durante los primeros 30 días (tiene una ✕ para ocultarlo).
+- La ven el **dueño y los administradores**; vendedores, coordinadores y consulta no. No cuesta, no cuenta entre los módulos a elegir del plan Básico y Tukán la puede apagar por cuenta.
+
 ## Factura electrónica con TuFactura (módulo aparte, viene apagado) — Próximamente
 *9 nov 2026*
 
