@@ -1,6 +1,12 @@
 # Bloc de notas — TuPlanner (wedding planners y organizadores de eventos · marca Tukán)
 
-Última actualización: 11 de diciembre de 2026
+Última actualización: 12 de diciembre de 2026
+
+## 🔗 Achicar enlaces (12 dic 2026)
+- Hecho: pieza compartida `src/tukan_acortador.php` (copia sin cambios; guía `tukan-central/compartido/LEEME_ACORTADOR.md`), configurada en `app/bootstrap.php` (cuenta = negocio; Ajustes = `es_admin_total`). Ruta `acortador` (GET pantalla; POST con CSRF → JSON; sin CSRF 403 JSON), también para el coordinador; menú «🔗 Achicar enlaces» en Configuración; `tukan_acortador_html()` en `_diseno.php`. Correos: función única `correo_cuerpo()` (hoy TuPlanner solo manda el correo de la demo, con clave, que no pasa por ahí). No manda WhatsApp por API.
+- Módulo `acortador` (sin precio, `INCLUIDOS_EN_TODOS`, apagable por negocio; sale en el catálogo del Panel). Apagado: la pantalla «módulo apagado» ya no ofrece cotizar los módulos que todo plan trae. Migración `122_acortador.sql`. En las apps, sin configurar, la pantalla no muestra el WhatsApp de Tukán.
+- Pruebas: `tests/logica_142_acortador.php` y `tests/web_142_acortador.sh` (acortador de mentira `tests/yourls_falso.php`); se actualizaron listas y conteos de módulos de `logica_96`, `logica_98`, `logica_112`, `logica_113`, `logica_140`, `web_98` y `web_114`.
+- Falta en el servidor: `bash deploy/conectar_acortador.sh` de tukan-central (una vez por VPS) y actualizar el código (el instalador corre la migración 122).
 
 ## Bienvenida de Tukán (11 dic 2026)
 - Hecho: al crear la cuenta (demo o de pago) el dueño y los administradores ven una ventana «Estamos para ayudarte en tus primeros pasos» con botón al WhatsApp de Tukán (wa.me/593983662181), una sola vez, y luego un botoncito «¿Ayuda?» mientras el negocio tenga 30 días o menos (`negocios.creado_en`). Pieza compartida `src/tukan_bienvenida.php` (copia sin cambios); guía en `docs/BIENVENIDA_TUKAN.md`.

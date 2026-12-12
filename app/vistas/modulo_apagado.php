@@ -14,6 +14,11 @@ if ($ev) require RAIZ . '/app/vistas/_evento_tabs.php';
 ?>
 <div class="cabecera tk-titulo-pagina"><h1><span aria-hidden="true"><?= e($m['icono']) ?></span> <?= e($m['nombre']) ?></h1></div>
 <section class="bloque tk-tarjeta mod-apagado" style="max-width:640px">
+    <?php if (in_array($modulo, \TuPlanner\Modulos::INCLUIDOS_EN_TODOS, true)): /* 🔗 Achicar enlaces y los demás que todo plan trae: no se cotizan, Tukán los apagó */ ?>
+    <p class="mod-apagado-etq">🔒 Este módulo está apagado para tu negocio</p>
+    <p><?= e($m['descripcion']) ?></p>
+    <p class="suave ayuda-chica">No cuesta. Si lo quieres de nuevo, pídele a Tukán que lo encienda.</p>
+    <?php else: ?>
     <p class="mod-apagado-etq">🔒 <?= en_app_ios() ? 'Este módulo no está activo en esta cuenta' /* iPhone (Apple 3.1.1): sin «plan» */ : 'Este módulo no está en tu plan' ?></p>
     <p><?= e($m['descripcion']) ?></p>
     <?php if (en_app_tienda()): /* app de Google Play o de iPhone: sin cotizaciones ni precios del software */ ?>
@@ -36,6 +41,7 @@ if ($ev) require RAIZ . '/app/vistas/_evento_tabs.php';
         </div>
     <?php else: ?>
         <p>Pídele al dueño del negocio que lo agregue en <strong>Mi plan</strong>.</p>
+    <?php endif; ?>
     <?php endif; ?>
     <?php endif; ?>
 </section>

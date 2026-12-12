@@ -78,6 +78,8 @@ array_push($deCoordinador, 'evento_plan', 'evento_ideas');   // el coordinador v
 // cotización de un proveedor son del módulo «Asistente IA»; el súper usuario revisa las preguntas frecuentes y manda la demo por correo
 array_push($privadas, 'ayuda', 'ia_cotizacion', 'ia_proveedor'); $deCoordinador[] = 'ayuda';
 array_push($deAdmin, 'admin_faq', 'admin_demo_correo');
+// 🔗 Achicar enlaces (12 dic 2026, pieza src/tukan_acortador.php): herramienta para todos los usuarios (también el coordinador); módulo «acortador»
+$privadas[] = 'acortador'; $deCoordinador[] = 'acortador';
 
 $ruta = (string) ($_GET['r'] ?? 'inicio');
 if (in_array($ruta, $deAdmin, true) && !superadmin()) {

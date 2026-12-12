@@ -113,5 +113,6 @@ $modulosJs = glob(RAIZ . '/public/assets/mod_*.js') ?: [];
 <script src="/assets/<?= e(basename($js)) ?>?v=<?= filemtime($js) ?>" defer></script>
 <?php endforeach; ?>
 <?php if ($u): ?><?= tukan_bienvenida_html() /* Bienvenida de Tukán: saludo con WhatsApp a las cuentas nuevas (solo dueño y administradores) */ ?><?php endif; ?>
+<?php if ($u): ?><?= tukan_acortador_html() /* 🔗 Achicar enlaces: botón bajo las cajas de texto y botones de WhatsApp achicados (módulo «acortador») */ ?><?php endif; ?>
 </body>
 </html>
