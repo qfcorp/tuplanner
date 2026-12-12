@@ -50,6 +50,7 @@ function tk_menu(array $u): array
         $config[] = ['tufactura', 'Factura electrónica', '🧾', 'Factura del SRI de cada pago, con TuFactura'];
         $config[] = ['planes', 'Mi plan', '⭐', en_app_tienda() ? 'Tu plan y tus módulos' : 'Tus módulos, lo que pagas y lo que puedes agregar'];
     }
+    if ($mod('acortador')) $config[] = ['acortador', 'Achicar enlaces', '🔗', 'Enlaces cortos para WhatsApp, redes y QR'];   // 🔗 módulo «acortador» (todos los usuarios)
     $config[] = ['mi_cuenta', 'Mi cuenta', '👤', 'Contraseña y Telegram'];
     $config[] = ['ayuda', 'Ayuda', '❓', 'Pregunte cómo hacer algo y le respondemos al instante'];
 

@@ -117,6 +117,13 @@ Tukán Software te manda **novedades, promociones, recordatorios y avisos urgent
 Cuando creas tu cuenta, TuPlanner te saluda con una ventana: **«Estamos para ayudarte en tus primeros pasos»**. Toca el botón verde de **WhatsApp** y escribes directo a Tukán Software (098 366 2181) con el mensaje ya listo. La ventana sale **una sola vez**; después queda un botoncito **💬 ¿Ayuda?** abajo a la izquierda durante los primeros 30 días (tiene una ✕ para ocultarlo).
 - La ven el **dueño y los administradores**; vendedores, coordinadores y consulta no. No cuesta, no cuenta entre los módulos a elegir del plan Básico y Tukán la puede apagar por cuenta.
 
+## 18e. 🔗 Achicar enlaces (módulo «Achicar enlaces», incluido en todos los planes)
+Convierte un enlace largo (tu cotización, el portal del cliente, tu página) en uno corto como **ir.tukansoftware.com/abc2def** para WhatsApp, redes o un código QR. Está en el menú **Configuración → 🔗 Achicar enlaces** (en el celular: **Más**).
+1. Pega el enlace largo, elige la dirección corta (ir.tukansoftware.com, ec.qfproducciones.com o ir.qfcorp.pro) y, si quieres, una palabra (por ejemplo **boda-ana**). Toca **Achicar**.
+2. Toca **Copiar** o **QR**. Abajo quedan los últimos enlaces de tu negocio.
+- Debajo de las cajas de texto con un enlace largo aparece el botón **🔗 Achicar enlaces**. Los botones **Enviar por WhatsApp** y los correos del programa salen solos con enlaces cortos (nunca los de contraseña o códigos).
+- El dueño y los administradores cambian los **Ajustes** en la misma pantalla. No cuesta, no cuenta entre los módulos a elegir del plan Básico y Tukán lo puede apagar por cuenta. Si el acortador no contesta, todo sale con el enlace largo.
+
 ## Factura electrónica con TuFactura (módulo aparte, viene apagado) — Próximamente
 *9 nov 2026*
 

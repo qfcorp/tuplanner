@@ -154,6 +154,44 @@ tukan_bienvenida_config([
     },
 ]);
 
+// 7) 🔗 Achicar enlaces (12 dic 2026; copia sin cambios de tukan-central/compartido/tukan_acortador.php; guía: compartido/LEEME_ACORTADOR.md).
+//    Acortador propio de Tukán (YOURLS): pantalla /?r=acortador, botón «🔗 Achicar enlaces» bajo las cajas de texto, botones de WhatsApp (wa.me)
+//    achicados y los correos al cliente por correo_cuerpo(). La cuenta es el NEGOCIO; los Ajustes los cambian el dueño y los administradores
+//    (es_admin_total; también el súper usuario mirando, que entra como el dueño). El módulo «acortador» (sin precio, en todos los planes) se apaga
+//    por negocio. Si el acortador no contesta o el servidor no tiene /etc/tukan-acortador.env, todo sale con el enlace largo. Sin CSP con nonce.
+//    Tablas: migración 122_acortador.sql (la pieza también las crea sola si faltan).
+require_once RAIZ . '/src/tukan_acortador.php';
+tukan_acortador_config([
+    'programa'   => 'TuPlanner',
+    'pdo'        => fn () => db(),
+    'cliente'    => fn () => !empty($_SESSION['usuario_id']) && ($u = usuario()) ? (string) $u['negocio_id'] : null,
+    'usuario'    => fn () => !empty($_SESSION['usuario_id']) && ($u = usuario()) ? (string) $u['id'] : null,
+    'activo'     => fn () => !empty($_SESSION['usuario_id']) && ($u = usuario()) && modulo_activo($u, 'acortador'),
+    'admin'      => fn () => !empty($_SESSION['usuario_id']) && ($u = usuario()) && es_admin_total($u),
+    'url'        => '/?r=acortador',
+    'csrf'       => fn () => token_csrf(),
+    'csrf_campo' => 'csrf',
+]);
+
+/**
+ * Función ÚNICA para el cuerpo de los correos que el programa manda a un negocio o a sus clientes (🔗 Achicar enlaces, 12 dic 2026):
+ * achica solos los enlaces largos si el negocio tiene encendido el módulo «acortador» y su ajuste «correos». Sirve también sin sesión
+ * (tareas automáticas): la cuenta es $negocioId. Si el acortador falla, el correo sale igual, con el enlace largo.
+ * $unSoloUso = true en correos de contraseña, códigos de acceso, verificación o enlaces de un solo uso: esos NUNCA se achican.
+ * (Hoy el único correo que manda TuPlanner es el de la demo, con la contraseña: no pasa por aquí. Todo correo nuevo al cliente, sí.)
+ */
+function correo_cuerpo(string $cuerpo, int $negocioId, bool $html = false, bool $unSoloUso = false): string
+{
+    if ($unSoloUso || $cuerpo === '' || stripos($cuerpo, 'http') === false) return $cuerpo;
+    $antes = tukan_acortador_config();
+    tukan_acortador_config(['cliente' => (string) $negocioId, 'activo' => fn () => modulo_activo($negocioId, 'acortador')]);
+    try {
+        return $html ? tukan_acortador_auto_html($cuerpo, 'correo') : tukan_acortador_auto($cuerpo, 'correo');
+    } finally {
+        tukan_acortador_config(['cliente' => $antes['cliente'], 'activo' => $antes['activo']]);
+    }
+}
+
 /**
  * Idioma del cliente final: clientes.idioma › negocios.idioma › español. Para PDF, correos, WhatsApp y el portal.
  * Si no hay base de datos o falta la columna (antes de la migración 120) devuelve español.

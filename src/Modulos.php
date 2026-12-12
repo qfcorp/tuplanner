@@ -77,6 +77,8 @@ final class Modulos
         'avisos_tukan' => ['Avisos de Tukán', '🔔', 'Las novedades, promociones y recordatorios de Tukán Software llegan a los administradores en una ventana al entrar (una por día) y en la campanita. Va en todos los planes; se puede apagar.', 0.0, [], 'conexiones'],
         // Bienvenida de Tukán (11 dic 2026): igual que Avisos, sin precio y en todos los planes (INCLUIDOS_EN_TODOS); Tukán la apaga por cliente.
         'bienvenida_tukan' => ['Bienvenida de Tukán', '👋', 'Al crear la cuenta, saluda al dueño y le ofrece ayuda de Tukán Software por WhatsApp en sus primeros pasos. Va en todos los planes; se puede apagar.', 0.0, [], 'conexiones'],
+        // 🔗 Achicar enlaces (12 dic 2026): acortador propio de Tukán (pieza src/tukan_acortador.php); sin precio y en todos los planes (INCLUIDOS_EN_TODOS).
+        'acortador' => ['Achicar enlaces', '🔗', 'Enlaces cortos para WhatsApp, redes y códigos QR con el acortador de Tukán; también achica solos los enlaces de los mensajes y correos. Va en todos los planes; se puede apagar.', 0.0, [], 'conexiones'],
         // Incluido en Completo. En Básico es un extra de $3 al mes que no cuenta entre los 3 módulos a elegir (migración 112).
         'asistente_ia' => ['Asistente IA', '✨', 'Lee fotos de documentos y llena los datos por usted, y responde las dudas al instante. Arma la cotización a partir del mensaje de WhatsApp del cliente.', 3.0, [], 'extras'],
     ];
@@ -90,9 +92,9 @@ final class Modulos
 
     /**
      * Módulos que TODO plan trae (aunque su lista de módulos sea corta o esté vacía), sin precio, sin gastar los «módulos a elegir» y
-     * sin ofrecerse a la venta: Tukán los apaga por cliente (entonces cuentan como «quitados», con descuento 0). Avisos de Tukán (4 dic 2026) y Bienvenida de Tukán (11 dic 2026).
+     * sin ofrecerse a la venta: Tukán los apaga por cliente (entonces cuentan como «quitados», con descuento 0). Avisos de Tukán (4 dic 2026), Bienvenida de Tukán (11 dic 2026) y 🔗 Achicar enlaces (12 dic 2026).
      */
-    public const INCLUIDOS_EN_TODOS = ['avisos_tukan', 'bienvenida_tukan'];
+    public const INCLUIDOS_EN_TODOS = ['avisos_tukan', 'bienvenida_tukan', 'acortador'];
 
     /**
      * Planes de $20 y $45 (migración 112): el plan Básico trae `planes.modulos_elegir` módulos a elección del cliente y cada
@@ -139,6 +141,8 @@ final class Modulos
         // Ayuda e IA (migración 110): la Ayuda es de la base (todos los planes); el súper ve las preguntas frecuentes
         'ayuda' => '', 'admin_faq' => '', 'admin_demo_correo' => '',
         'ia_cotizacion' => 'asistente_ia', 'ia_proveedor' => 'asistente_ia',
+        // 🔗 Achicar enlaces (12 dic 2026): GET pantalla, POST pedidos (JSON)
+        'acortador' => 'acortador',
     ];
 
     /** Rutas de un módulo que el router NO corta: Payphone vuelve con pagos ya iniciados (no se pueden perder). */
