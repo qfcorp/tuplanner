@@ -156,7 +156,7 @@ $coordinador = $u['rol'] === 'coordinador';
             $wa = $a['telefono'] ? WhatsApp::enlace($a['telefono'], 'Hola ' . explode(' ', trim((string) $a['cliente']))[0] . ', te saludamos de ' . $negocio['nombre'] . '.') : null; ?>
             <tr>
                 <td data-titulo="Hora"><strong class="hora <?= $atrasado ? 'g-vencida' : '' ?>"><?= $atrasado ? e($prog->format('d/m')) : e($prog->format('H:i')) ?></strong><?= $atrasado ? '<small class="g-vencida">atrasado</small>' : '' ?></td>
-                <td data-titulo="Qué hay que hacer"><?= e(Eventos::TIPOS_ACTIVIDAD[$a['tipo']] ?? 'Nota') ?>: <?= e(mb_strimwidth($a['texto'], 0, 90, '…')) ?>
+                <td data-titulo="Qué hay que hacer"><?= e(Eventos::TIPOS_ACTIVIDAD[$a['tipo']] ?? 'Nota') ?>: <?= e(mb_strimwidth(tukan_tr($a['texto']), 0, 90, '…')) ?>
                     <small><?php if ($a['evento_id']): ?><a href="<?= e(url('evento', ['id' => $a['evento_id']])) ?>"><?= e($a['evento']) ?></a><?php else: ?><?= e($a['cliente'] ?? '') ?><?php endif; ?><?= $u['rol'] !== 'vendedor' && $a['usuario'] ? ' · ' . e($a['usuario']) : '' ?></small></td>
                 <td data-titulo="Acción"><span class="tk-acciones">
                     <?php if ($wa && es_comercial($u)): ?><a class="tk-boton ok chico" href="<?= e($wa) ?>" target="_blank" rel="noopener" aria-label="WhatsApp a <?= e($a['cliente']) ?>">WhatsApp</a><?php endif; ?>
@@ -228,7 +228,7 @@ $coordinador = $u['rol'] === 'coordinador';
         <div class="tk-tabla-caja"><table class="tk-tabla tarjetas"><thead><tr><th>Aviso</th><th>Cuándo</th></tr></thead><tbody>
         <?php foreach ($noLeidos as $n): ?>
             <?php $enlace = $n['evento_id'] ? url('evento', ['id' => $n['evento_id']]) : url('notificaciones'); ?>
-            <tr><td data-titulo="Aviso"><a href="<?= e($enlace) ?>" style="font-weight:400;color:inherit"><?= e(mb_strimwidth($n['texto'], 0, 160, '…')) ?></a></td>
+            <tr><td data-titulo="Aviso"><a href="<?= e($enlace) ?>" style="font-weight:400;color:inherit"><?= e(mb_strimwidth(tukan_tr(i18n_fechas($n['texto'], tukan_idioma_actual())), 0, 160, '…')) ?></a></td>
                 <td data-titulo="Cuándo"><?= e(fecha_corta($n['creada_en'], false)) ?> · <?= e(substr((string) $n['creada_en'], 11, 5)) ?></td></tr>
         <?php endforeach; ?>
         </tbody></table></div>

@@ -78,6 +78,11 @@ function i18n_fechas_texto(string $t, string $l): string
         $y = ($m[4] ?? '') !== '' ? $m[4] : null;
         return $l === 'en' ? "$w, $mm $d" . ($y ? ", $y" : '') : "$w $d $mm" . ($y ? " $y" : '');
     }, $t) ?? $t;
+    // Celda de una tabla con solo «24 dic» (Inicio → Próximos 7 días)
+    $t = preg_replace_callback('/(?<=>)(\d{1,2}) (' . $mesC . ')(?=<)/u', function ($m) use ($mC, $esMC, $l) {
+        $mm = $mC[array_search($m[2], $esMC, true)];
+        return $l === 'en' ? $mm . ' ' . (int) $m[1] : (int) $m[1] . ' ' . $mm;
+    }, $t) ?? $t;
     // "noviembre de 2026" / "noviembre 2026" (títulos de mes)
     $t = preg_replace_callback('/\b(' . $mesL . ')(?: de)? (\d{4})\b/iu', fn ($m) => ucfirst($mes($m[1])) . ' ' . $m[2], $t) ?? $t;
     return $t;
