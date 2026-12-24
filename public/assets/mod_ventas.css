@@ -188,6 +188,7 @@ a.disp-consulta:hover { background: #E1E4EC; }
 .ev-camino li.hecho::before { background: var(--verde); border-color: var(--verde); }
 .ev-camino li.hecho::after, .ev-camino li.actual::after { background: var(--verde); }
 .ev-camino li.actual { color: var(--verde-oscuro); font-weight: 700; }
+@media (max-width: 480px) { .ev-camino li { font-size: 11px; min-width: 0; } }   /* «Confirmado» y «Completed» caben enteros en el celular */
 .ev-camino li.actual::before { background: var(--navaja); border-color: var(--navaja); box-shadow: 0 0 0 3px #F6E9C9; }
 .ev-pasos { display: flex; flex-direction: column; gap: 10px; }
 .ev-pasos > form { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; }

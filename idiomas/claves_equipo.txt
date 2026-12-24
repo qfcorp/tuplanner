@@ -2032,7 +2032,7 @@ El cliente firma en su celular
 El cliente firmó el contrato. {s}
 El cliente no tiene celular guardado.
 El contrato necesita el valor del evento y lo que se contrató.
-El evento está confirmado.
+El evento está confirmado
 El último contrato fue anulado
 Enlace para firmar
 Enviar para firmar por WhatsApp
@@ -4849,3 +4849,138 @@ Organización (honorarios) ({n})
 Pastel y postres ({n})
 Vestido y traje ({n})
 Transmisión en vivo ({n})
+Aceptar
+los
+y la
+Mi cuenta
+Mi plan
+Copiar enlace
+hoy
+ayer
+Buenos días, {s}
+Buenas tardes, {s}
+Buenas noches, {s}
+Buenas tardes
+Buenas noches
+vence hoy
+venció ayer
+atrasado
+{n} inv.
+(capacidad {n})
+· supera la capacidad ({n})
+{s}: sin eventos
+{s}: sin eventos, cerrado
+{s}: {n} evento
+{s}: {n} eventos
+{s}: {n} evento, cerrado
+{s}: {n} eventos, cerrado
+Cerrado — {s}
+{n} a {n}
+Próximo pago
+{n} de {n} eventos
+Vas atrasado: a esta altura del mes deberías ir en {n} %.
+Mes anterior
+Mes siguiente
+Mesas redondas
+{s} (coordinador)
+Tiene ${n} vencido.
+{n} personas
+Menos IVA
+Costo estimado
+Ganancia estimada
+Ganancia real
+Base {n} %
+Modo puerta
+Abrir modo puerta
+N.º {n}
+{n} invitados
+{n} invitado
+Anular contrato
+Armar plan
+Compras varias
+Falta personal
+Personal extra
+Marcar como rechazada
+Rechazar comprobante
+Reserva (%)
+Solicitar demo
+Valor ($)
+Valor recibido ($)
+Valor devuelto ($)
+Lista (PDF)
+Pagado {n} %
+— Elegir producto —
+— Ninguno —
+{n} pase
+{n} pase · {s}
+desde {n} invitados
+Plan Completo
+Responder la consulta que llegó por la página web
+Responder la consulta que llegó por la página web: «{s}»
+Opinión baja de {s} ({s}, {s}): nos recomendaría con {n} de {n}. Dijo: «{s}». Llámale hoy para saber qué pasó.
+Opinión baja de {s} ({s}, {s}): nos recomendaría con {n} de {n}. Llámale hoy para saber qué pasó.
+{s} pidió extras desde su portal para {s} ({s}): {s} — aprox. ${n}. Apruébalos o recházalos en el evento → Formulario y extras.
+Enero
+enero
+Febrero
+febrero
+Marzo
+marzo
+Abril
+abril
+Mayo
+mayo
+Junio
+junio
+Julio
+julio
+Agosto
+agosto
+Septiembre
+septiembre
+Octubre
+octubre
+Noviembre
+noviembre
+Diciembre
+diciembre
+${n} · pagado ${n} · falta
+falta ${n}
+pagado ✓
+contratado
+estimado
+({n} partidas)
+({n} partida)
+Pidiendo precios
+Pagarle hasta
+{n} meses antes
+{n} mes antes
+Tarifa fija
+Porcentaje (%)
+Estimado ($)
+Precio contratado ($)
+Monto ($)
+Ej. anticipo {n} %
+Ej. {s}
+Marcar como pendiente: {s}
+Pedir invitaciones
+Borrar tarea
+boda
+pedida de mano
+baby shower
+despedida de soltera/o
+graduación
+bautizo
+primera comunión
+cumpleaños
+evento corporativo
+aniversario
+otro
+Nueva consulta desde tu página: {s}, {s} para {n} invitados.
+Vas atrasado: a esta altura del mes deberías ir en {s} %. {s} del año pasado: {s}
+Vas al día o adelantado para este mes. {s} del año pasado: {s}
+En {n} días
+vencido
+vencidos
+Mesa de honor ({n}/{n})
+Fact. {n}-{n}-{n}

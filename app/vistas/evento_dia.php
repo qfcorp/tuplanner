@@ -61,7 +61,7 @@ $telServicio = function (string $servicio) use ($proveedoresEv): ?string {
 
 <section class="bloque tk-tarjeta">
     <div class="dia-titulo-acciones">
-        <h2>Cronograma <small class="suave"><?= e(hora_corta($ev['hora_inicio'])) ?> a <?= e(hora_corta($ev['hora_fin'])) ?></small></h2>
+        <h2>Cronograma <small class="suave"><?= e(hora_corta($ev['hora_inicio'])) ?> <?= tukan_idioma_actual() === 'es' ? 'a' : '–' ?> <?= e(hora_corta($ev['hora_fin'])) ?></small></h2>
         <?php if ($cronograma): ?>
         <div class="acciones tk-acciones">
             <?php if ($editable && count($cronograma) > 1): ?>
@@ -211,7 +211,7 @@ $telServicio = function (string $servicio) use ($proveedoresEv): ?string {
             <div class="dia-tarjeta-cab">
                 <div>
                     <strong><?= e($p['nombre']) ?></strong>
-                    <br><small><?= e(DiaEvento::ROLES[$p['rol']] ?? $p['rol']) ?> · <?= e(hora_corta($p['hora_entrada']) ?: '—') ?> a <?= e(hora_corta($p['hora_salida']) ?: '—') ?> · <?= dinero($p['pago']) ?></small>
+                    <br><small><?= e(DiaEvento::ROLES[$p['rol']] ?? $p['rol']) ?> · <?= e(hora_corta($p['hora_entrada']) ?: '—') ?> <?= tukan_idioma_actual() === 'es' ? 'a' : '–' ?> <?= e(hora_corta($p['hora_salida']) ?: '—') ?> · <?= dinero($p['pago']) ?></small>
                     <?php if ($p['respuesta'] === 'no'): ?><br><span class="etq etq-cancelada">Avisó que no puede ir</span><?php endif; ?>
                 </div>
                 <?php if ($wa): ?><a class="boton tk-boton boton-wa ok boton-chico chico" href="<?= e($wa) ?>" target="_blank" rel="noopener" aria-label="Pedir confirmación a <?= e($p['nombre']) ?> por WhatsApp">WhatsApp</a>

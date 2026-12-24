@@ -593,6 +593,9 @@ body.tk :focus-visible { border-radius: 4px; }
 
 /* Barra de arriba y menú: lo propio de TuPlanner (el buscador rápido y el pie legal) */
 .te-arriba-izq { display: flex; align-items: center; gap: 10px; min-width: 0; }
+/* El nombre largo del negocio se corta con «…» y no se monta sobre el botón de idioma */
+.te-arriba-izq .tk-marca > span:not(.tk-logo) { min-width: 0; overflow: hidden; }
+.te-arriba-izq .tk-marca b { display: block; }
 body.tk .tk-usuario a.tk-nombre { color: inherit; text-decoration: none; }
 body.tk .tk-usuario a.tk-nombre:hover { text-decoration: underline; }
 body.tk .tk-arriba :focus-visible, body.tk .tk-menu :focus-visible { outline-color: #fff; }
