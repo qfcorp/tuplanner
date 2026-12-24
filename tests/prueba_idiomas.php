@@ -3,6 +3,7 @@ declare(strict_types=1);
 /**
  * Pruebas de los 5 idiomas de TuPlanner (español, inglés, francés, portugués e italiano):
  * cada diccionario carga, tiene todas las claves de idiomas/claves.txt y de idiomas/js.txt, los {n} y {s} coinciden,
+ if ($l === 'en') check('en: tiene también las pantallas del equipo (claves_equipo.txt)', [], array_values(array_diff($lee('claves_equipo.txt'), array_keys($d))));
  * las frases de muestra se traducen (cotización, portal, plano, mensajes), las fechas cambian de formato y el texto
  * legal del contrato (marcado «notr») no se toca. Uso: php tests/prueba_idiomas.php
  */
@@ -53,6 +54,8 @@ $m = i18n_mensaje("✨ ¡Hola, Ana! ✨\n\nCon mucha alegría te invitamos a *Bo
 check('WhatsApp invitación en inglés', true, str_contains($m, '✨ Hi, Ana! ✨') && str_contains($m, 'invite you to *Boda de Ana*') && str_contains($m, 'Wednesday, January 13, 2027') && str_contains($m, 'We look forward to seeing you!') && str_contains($m, 'https://x.ec/a?t=1'));
 check('WhatsApp recordatorio de pago en francés', true, str_contains(i18n_mensaje('Hola Luis, te saludamos de Quinta Sol. Te recordamos que tu pago "Cuota 2" por $50,00 vence el 17/12.', 'fr'), 'Bonjour Luis'));
 check('WhatsApp en español no cambia', 'Hola Luis, ¡Gracias!', i18n_mensaje('Hola Luis, ¡Gracias!', 'es'));
+check('Inglés: pantalla del equipo', 'Cancel event', tukan_tr('Cancelar evento', 'en'));
+
 echo "\n==================================================\n";
 echo "Resultado: $ok correctas, " . count($fallos) . " fallidas\n";
 foreach ($fallos as $f) echo "  - $f\n";

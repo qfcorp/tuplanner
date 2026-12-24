@@ -83,7 +83,7 @@
                     if (faltan <= 0) {
                         li.classList.add('dia-ya-entro');
                         const ok = document.createElement('span');
-                        ok.className = 'dia-check'; ok.textContent = '✓'; ok.setAttribute('aria-label', 'Ya entró completo');
+                        ok.className = 'dia-check'; ok.textContent = '✓'; ok.setAttribute('aria-label', TR('Ya entró completo'));
                         form.replaceWith(ok);
                     } else {
                         form.querySelector('[name=invitado_id]').value = x.id;
