@@ -28,18 +28,21 @@ echo 'JavaScript: ' . count($js) . " frases\n";
 
 $claves = array_values(array_filter(array_map(fn($l) => rtrim($l, "\r\n"), file("$dir/claves.txt") ?: []), fn($l) => trim($l) !== ''));
 $claves = array_values(array_unique(array_merge($claves, $js)));
+// Pantallas del equipo: por ahora solo el inglés está obligado a tenerlas
+$equipo = array_values(array_filter(array_map(fn($l) => rtrim($l, "\r\n"), is_file("$dir/claves_equipo.txt") ? file("$dir/claves_equipo.txt") : []), fn($l) => trim($l) !== ''));
 $malo = 0;
 foreach (['en', 'fr', 'pt', 'it'] as $l) {
     $f = "$dir/$l.json";
     if (!is_file($f)) { echo "$l: falta $l.json\n"; if ($l === 'en' || !$soloEn) $malo++; continue; }
     $d = json_decode((string) file_get_contents($f), true);
     if (!is_array($d)) { echo "$l: $l.json no es un JSON válido\n"; $malo++; continue; }
-    $faltan = array_values(array_filter($claves, fn($k) => !isset($d[$k]) || trim((string) $d[$k]) === ''));
+    $piden = $l === 'en' ? array_values(array_unique(array_merge($claves, $equipo))) : $claves;
+    $faltan = array_values(array_filter($piden, fn($k) => !isset($d[$k]) || trim((string) $d[$k]) === ''));
     $mal = [];
     foreach ($d as $es => $tr) {
         foreach (['{n}', '{s}'] as $p) if (substr_count((string) $es, $p) !== substr_count((string) $tr, $p)) $mal[] = $es;
     }
-    echo "$l: " . count($d) . ' textos' . ($faltan ? ', faltan ' . count($faltan) . ' de ' . count($claves) : '') . ($mal ? ', {n}/{s} distintos en ' . count($mal) : '') . "\n";
+    echo "$l: " . count($d) . ' textos' . ($faltan ? ', faltan ' . count($faltan) . ' de ' . count($piden) : '') . ($mal ? ', {n}/{s} distintos en ' . count($mal) : '') . "\n";
     foreach (array_slice(array_unique($mal), 0, 10) as $m) echo "   {n}/{s}: $m\n";
     foreach (array_slice($faltan, 0, 10) as $m) echo "   falta: $m\n";
     if ($mal) { $malo++; continue; }

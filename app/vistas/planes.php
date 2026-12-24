@@ -49,7 +49,7 @@ $avisoCompleto = function (string $donde) use ($sugerencia, $tarjeta, $u, $mejor
     } elseif ($sus && in_array($sus['estado'] ?? '', ['activa', 'en_gracia'], true)) {
         // Con suscripción con tarjeta pagada: se pasa ya; el Panel cobra el prorrateo aparte si sube, o el valor nuevo desde el próximo cobro si baja
         $h .= ' <form method="post" action="' . e(url('planes')) . '" style="display:inline" onsubmit="return confirm('
-            . e(json_encode('¿Pasarte al plan Completo? Tienes todos los módulos desde ahora. Si el Completo cuesta más, hoy se cobra aparte lo proporcional de los días que faltan; si cuesta menos, pagas el valor nuevo desde el próximo cobro.', JSON_UNESCAPED_UNICODE)) . ')">'
+            . e(json_encode(tukan_tr('¿Pasarte al plan Completo? Tienes todos los módulos desde ahora. Si el Completo cuesta más, hoy se cobra aparte lo proporcional de los días que faltan; si cuesta menos, pagas el valor nuevo desde el próximo cobro.'), JSON_UNESCAPED_UNICODE)) . ')">'
             . campo_csrf() . '<input type="hidden" name="accion" value="pasar_completo"><button data-ico="flecha" class="boton tk-boton boton-chico chico" type="submit">Pasarme al Completo</button></form>';
     } else {
         // Tiene un pago con tarjeta sin terminar: primero lo termina o lo cancela (abajo, en «Pagar con tarjeta»)
@@ -223,7 +223,7 @@ $conTarjeta = fn(string $cod) => !empty($tarjeta) && !$tarjeta['suscripcion'] &&
                             <?php if ($sm): /* (10 nov 2026) con este módulo igualaría o pasaría al Completo: se avisa antes de pedirlo */ ?>
                                 <p class="aviso aviso-alerta mp-sugerencia-mod" style="margin:6px 0">Con este módulo pagarías <?= dinero($sm['actual']) ?> + IVA al mes. El plan Completo cuesta <?= dinero($sm['completo']) ?> + IVA y trae todos los módulos y el Asistente IA: te sugerimos el Completo.</p>
                             <?php endif; ?>
-                            <form method="post"<?= $sm ? ' onsubmit="return confirm(' . e(json_encode('Con este módulo pagarías ' . dinero($sm['actual']) . ' + IVA al mes y el plan Completo, con todo, cuesta ' . dinero($sm['completo']) . ' + IVA. ¿Pedir este módulo igual?', JSON_UNESCAPED_UNICODE)) . ')"' : '' ?>><?= campo_csrf() ?><input type="hidden" name="accion" value="pedir"><input type="hidden" name="modulo" value="<?= e($id) ?>">
+                            <form method="post"<?= $sm ? ' onsubmit="return confirm(' . e(json_encode(tukan_tr('Con este módulo pagarías ' . dinero($sm['actual']) . ' + IVA al mes y el plan Completo, con todo, cuesta ' . dinero($sm['completo']) . ' + IVA. ¿Pedir este módulo igual?'), JSON_UNESCAPED_UNICODE)) . ')"' : '' ?>><?= campo_csrf() ?><input type="hidden" name="accion" value="pedir"><input type="hidden" name="modulo" value="<?= e($id) ?>">
                                 <button data-ico="flecha" class="boton tk-boton boton-chico chico" type="submit"><?= $elegible ? 'Elegir este módulo' : 'Pedir cotización' ?></button></form>
                         <?php endif; ?>
                         <?php endif; ?>

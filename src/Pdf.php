@@ -40,16 +40,18 @@ final class Pdf
             public string $titulo = '';
             public array $rgb = [107, 45, 60];
             public string $idioma = 'es';
+            /** Mientras se escribe texto legal marcado «notr» (contrato, anexo) nada se traduce. */
+            public bool $legal = false;
 
             /** Texto suelto en el idioma del documento (fechas + diccionario). */
             private function tr(mixed $t): mixed
             {
-                return ($this->idioma === 'es' || !is_string($t) || $t === '') ? $t : i18n_texto($t, $this->idioma);
+                return ($this->legal || $this->idioma === 'es' || !is_string($t) || $t === '') ? $t : i18n_texto($t, $this->idioma);
             }
 
             private function trh(mixed $h): mixed
             {
-                return ($this->idioma === 'es' || !is_string($h) || $h === '') ? $h : i18n_html($h, $this->idioma);
+                return ($this->legal || $this->idioma === 'es' || !is_string($h) || $h === '') ? $h : i18n_html($h, $this->idioma);
             }
 
             public function Cell(...$a)
@@ -72,6 +74,11 @@ final class Pdf
 
             public function writeHTML(...$a)
             {
+                if (isset($a[0]) && is_string($a[0]) && str_starts_with($a[0], '<!--notr-->')) {
+                    // TCPDF escribe el HTML llamando a Cell/Write: el texto legal se queda en español
+                    $this->legal = true;
+                    try { return parent::writeHTML(...$a); } finally { $this->legal = false; }
+                }
                 if (isset($a[0])) $a[0] = $this->trh($a[0]);
                 return parent::writeHTML(...$a);
             }
@@ -84,6 +91,8 @@ final class Pdf
 
             public function Header(): void
             {
+                $legal = $this->legal;   // el encabezado y el pie sí se traducen, aunque salte de página en medio del contrato
+                $this->legal = false;
                 $n = $this->negocio;
                 $x = 15;
                 $logo = Fotos::ruta('logos', $n['logo'] ?? null);
@@ -113,15 +122,19 @@ final class Pdf
                 $this->SetLineWidth(0.6);
                 $this->Line(15, 31, $this->getPageWidth() - 15, 31);
                 $this->SetTextColor(30, 26, 28);
+                $this->legal = $legal;
             }
 
             public function Footer(): void
             {
+                $legal = $this->legal;   // el encabezado y el pie sí se traducen, aunque salte de página en medio del contrato
+                $this->legal = false;
                 $this->SetY(-12);
                 $this->SetFont('dejavusans', '', 7);
                 $this->SetTextColor(140, 130, 134);
                 $this->Cell(0, 5, 'Generado con TuPlanner · Tukán Software', 0, 0, 'L');
                 $this->Cell(0, 5, 'Página ' . $this->getAliasNumPage() . ' de ' . $this->getAliasNbPages(), 0, 0, 'R');
+                $this->legal = $legal;
             }
         };
         $pdf->negocio = $negocio;

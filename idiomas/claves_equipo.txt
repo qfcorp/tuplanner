@@ -1,0 +1,4851 @@
+El XML pesa demasiado. Debe ser el de una sola factura.
+El archivo debe ser {s}{s}.
+El archivo pesa más de 10 MB.
+No llegó el archivo. Intenta de nuevo.
+Tipo de archivo no válido.
+el XML de la factura electrónica
+un PDF
+una foto (JPG o PNG)
+6 bocaditos por persona
+Animadores, accesorios y zanqueros
+Arco, pasillo y sillas decoradas
+Bocaditos de sal y dulce
+Boda en vivo (QF Producciones)
+Brindis con espumante
+Centros de mesa con flores naturales
+Cobertura completa, álbum y video resumen
+Coordinación integral el día del evento
+Coordinadora del evento
+Copa de agua
+Copa de vino
+DJ con sonido e iluminación (6 horas)
+Decoración de ceremonia
+Decoración floral de mesas
+Dos carnes, tres guarniciones, ensaladas y postre
+Elige un plan.
+Entrada, plato fuerte y postre
+Escribe el nombre del dueño.
+Fotografía y video
+Gaseosas, agua y hielo ilimitado
+Juego de cubiertos
+La contraseña debe tener al menos 8 caracteres.
+Menú buffet
+Menú buffet, bocaditos, gaseosas, DJ, hora loca y decoración.
+Menú tres tiempos
+Origen no válido.
+Paquete Quince Años
+Parqueadero con guardianía
+Por cada hora extra de evento
+Por evento de hasta 8 horas
+Salón, menú buffet, gaseosas, brindis, DJ y decoración de mesas.
+Silla Tiffany con cojín
+Todo lo del Plata + menú tres tiempos, barra libre, ceremonia, hora loca, foto y video y coordinadora.
+Torta de 3 pisos decorada
+Torta de bodas
+Transmisión privada en HD para la familia que no puede asistir, con enlace para ver desde cualquier país
+Una copa por invitado
+Whisky, ron, vodka nacional, cerveza y cocteles
+Ya existe una cuenta con ese correo. Entra con tu contraseña.
+Anexo
+Anexo {s} al contrato N.º {s}
+El enlace del anexo no es válido.
+El pedido no está aprobado.
+El texto del anexo es muy corto.
+Estas variables no existen en el anexo: {{{s}}}.
+Este anexo ya fue firmado.
+Extras sin IVA ($)
+Fecha de pago de la cuota de extras
+Fecha en que se firmó el contrato original
+Firmó el {s}{s} desde su celular
+Hola {s}, te saludamos de {s}. Para sumar los extras que aprobamos a tu evento "{s}", necesitamos que firmes el {s}{s} ({s}). Toma un minuto desde tu celular: {s} ¡Gracias!
+IVA de los extras ($)
+Lista de extras (descripción, cantidad, precio y subtotal)
+Marca la casilla para aceptar el anexo.
+Nombre de la cuota nueva de extras
+Nuevo valor total del evento ($)
+Nuevo valor total en letras
+Número del anexo
+Número del contrato original
+Plan de pagos completo (con la cuota nueva)
+Por firmar
+Preparó el anexo {s} al contrato N.º {s} por los extras aprobados ({s}), listo para que el cliente lo firme
+Total de los extras con IVA ($)
+Total de los extras en letras
+Valor de la cuota de extras ($)
+Valor del evento antes del anexo ($)
+sin cuota nueva
+• {s}: {s} hasta el {s}
+✍️ {s} firmó el {s}{s} de {s} ({s}): extras por {s}.
+Cambió el estado de {s} a Realizado (el evento ya pasó)
+El evento cambió mientras tanto.
+La fecha que estaba retenida para {s} ({s}) se liberó: pasaron los días de retención sin que paguen la reserva. Llama a {s} y, si sigue interesado, vuelve a retenerla desde el evento.
+Nota
+Todas las tareas están hechas.
+atrasado del {s}
+en {s} días
+mañana
+mié
+sáb
+… y {s} más en TuPlanner → Seguimiento.
+☀️ Buenos días, {s}. Tus seguimientos de hoy ({s}):
+💰 Cobros: {s}{s} por {s}{s} vencen hasta el {s}. Mándales el recordatorio desde "Mensajes por WhatsApp".
+📅 {s} es {s} ({s}). Tareas pendientes:
+📅 {s} es {s} ({s}, {s}, {s} invitados). {s}
+📊 Tu reporte de {s}: {s} eventos vendidos por {s}, cobrado {s}. Míralo completo en Reportes.
+🔎 Revisa los precios de {s} ({s}): se vendió hace tiempo y faltan {s} meses o menos. Confirma con tus proveedores que los costos sigan iguales (comida, bebidas, decoración).
+proveedores no han confirmado:
+un proveedor no ha confirmado:
+venció
+⏰ {s} es {s} y {s}{s}{s}. Escríbeles desde el día del evento.
+📄 Documentos de proveedores: {s}{s} pronto{s}. Pídeles el documento nuevo (permiso, póliza…).
+🧾 Pagos a proveedores: {s}{s} por {s}{s} vencen hasta el {s}. Míralas en "Por pagar".
+"{s}" está dos veces en el paquete. Déjalo una sola vez.
+Agrega al menos un producto al paquete.
+Copia de {s}
+El costo no puede ser negativo.
+El nombre es muy largo (máximo 120 letras).
+El nombre es muy largo (máximo 150 letras).
+El porcentaje debe estar entre −50 % y 100 %.
+El precio de "{s}" no puede ser negativo.
+El precio es demasiado alto.
+El precio no puede ser negativo.
+Elige cómo se cobra (por persona, por evento…).
+Elige un tipo de evento válido.
+Elige una categoría válida.
+Escribe cuántos invitados.
+Escribe el nombre del paquete (por ejemplo "Paquete Boda Oro").
+Escribe el nombre del producto o servicio.
+Escribe el porcentaje (por ejemplo 5 para subir 5 %).
+Escribe el precio.
+La cantidad de "{s}" debe ser mayor que 0.
+No se encontró el paquete.
+Revisa el mínimo de invitados.
+Revisa los números: "{s}" no es un valor válido.
+Uno de los productos ya no existe. Recarga la página.
+, entrada a las {s}
+Agradecer y pedir una reseña
+Alquiler de mobiliario
+Anexos de contrato que falta firmar
+Borró el gasto "{s}" de {s} dólares
+Cambió la garantía por daños de {s} a {s} dólares
+Contrato N.º {s} sin firmar · evento el {s}
+Contratos enviados que falta firmar
+Cotizaciones sin respuesta
+Cotización N.º {s} por {s} · enviada hace {s} días
+Cuotas que vencen o ya vencieron
+Decoración y flores
+Envió por WhatsApp: {s}
+Escribe el valor del gasto.
+Escribe en qué se gastó (por ejemplo: "Flores para la ceremonia").
+Escribe un valor de garantía válido (0 si no se pide).
+Ese gasto ya no existe.
+Ese mensaje no estaba marcado hoy.
+Ese mensaje ya no está en la lista.
+Evento del {s}
+Evento el {s} · {s}
+Evento el {s} · {s} invitados
+Formularios del evento sin llenar
+Hola {s}, gracias por celebrar "{s}" con nosotros en {s}. ¡Fue un gusto! {s} ¡Gracias!
+Hola {s}, te escribimos de {s}. Mañana {s} tienes el evento "{s}"{s}. Por favor confirma que vas aquí: {s} ¡Gracias!
+Hola {s}, te saludamos de {s}. Para preparar cada detalle de tu evento del {s}, llena el formulario en tu portal (música, decoración, menú, horarios…): {s} Se guarda solo y lo puedes completar hasta el {s}. ¡Gracias!
+Hola {s}, te saludamos de {s}. Queremos coordinar la devolución de tu garantía de {s} del evento "{s}". ¿A qué cuenta te la transferimos? ¡Gracias!
+Hola {s}, te saludamos de {s}. Tu contrato para "{s}" está listo para firmar desde tu celular, toma un minuto: {s} Cualquier duda, nos escribes. ¡Gracias!
+Hola {s}, te saludamos de {s}. ¡Faltan {s} días para tu evento! {s} ¡Gracias!
+Hola {s}, te saludamos de {s}. ¿Pudiste revisar la cotización para tu evento del {s}? Aquí la tienes: {s}{s} ¿Te ayudamos con alguna duda?
+Nos ayudarías mucho dejando tu opinión aquí: {s}
+Nos encantaría saber cómo te fue; respóndenos este mensaje con tu opinión.
+O respóndenos este mensaje con tu opinión.
+Para organizar las mesas y la puerta, carga tu lista de invitados {s}
+Para organizar las mesas, envíanos por aquí tu lista de invitados (nombre y cuántas personas).{s}
+Pedir la lista de invitados
+Personal sin confirmar para mañana
+Recuerda que la fecha se separa con el pago de la reserva.
+Registró un gasto: {s} por {s} dólares
+Revisa la fecha del gasto.
+Tipo de mensaje no válido.
+Transporte
+Tu portal: {s}
+Y si te gustó, déjanos tu reseña en Google: {s}
+Ya pasó su fecha de validez; si quieres te la actualizamos.
+de {s} respuestas
+en tu portal: {s}
+sin empezar
+sin firmar · extras por {s}
+vence en {s}{s}
+venció hace {s}{s}
+¿Nos cuentas cómo te fue? Toma un minuto: {s}{s}
+(XML del SRI)
+(con IVA)
+(con archivo)
+(sin número)
+, cheque para el {s}
+1 a 30 días
+31 a 60 días
+61 a 90 días
+Agrega al menos una línea con lo que compras (por ejemplo: 200 sillas Tiffany a $1,50).
+Al día
+Anuló el pago de {s} del {s} ({s}): {s}
+Cambió el detalle de {s}: total de {s} a {s}
+Cambió {s}: {s}
+Cancelada
+Canceló
+Con esa retención, lo pagado quedaría mayor que lo que se debe.
+Con ese total, lo ya pagado ({s}) quedaría mayor que lo que se debe. Anula un pago primero.
+Confirmó la orden
+Confírmala y sube tu factura aquí: {s}
+Creó la compra
+Cuéntanos por qué no puedes (por ejemplo: no tengo disponibilidad esa fecha).
+Descuentos
+Deshizo la entrega de {s}
+Días vencido
+El anticipo no puede ser mayor que el total de la compra.
+El cheque no puede cobrarse antes de la fecha del pago.
+El número de factura se escribe así: 001-001-000000123.
+El proveedor aceptó la orden.
+El proveedor cumplió: entregó o hizo el servicio.
+El total de la factura ({s}) es menor que lo ya pagado. Revisa el valor.
+El total de la factura ({s}) no es igual al de la orden ({s}). Se usará el de la factura para el saldo.
+Elige el archivo de la factura (PDF, foto o XML).
+Elige el proveedor.
+Elige si es un pedido de precio o una compra.
+Entregada
+Envió la orden {s} al proveedor
+Es solo un pedido de precio. Pásalo a compra (pedida) para registrar pagos.
+Escribe el número de la factura o sube el archivo.
+Escribe el número del cheque en la referencia.
+Escribe por qué se cancela.
+Escribe qué se compra en la línea {s}.
+Ese evento está {s}.
+Ese pago ya estaba anulado.
+Esta compra está cancelada.
+Esta compra está cancelada. Reábrela para cambiarla.
+Esta compra tiene pagos por {s}. Anúlalos (o registra la devolución) antes de cancelarla.
+Esta compra ya está pagada por completo.
+Esta orden está cancelada.
+Esta orden ya está {s}.
+Estado no válido.
+La compra cambió mientras tanto. Vuelve a abrirla.
+La compra necesita al menos una línea.
+La compra no tiene valor todavía. Agrega lo que compras.
+La factura es del RUC {s} ({s}), pero {s} tiene el RUC {s}. Revisa que sea la factura correcta.
+La factura es del RUC {s}, pero {s} tiene el RUC {s}.
+La factura está a nombre de {s} ({s}), no del RUC de tu negocio ({s}).
+La factura se registra en una compra pedida, confirmada o entregada.
+La factura {s} de este proveedor ya está registrada en {s}.
+La fecha de cobro solo va con cheques.
+La fecha del pago no puede ser futura. Si es un cheque posfechado, pon la fecha de cobro en "Cheque para el".
+La retención no puede ser mayor que el total.
+La retención no puede ser mayor que el valor a pagar.
+Le enviaste la orden al proveedor. Falta que la confirme.
+Marcó confirmada la orden
+Marcó entregada {s} (cumplió)
+Más de 90 días
+No puedes pagar más que el saldo: se debe {s}.
+No se encontró esa compra.
+No se encontró esa orden en tu lista.
+No se encontró ese pago.
+Ojo: con esta compra le debes {s} a {s}, más que su cupo de crédito de {s}.
+Orden
+Pago hasta el {s}.
+Pagó {s} de {s} ({s}{s}{s}) · {s}
+Para comparar, el pedido de precio debe ser de un evento.
+Pedida
+Pedido de precio
+Pidió precio
+Reabrió {s} como pedido de precio
+Rechazada por el proveedor: {s}
+Rechazó la orden
+Registró la factura
+Retención
+Revisa el precio de «{s}».
+Revisa el total de la factura.
+Revisa la cantidad de «{s}».
+Revisa la {s}.
+Se anuló. No suma a la deuda ni al costo.
+Se eligió su precio ({s}, {s}) al comparar con {s}{s}
+Se eligió {s} de {s} al comparar precios
+Se tomó el RUC {s} de su factura electrónica
+Sin valor
+Situación
+Solo pediste el precio. Todavía no es una compra (no suma a la deuda ni al costo).
+Solo se puede elegir un pedido de precio.
+Subió su factura
+Te enviamos la orden de compra {s}
+Tus pedidos y pagos con nosotros: {s}
+Una compra {s} no puede pasar a {s}.
+Valor a pagar
+Volvió {s} a pedida
+está desactivado. Actívalo en Proveedores para comprarle.
+evento {s}
+fecha de la compra
+fecha de la factura
+fecha del cheque
+fecha del pago
+fecha límite de pago
+fecha límite {s}
+proveedor más
+proveedores más
+quedó pagada
+retención {s}
+ya no es de un evento
+¿Nos ayudas con el precio de esto
+¿Nos confirmas, por favor?
+✅ {s} confirmó la orden
+❌ {s} rechazó la orden
+🧾 {s} subió su factura de la orden {s}. Revísala en Compras.
+Anota una consulta real y cotízala en 2 minutos.
+Aparece en la cotización, el contrato y tu página pública.
+Cargamos ejemplos: cambia los nombres, fotos y precios por los tuyos.
+Completa los datos de tu negocio
+Conecta tu Telegram
+Crea tu primer evento
+Dirección, RUC y WhatsApp: salen en las cotizaciones y contratos.
+El RUC debe tener 13 dígitos (termina en 001).
+El Store ID de Payphone no es válido. Cópialo otra vez.
+El WhatsApp de transmisiones no es válido. Escríbelo así: 0991234567.
+El celular de DeUna no es válido. Escríbelo así: 0991234567.
+El correo del negocio no es válido.
+El enlace de {s} no es válido. Cópialo y pégalo completo.
+El {s} no es válido. Escríbelo así: 0991234567.
+Elige el tipo de evento.
+Elige un color de la lista.
+Escribe cuántos días antes del evento (0 = el mismo día; negativo = después).
+Escribe el nombre de tu salón, quinta o hacienda.
+Escribe la hora límite, por ejemplo 02:00.
+Escribe la tarea, por ejemplo "Degustación del menú".
+Escribe tu usuario de Instagram, por ejemplo @quintalosarrayanes.
+Los días deben estar entre -60 (después del evento) y 400 (antes).
+No se encontró esa tarea.
+Para Payphone necesitas las dos claves: el "Token" y el "Store ID". Las encuentras en Payphone Developer → Configuración.
+Recibe al instante los pagos, firmas y consultas nuevas.
+Sube tu logo
+debe estar entre {s} y {s}.
+el % de la reserva
+el IVA (%)
+el número de pagos
+la comisión del vendedor (%)
+la garantía por daños
+las horas de desmontaje
+las horas de montaje
+los días antes del evento para el saldo
+los días que se retiene una fecha cotizada
+los días que vale una cotización
+los invitados por mesero
+los meses para revisar el precio
+reseñas de Google
+teléfono
+(por definir)
+(según cotización)
+Anuló el contrato N.º {s} ({s})
+Borrador
+Celular del cliente
+Ciudad
+Cédula o RUC del cliente
+Código del evento
+Dirección del cliente
+El enlace del contrato no es válido.
+El texto del contrato es muy corto.
+Enviado para firmar
+Envió para firmar el contrato N.º {s}
+Escribe por qué se anula.
+Escribe tu cédula (10 dígitos) o RUC (13).
+Escribe tu nombre completo.
+Escribe un nombre para la plantilla.
+Estas variables no existen: {{{s}}}.
+Este contrato no está en borrador.
+Este contrato todavía no está listo para firmar (o fue reemplazado).
+Este contrato ya está anulado.
+Este contrato ya fue firmado.
+Este evento no está activo.
+Fecha de hoy
+Fecha del evento (larga)
+Firmado
+Firmó el contrato N.º {s} desde su celular
+Garantía por daños ($)
+Hora de fin
+Hora de inicio
+Hora máxima de fin
+Lista de lo contratado
+Marca la casilla para aceptar el contrato.
+Negocio no encontrado.
+No se encontró la plantilla.
+Nombre del cliente
+Nombre del evento
+Número de invitados
+Preparó el contrato N.º {s}
+Primero acepta una cotización: el contrato necesita el valor del evento.
+Razón social
+Solo se puede cambiar un contrato en borrador.
+Tipo de evento
+Valor total ($)
+Valor total en letras
+{s} firmó el contrato de {s} ({s}).
+• {s}: ${s} hasta el {s}
+Aceptada
+Aceptó la cotización N.º {s} (versión {s}) por {s} dólares
+Alquiler de {s}
+El descuento no puede ser negativo.
+Enviada
+Escribe el nombre de quien acepta.
+Esta cotización no se puede rechazar.
+Esta cotización venció el {s}. Pide una actualizada.
+Esta cotización ya está {s}. Crea una nueva versión para cambiarla.
+Esta cotización ya no se puede aceptar.
+Este evento está {s}. Cámbialo de estado para cotizar.
+La cotización no tiene nada. Agrega productos o un paquete.
+No se encontró la cotización.
+Rechazada
+Reemplazada
+Revisa la fecha de validez.
+Transmisión en vivo
+Agenda
+Agenda del evento (horarios)
+Agregó al formulario la pregunta "{s}"
+Audiovisuales, catering, decoración… Nombre, servicio y celular.
+Auditorio Escuela Banquete (mesas redondas) Cóctel de pie Herradura
+Cambio de zapatos Última muñeca Velas o tributo Baile sorpresa Video de fotos Hora loca
+Cambió {s}{s} del formulario del evento
+Canción de entrada
+Canción especial de la pareja
+Canción especial para el festejado
+Clásico y elegante Moderno Rústico o campestre Bohemio Temático
+Colores o temática
+Conferencia o charla Capacitación Lanzamiento de marca Fiesta de fin de año Reunión o almuerzo Otro
+Cuéntanos de qué se trata el evento
+Datos para la factura (razón social y RUC)
+El cierre del formulario debe ser entre 0 y 90 días antes del evento.
+El cliente empezó a llenar el formulario del evento
+El cliente terminó el formulario del evento ({s} de {s} respuestas)
+El festejado
+El formulario todavía no está disponible para este evento.
+El formulario ya tiene respuestas: no se puede volver a cargar. Agrega o quita preguntas una por una.
+El formulario ya tiene {s} preguntas: es el máximo.
+El recordatorio debe salir entre 1 y 365 días antes del evento.
+El recordatorio tiene que salir antes del cierre: pon más días en "Recordar desde".
+Elige el tipo de respuesta.
+Elige una de las opciones de {s}.
+Empresa y nombre del evento
+Equipos que necesitan
+Esa pregunta ya no existe.
+Escribe al menos 2 opciones para "{s}", una por línea.
+Escribe el nombre del formulario (por ejemplo "Formulario de boda").
+Escribe la pregunta (por ejemplo "¿Cuál es la canción de entrada?").
+Escribe un número válido en {s}.
+Este evento no tiene formulario.
+Facturación
+Formulario de {s}
+Formulario del evento
+Hora para cantar el cumpleaños y partir la torta
+Hora y lugar de la ceremonia religiosa
+Horarios importantes de la noche
+Institución y promoción
+La empresa
+La graduación
+La pregunta es muy larga (máximo 200 letras).
+La quinceañera
+La respuesta de {s} es muy larga (máximo {s} letras).
+Lanzamiento del ramo Lanzamiento de la liga Video o fotos de los novios Baile sorpresa Hora loca Pirotecnia fría
+Los festejados
+Montaje de las mesas
+Montaje y equipos
+Máximo 30 opciones por pregunta.
+No hay un formulario activo para este tipo de evento. Revísalo en el menú: Formularios del evento.
+No se encontró esa pregunta.
+No se encontró ese formulario.
+Nombre de la quinceañera
+Nombre del niño o la niña
+Nombres de los padrinos
+Orden de los momentos de la noche
+Proyector y pantalla Micrófonos inalámbricos Podio Internet / wifi Transmisión en vivo Tarima
+Quitó del formulario la pregunta "{s}"
+Renovación de votos, video de fotos, baile, brindis…
+Responde sí o no en {s}.
+Revisa la fecha de {s}.
+Revisa la hora de {s} (por ejemplo 21:30).
+Salsa Merengue Bachata Cumbia Reguetón Pop y rock en español Música nacional Electrónica Crossover
+Sí
+Sí o no
+Temática o colores
+Una opción
+Volvió a cargar el formulario "{s}"
+tu evento
+¿A qué hora el coffee break o la comida?
+¿Cuántas damas y chambelanes habrá?
+¿Cuántos años celebran?
+¿De quién es el cumpleaños y cuántos años cumple?
+¿Habrá discursos o entrega de reconocimientos?
+¿Quieren animación o juegos para los niños?
+📝 {s} terminó el formulario de {s} ({s}): respondió {s} de {s} preguntas. Míralo en el evento → Formulario y extras.
+Almuerzo de fin de año
+Aniversario de ejemplo
+Boda de ejemplo
+Cliente Consulta Dos
+Cliente Consulta Uno
+Cliente Realizado
+El correo {s} es de otro negocio ({s}), que NO es de ejemplo. No se toca nada.
+Empresa de Ejemplo S.A.
+Ese negocio no es el de ejemplo. No se toca nada.
+Novios de Ejemplo
+, con llegada a las {s}
+A tiempo
+A {s} ya se le pagó por este evento. Desmarca el pago antes de quitarlo.
+Acción no válida.
+Asignó a {s} ({s})
+Bartender
+Bienvenida
+Brindis y torta
+Carpas
+Ceremonia de las 15 velas y cambio de zapato
+Cierre
+Coffee break o cóctel
+Comida
+Confirma aquí y mira la dirección y tus horarios: {s}
+Confirmada
+Corporativo
+Cristalería
+El correo no es válido.
+El costo de reposición no puede ser negativo.
+El cronograma ya terminó. Si fue un error, toca "Deshacer".
+El enlace de la transmisión debe empezar con https:// (por ejemplo, el de YouTube).
+El pago no puede ser negativo.
+Elige el estado de la transmisión.
+Elige el rol.
+Elige el servicio.
+Elige la categoría.
+Elige un proveedor de tu lista o escribe el nombre del que trae el cliente.
+Entrada de la quinceañera
+Equipos
+Escribe el nombre (por ejemplo: Silla Tiffany).
+Escribe el nombre completo.
+Escribe el nombre del proveedor.
+Escribe qué pasa en ese momento (por ejemplo: Vals).
+Ese evento ya pasó.
+Ese proveedor no está en este evento.
+Este enlace no es válido.
+Este evento está {s}.
+Este evento todavía no tiene cronograma.
+Este evento ya tiene cronograma. Para cargar el de ejemplo, elige reemplazar el actual.
+Hola QF Producciones, les escribe {s} (TuPlanner). Queremos la transmisión en vivo para: • Evento: {s} ({s}) • Fecha: {s}, de {s} a {s} • Lugar: {s}{s} • Invitados: {s} • Código: {s} ¿Nos confirman disponibilidad y precio? Gracias.
+Hola {s}, te escribe {s}. Te confirmamos {s} el {s}{s}.{s}{s} ¿Nos confirmas, por favor? ¡Gracias!
+Hola {s}, te escribe {s}. ¿Puedes trabajar como {s} en {s} el {s}{s}? Pago: {s}.
+La cédula debe tener 10 dígitos.
+La duración va de 1 a 600 minutos.
+Las cantidades no pueden ser negativas.
+Limpieza
+Los dañados no pueden ser negativos.
+Mantelería
+Mesero
+Meseros
+Música y baile
+Música y show
+No hay meseros libres ese día en tu lista de personal. Agrega más en Personal.
+No hay nada que deshacer.
+No pueden dañarse más {s} de los que se usaron ({s}).
+No se encontró a esa persona.
+No se encontró esa asignación.
+No se encontró ese evento en tu lista.
+No se encontró ese mobiliario.
+No se encontró ese momento del cronograma.
+No se encontró ese proveedor del evento.
+No tiene
+Organizador
+Otro evento
+Pagó a {s} ({s})
+Palabras de bienvenida
+Parqueo
+Pedida a QF Producciones
+Pidió la transmisión en vivo a QF Producciones
+Presentación / agenda del evento
+Prueba: el evento es otro día
+Quitó a {s} del personal
+Reconocimientos
+Registro y bienvenida
+Registró mobiliario dañado en {s} por {s}
+Revisa el celular (ejemplo: 0991234567).
+Revisa el celular del proveedor.
+Revisa la cantidad que tienes.
+Revisa la hora (ejemplo: 19:30).
+Revisa la tarifa por evento.
+Transmisión en vivo: {s}
+Uno de los ítems no existe.
+Vajilla
+Vals con el papá y los chambelanes
+Ya tienes los meseros sugeridos para este evento.
+avisó que NO puede ir
+avisó que no puede ir a {s} ({s}). Busca un reemplazo.
+confirmó que va
+está desactivado. Actívalo en Personal para asignarlo.
+ya está asignado a este evento.
+ya está en este evento.
+{s} min de atraso
+Elige del 0 al 10 qué tanto nos recomendarías.
+Esta encuesta no está disponible para este evento.
+Esta encuesta ya no está disponible.
+Esta encuesta ya se cerró. ¡Gracias por celebrar con nosotros!
+La atención del personal
+La comida
+La organización del evento
+Las calificaciones van de 1 a 5 estrellas.
+Las instalaciones
+No se pudo enviar. Intenta de nuevo.
+Recibimos muchas respuestas desde tu conexión. Intenta más tarde.
+Respondió la encuesta de satisfacción: nos recomendaría con {s} de 10
+Ya recibimos tu opinión sobre este evento. ¡Gracias!
+⚠️ Opinión baja de {s} ({s}, {s}): nos recomendaría con {s} de 10.{s} Llámale hoy para saber qué pasó.
+Cambió el estado de {s} a {s}{s}
+Cliente anterior
+Consulta
+Contrato firmado. El evento va.
+Cotizado
+Cóctel (de pie)
+Degustación
+Día cerrado{s}
+El cliente no contrató.
+El cliente preguntó. La fecha no está guardada.
+El correo del cliente no es válido.
+Elige de 1 a 60 días.
+Elige la fecha del evento.
+Esa fecha está cerrada en {s} ({s}).
+Escribe cuántos invitados (aproximado).
+Escribe el motivo (sirve para saber por qué se pierden eventos).
+Escribe el nombre del cliente.
+Escribe la nota.
+Escribe la tarea.
+Escuela
+Feria de bodas
+Herradura
+La hora de fin no puede ser igual a la de inicio.
+Llamada
+Mixto
+No se encontró el cliente.
+No se encontró la actividad.
+No se encontró la tarea.
+No se puede pasar de "{s}" a "{s}".
+Perdido
+Página web
+Realizado
+Recomendación
+Reunión
+Revisa la fecha y hora agendada.
+Revisa la hora de inicio y de fin.
+Se canceló después de separar.
+Separado
+Solo se puede marcar como realizado el día del evento o después.
+Solo se puede retener la fecha de un evento cotizado.
+Ya tiene cotización. La fecha queda retenida unos días, sin bloquearla.
+(extras del portal, aprobó {s})
+Aprobado
+Aprobó los extras del portal ({s}): el evento sube {s} a {s}. Cotización N.º {s} (versión {s}){s}
+Cancelado
+Canceló su pedido de extras N.º {s}
+Cliente
+El cliente canceló este pedido.
+El evento está {s}: ya no se pueden aprobar extras. Recházalo con una nota.
+El evento no tiene una cotización aceptada. Agrega estos extras en una cotización nueva y que el cliente la acepte.
+El evento ya pasó.
+El pedido no tiene extras.
+Elige al menos un extra y la cantidad que quieres.
+Escribe una nota para el cliente: por qué no se puede (por ejemplo "Ese día la fotocabina ya está reservada").
+Ese producto está desactivado en el catálogo. Actívalo primero.
+Este pedido ya fue aprobado.
+Este pedido ya fue rechazado.
+Hola {s}, te saludamos de {s}. Revisamos tu pedido de extras ({s}) y esta vez no lo podemos aprobar{s} Si quieres, lo conversamos por aquí. Tu portal: {s}
+Hola {s}, te saludamos de {s}. ¡Aprobamos los extras que pediste ({s})! Ya están sumados a tu plan de pagos{s}. Míralo en tu portal: {s}{s}
+Incluye los extras que el cliente pidió desde su portal (pedido N.º {s}).
+La cantidad de "{s}" debe ser un número entero.
+Los extras se pueden pedir mientras el evento está activo y todavía no se realiza.
+No aprobado
+No aprobó los extras del portal ({s}): {s}
+No se encontró el evento.
+No se encontró el producto.
+No se encontró ese pedido.
+Pidió extras desde su portal: {s} (aprox. {s})
+Podrás pedir extras cuando aceptes tu cotización.
+Revisa la cantidad de "{s}".
+Sistema
+Uno de los extras ya no está disponible. Recarga la página.
+y cuota nueva de extras
+🛍️ {s} pidió extras desde su portal para {s} ({s}): {s} — aprox. {s}. Apruébalos o recházalos en el evento → Formulario y extras.
+El archivo XML está vacío.
+El archivo no es un XML válido. Sube el XML de la factura electrónica (el que manda el SRI o el proveedor).
+Este XML es un comprobante de retención, no una factura.
+Este XML es una nota de crédito, no una factura.
+Este XML no es una factura electrónica del SRI.
+Este XML no parece una factura del SRI.
+La factura del XML está incompleta (falta el RUC o el número).
+La fecha de la factura del XML no se puede leer.
+Ítem de la factura
+Dibuja tu firma en el recuadro.
+El archivo debe ser una foto (JPG, PNG o WebP).
+La firma está vacía. Dibújala con el dedo en el recuadro.
+La firma no se pudo leer. Vuelve a dibujarla.
+La foto pesa más de 10 MB.
+No llegó la foto. Intenta de nuevo.
+No se pudo guardar el archivo en el servidor.
+No se pudo guardar la firma.
+No se pudo guardar la foto en el servidor.
+Abierta
+Cuenta qué pasó (por ejemplo: "El DJ llegó sin el micrófono inalámbrico").
+El descuento no puede ser mayor que el saldo de la compra ({s}).
+Elige el estado.
+Elige el área del problema.
+Elige qué tan grave es.
+En proceso
+Esa compra es de otro proveedor.
+Escribe cómo se resolvió.
+Grave
+Instalaciones
+Leve
+Media
+Mobiliario
+No se encontró el proveedor.
+No se encontró esa incidencia.
+No se encontró la compra.
+Para descontarle al proveedor, elige de qué compra se descuenta.
+Proveedor
+Resuelta
+Revisa el {s}.
+Seguridad
+Solo se descuenta de una compra pedida, confirmada o entregada.
+alguien del equipo
+costo del problema
+descuento al proveedor
+pasó a {s}
+resolución: {s}
+🚨 Incidencia grave{s}{s}: {s} — reportó {s}.
+Bienvenido(a), {s}.
+Cada mesa puede tener de 1 a 100 puestos.
+Crea de 1 a 200 mesas a la vez.
+Elige cuántas personas entran.
+Elige cuántas personas van.
+Esa mesa no es de este evento.
+Escribe el nombre de la mesa.
+Escribe el nombre del invitado.
+Esta invitación no es válida. Pide el enlace otra vez a los organizadores.
+Este evento fue cancelado.
+Este evento llegó al máximo de {s} invitados.
+Este evento ya pasó. ¡Gracias!
+Ingresaron
+Invitación guardada.
+Invitación marcada como enviada.
+La fecha límite para confirmar debe ser antes del evento.
+Los pases de {s} van de 1 a 20.
+Línea {s} ({s}): el celular no se entiende, se guardó sin celular.
+Línea {s} ({s}): los pases van de 1 a 20.
+Línea {s}: falta el nombre.
+Mesa borrada. Sus invitados quedaron sin mesa.
+No se encontró al invitado.
+No se encontró la mesa.
+Pega la lista: un invitado por línea.
+Restricciones
+Revisa el celular de {s} (ejemplo: 0991234567).
+Revisa la fecha límite para confirmar.
+Se agregaron {s} invitados.{s}
+Se agregó 1 invitado.
+Se crearon {s} mesas.
+Se creó 1 mesa.
+Se quitó a {s} de la lista.
+Son demasiados invitados para un evento (máximo {s}).
+Tu invitación es para {s}{s}
+Un evento puede tener hasta 300 mesas.
+Ya registramos tu ingreso al evento. ¡Disfruta!
+{s} quedó en {s} ({s} de {s}).
+{s} quedó en {s}, pero la mesa se pasa: {s} personas para {s} puestos.
+{s} quedó sin mesa.
+{s} solo tiene {s} {s} por usar (de {s}).
+{s} ya estaban en la lista y no se repitieron.
+{s} ya ingresó al evento: no se puede borrar.
+{s} ya ingresó completo ({s} de {s}).
+{s} ya ingresó con {s} personas: no puedes bajar los pases a {s}.
+✨ ¡Hola, {s}! ✨
+🎟️ Tu invitación es para {s} personas.
+📅 {s} 🕖 {s} 📍 {s}{s} {s} Confirma tu asistencia aquí (ahí también está tu código QR para la entrada): {s}
+Cambio contra el año anterior
+Cumplimiento
+El número de eventos de la meta va de 0 a 10.000.
+Escribe la meta en dólares (ejemplo: 15000).
+Ese vendedor no es de tu negocio.
+Eventos año anterior
+Mes
+Meta
+Meta de eventos
+Mismo mes del año anterior
+Pon también la meta en dólares (el número de eventos es un extra).
+Quién
+Revisa el mes de la meta.
+Revisa el valor de la meta.
+Sin vendedor
+Vendido
+App instalable en el celular
+Avisos por Telegram
+Avisos y conexiones
+Cada proveedor ve sus eventos y el cronograma, confirma órdenes, sube su factura y ve sus pagos y saldo.
+Calendario sin doble reserva (lo impide el sistema) y próximos sábados
+Clientes con su historial
+Contrato con tu plantilla y variables que el cliente firma con el dedo en su celular, con huella y QR de verificación. Anexos por extras.
+Cotizaciones con IVA, descuento y versiones, en PDF con QR y con enlace para que el cliente la acepte
+Cronograma minuto a minuto con modo en vivo, personal del evento con su portal y confirmación, hoja del evento en PDF para todo el equipo.
+Datos no válidos para {s}.
+Descarga eventos, cobros y reportes para Excel y ve tus eventos en Google Calendar.
+El precio acordado no es válido.
+Elige el módulo que quieres.
+Ese módulo no existe.
+Ese módulo no existe: {s}.
+Ese módulo ya está en tu plan.
+Ese pedido no existe.
+Ese pedido ya fue {s}.
+Ese plan no existe: {s}.
+Eventos con estados, seguimiento, tareas y lista de espera
+Extras
+Ficha del proveedor con documentos que vencen, órdenes de compra con PDF y QR, facturas (también del XML del SRI), pagos y cuentas por pagar con antigüedad.
+Formulario del evento que el cliente llena en su portal, extras que pide en línea (hora extra, fotocabina…) y encuesta de satisfacción con NPS y reseña en Google.
+Invitación digital con confirmación, mesas, pegar la lista, portal de invitados para los novios y control de ingreso con QR en la puerta.
+La descripción de {s} es muy larga (máximo 400).
+Lee fotos de documentos y llena los datos por usted, y responde las dudas al instante. Arma la cotización a partir del mensaje de WhatsApp del cliente.
+Los módulos del plan {s} no son válidos.
+Mensajes de WhatsApp del día listos para enviar
+Metas de ventas del local y por vendedor con su avance en el Inicio, embudo y conversión, rentabilidad por evento y comisiones de vendedores.
+No se puede apagar {s}: lo necesita {s} (apágalo también).
+No se puede apagar {s}: lo necesita {s}.
+No se puede encender y apagar a la vez: {s}.
+Pagos, firmas, consultas nuevas, cuotas por cobrar y seguimientos del día llegan solos al celular del equipo.
+Paquetes armados (Boda Oro, Quince años…) que cargan toda la cotización en un toque, con simulador de precio por número de invitados.
+Plan de pagos, cuotas, recibos en PDF y comprobantes
+Plan no válido.
+Plano visual de cada espacio con el dedo o el mouse, plano de cada evento unido a las mesas de invitados y PDF a escala.
+Precio acordado ${s} al mes
+Problemas de cada evento con foto y cómo se resolvieron, puntualidad y puntaje de cada proveedor que tú configuras.
+Proveedores y gestión
+Reportes de ventas, cobros, por cobrar y ocupación
+Resultado no válido.
+Revisa el orden de {s}.
+Revisa el precio de {s}.
+Se encendieron también (los necesita): {s}
+Sillas, mesas, mantelería y vajilla: cuánto se reserva para cada evento, si alcanza cuando hay dos eventos el mismo día y cuánto cobrar por lo que se daña.
+Sin cambios en los módulos
+Sin precio acordado
+Transmisión del evento (con QF Producciones o tu enlace de YouTube) con el botón "Ver en vivo" en el portal y en la invitación.
+Tu cliente paga sus cuotas con tarjeta desde el portal y el pago se registra solo.
+Tu cliente tiene su propio enlace, sin claves: ve sus pagos, su contrato y sube comprobantes de transferencia.
+Usuarios con roles (dueño, vendedor, coordinador, consulta) y avisos en la campana
+Ventas y contratos
+(hasta el {s})
+Con este cambio el valor bajaría de {s} a {s} al mes: no puede bajar mientras dure el período pagado{s} (tampoco se puede bajar de plan).
+El Panel Tukán no respondió: la suscripción con tarjeta se ajustará a {s} + IVA cuando el Panel responda (avísale a Tukán).
+El dueño pasó al plan {s} desde Mi plan: {s}
+El pago con tarjeta no está disponible por ahora. Escríbenos por WhatsApp y te ayudamos a pagar.
+El sistema de pagos no devolvió la página de pago. Intenta otra vez.
+El sistema de pagos no devolvió la página de pago. Tu plan sigue igual: intenta otra vez.
+Elige el plan y cada cuánto quieres pagar.
+Ese pago ya no se puede cancelar aquí. Usa «Cancelar mi plan», al final de esta página.
+Este cambio de plan se paga completo, no por días.
+Este cambio de plan tiene un valor: hay que pagarlo.
+La suscripción con tarjeta queda en {s} + IVA {s} desde el próximo cobro.
+Los módulos ya contratados no se pueden quitar mientras dure el período pagado{s}: {s}. Encender o subir de plan sí se puede.
+Los precios no incluyen el IVA: se suma al pagar y sale en tu factura.
+No se pudo cancelar.
+No se pudo conectar con el sistema de pagos. Intenta en unos minutos o escríbenos por WhatsApp.
+No se pudo conectar con el sistema de pagos. Intenta en unos minutos.
+No se pudo conectar con el sistema de pagos. Tu plan sigue igual: intenta en unos minutos o envíalo por WhatsApp.
+No se pudo crear el pago.
+Para pasarte al Completo necesitas pagar con tarjeta. En este momento el pago con tarjeta no está disponible: escríbenos y te ayudamos.
+Para pasarte al plan {s} pagas solo la diferencia de los días que te faltan: usa «Pasar al Completo» en esta página.
+Pasaste al plan Completo. Desde el próximo cobro{s} la suscripción con tarjeta queda en {s} + IVA {s}. Lo ya pagado no se devuelve.
+Por los días que faltan del período pagado se cobra aparte {s} + IVA{s} (el enlace también sale en Mi plan del cliente).
+Por los días que faltan se cobra aparte {s} con IVA: toca «Pagar ahora» en «Pagar con tarjeta».
+Suscripción con tarjeta: {s}
+Tu plan sigue igual.
+Ya tienes una suscripción con tarjeta. Para cambiarla, primero cancela la que tienes.
+cada año
+día
+días
+el Panel no aceptó el cambio.
+la diferencia era menor a $1 y no se cobró
+pagó el prorrateo con tarjeta, cobro N.º {s}
+suscripción {s}
+: {s} dólares ({s})
+Anulado
+Anuló un pago de {s} dólares ({s})
+Cheque
+Confirmó el pago de {s} dólares ({s})
+Cuota
+Efectivo
+El cliente de {s} subió un comprobante de pago por {s} dólares. Revísalo y confírmalo.
+El evento todavía no tiene valor. Acepta una cotización primero.
+El valor a pagar debe ser entre 0,01 y {s} dólares.
+El valor de "{s}" debe ser mayor que 0.
+El valor es mayor que lo que falta pagar ({s} dólares).
+Elige la forma de pago.
+Escribe al menos una cuota.
+Escribe cuánto pagaste.
+Escribe el valor del pago.
+Escribe por qué se anula el pago.
+Ese pago no existe o ya no está confirmado.
+Este evento ya no está activo.
+Este negocio no tiene activado el pago con tarjeta.
+Este pago no se puede confirmar.
+Garantía devuelta
+Garantía recibida
+Garantía retenida por daños
+Hola {s}, te saludamos de {s}. Te recordamos que tu pago "{s}" por ${s} {s}. {s} ¡Gracias!
+La reserva debe ser entre 1 % y 100 %.
+Las cuotas suman {s} y el evento vale {s}. Deben ser iguales.
+No hay un comprobante por revisar con ese número.
+No se encontró el pago.
+Pago con tarjeta aprobado por Payphone: {s} dólares.
+Pago no reconocido.
+Pago total
+Pago {s} {s}
+Por revisar
+Puedes ver tu plan de pagos y subir tu comprobante aquí: {s}
+Rechazado
+Rechazó un comprobante de {s} dólares{s}
+Reserva pagada y contrato firmado: el evento quedó confirmado.
+Reserva pagada: la fecha quedó separada.
+Revisa la fecha de "{s}".
+Se pagó la reserva de {s} pero NO se pudo separar la fecha: {s}
+Se registró el pago, pero no se pudo separar la fecha: {s}
+Si ya pagaste, envíanos el comprobante por aquí.
+Solo hay {s} dólares de garantía para devolver o retener.
+Subió un comprobante de {s} dólares ({s})
+Tarjeta
+Tipo de pago no válido.
+vence el {s}
+venció el {s}
+Brasil
+Canadá
+España
+Francia
+Italia
+México
+Panamá
+Perú
+República Dominicana
+A pedido del cliente
+Borrado definitivo (30 días en la papelera): {s} (N.º {s}). Copia: {s}
+Elige el tipo de pausa.
+En revisión
+Ese negocio no existe.
+Ese negocio ya está en la papelera.
+Falta de pago
+La copia no se puede leer.
+No se pudo armar la copia del negocio.
+No se pudo crear la carpeta de copias ({s}).
+No se pudo guardar la copia del negocio en {s}.
+No se pudo guardar la copia del negocio.
+Tukán pausó tu cuenta temporalmente. Escríbenos por WhatsApp y te ayudamos a reactivarla.
+Falta la librería de PDF en el servidor. Corre el instalador otra vez (instala composer y TCPDF).
+Generado con TuPlanner · Tukán Software
+$0,00 · ¡Evento pagado por completo!
+Abonada
+CÓMO PAGAR
+Cédula / RUC {s}
+Devuelta
+Este pago no tiene recibo (todavía no está confirmado o fue anulado).
+GARANTÍA POR DAÑOS
+Garantía pedida
+Garantía por daños (se devuelve después del evento si no hay daños)
+La garantía no forma parte del valor del evento: se devuelve después del evento si no hay daños.
+No se encontró el negocio.
+Recibida
+Recibo N.º {s} · emitido el {s} · {s}
+Retenida por daños
+Saldo a favor del cliente:
+Todavía no hay pagos registrados.
+Todavía no hay plan de pagos.
+Vencida
+Al {s} · Crédito: {s}{s}
+Anticipo
+Cant.
+Compra general del negocio
+Comprado
+Crédito de {s}
+De contado
+Descripción
+Estado de cuenta del proveedor
+Esto es un pedido de precio, no una compra. Por favor envíanos tu mejor precio y disponibilidad.
+Llegada al evento
+Orden de compra
+Pagamos a: {s} · cuenta {s} {s}{s}
+Pago hasta
+Por favor confirma esta orden y envía tu factura a nombre de {s}{s}.
+Referencia
+Retenciones y descuentos
+Sin anticipo
+Verifica esta orden escaneando el QR o en {s}
+(lista: {s} confirmados de {s} pases)
+Actividad
+Categoría
+Confirmó {s}
+Coordina
+Cronograma
+Cronograma en vivo
+Detalles que pidió el cliente
+Dura
+Espacios
+Formulario del cliente
+Gravedad
+Hoja del evento · {s}
+Horario
+Llega
+Lo contratado (cotización N.º {s} aceptada)
+Lo trae el cliente
+Menú elegido
+Menú y pedidos del cliente
+Meseros: {s} de {s} sugeridos{s}.
+Montaje
+Qué pasó
+Real
+Responsable
+Restricciones de comida de los invitados:
+Rol
+Rubro
+Salió ✓
+Sin detalles anotados.
+Sin grupo
+Sin mobiliario reservado.
+Sin proveedores anotados.
+Teléfono
+Tipo
+Todavía no hay cronograma.
+Todavía no hay mesas. Créalas en la pestaña Invitados.
+Todavía no hay personal asignado.
+Todavía no se eligió el menú.
+Transmisión
+Volvió ✓
+confirmados · {s} no asisten · {s} pendientes
+{s} invitados sin mesa
+{s} · {s} mesas · {s} de {s} puestos ocupados{s}
+· Modo en vivo: escanea el código
+· SE PASA
+Área
+Ítem
+BORRADOR – SIN FIRMAR
+Contrato
+Cotización N.º {s}{s}
+Cédula/RUC: {s}
+Cédula/RUC: {s} Firmó el {s} Desde la IP {s}
+Descuento
+EL CLIENTE
+EL LOCAL
+Escanea el código QR o entra a {s} para comprobar que este documento es auténtico y no fue cambiado.
+Esta cotización todavía no tiene productos.
+Huella SHA-256 del texto: {s}
+Otros
+firmado electrónicamente por el cliente
+la página de verificación
+pendiente de firma
+· versión {s}
+de {s} preguntas respondidas{s}
+{s} · {s} · Cliente:
+· enviado por el cliente el {s}
+Distribución del salón
+· {s} confirmados · {s} esperados · {s} sin mesa
+Contactada
+Cuéntanos en menos palabras qué necesitas (máximo 1000 letras).
+Descartada
+El correo no es válido. Revísalo: ahí te llega la clave de tu demo.
+Escribe la dirección de tu negocio.
+Escribe tu celular o WhatsApp: 09XXXXXXXX o +5939XXXXXXXX.
+Escribe tu ciudad.
+Escribe tu nombre y apellido.
+Ese pedido no existe o ya tiene su demo.
+Nueva
+Ya recibimos varios pedidos desde aquí. Escríbenos por WhatsApp y te ayudamos.
+Anual
+El WhatsApp de ventas debe tener el código del país, ej. 593991234567.
+El monto no puede ser negativo.
+El máximo de usuarios debe ser 1 o más (vacío = sin límite).
+El precio de cada módulo extra no es válido.
+Escribe el nombre del plan.
+Ese pago no existe o ya estaba anulado.
+Los meses que paga no pueden ser más que los que recibe.
+Los módulos a elegir deben ser de 0 a 50.
+Mensual
+Periodo no válido: {s}
+Plan no encontrado.
+Plan no válido: {s}
+Precio no válido.
+Revisa el valor de "{s}".
+Semestral
+Contratado
+Revisa la fecha de la tarea.
+Sin fecha
+Armó el plano del salón con la distribución «{s}»
+Armó el plano del salón desde cero
+Borró el plano del salón (las mesas de invitados se mantienen)
+Ejemplo corporativo: mesas en filas mirando a la tarima
+Ejemplo de boda o quince: mesas redondas, pista y tarima
+El plano llegó incompleto. Recarga la página e intenta otra vez.
+El tamaño de {s} no es válido: va de 0,2 m hasta {s} m.
+Elige cómo empezar la distribución.
+Escribe {s} en metros (ejemplo: 20).
+Este evento ya tiene su plano. Ábrelo para cambiarlo.
+Guardó el plano del salón
+Hay un elemento de un tipo que no existe. Recarga la página.
+Los puestos de {s} van de 1 a 100.
+No se encontró el plano.
+Otra persona cambió este plano mientras lo editabas. Recarga la página para ver lo último (tus cambios de ahora no se guardaron).
+Plano de {s}
+Ponle un nombre a la distribución (ejemplo: Boda 150 en mesas redondas).
+Un elemento ({s})
+Un evento puede tener hasta {s} mesas.
+Un plano puede tener hasta {s} elementos.
+Vacía (la armo yo)
+debe estar entre {s} y {s} metros.
+el ancho
+el largo
+{s} no tiene bien su posición o su tamaño.
+{s} quedó fuera del salón ({s} × {s} m). Muévelo adentro.
+{s} tiene invitados sentados: salió del plano, pero sigue en la lista de mesas (está en «Mesas sin ubicar»).
+{s} tiene {s} personas sentadas y solo {s} puestos.
+"Ya llegué" se marca el mismo día del evento.
+(sin RUC)
+, vence el {s}
+A tiempo ({s} antes)
+Ahorros
+Avisó que llegó
+Cambió el enlace del portal del proveedor (el anterior ya no sirve)
+Cambió {s}
+Confirmó que va a {s} ({s})
+Corriente
+Cumplió
+Cumplió con observaciones
+El RUC tiene 13 dígitos y la cédula 10. Revisa el número.
+El anticipo va de 0 a 100 %.
+Elige qué documento es.
+Elige si cumplió o ponle una calificación.
+Elige si cumplió.
+Elige si la cuenta es de ahorros o corriente.
+Ese RUC ya es de otro proveedor de tu lista: {s}.
+Ese documento ya no existe.
+Evaluación de {s}: {s}
+Incompleto
+La calificación va de 1 a 5 estrellas.
+Llegó
+Los días de crédito van de 0 (de contado) a 365.
+No llegó
+Permiso de funcionamiento
+Póliza de seguro
+Quitó el documento {s}{s}
+Revisa el cupo de crédito.
+Revisa el número de cuenta del banco.
+Revisa la fecha de vencimiento.
+Se borró la hora de llegada ({s})
+Se creó el proveedor con los datos de la factura {s}
+Sin datos
+Sin datos suficientes
+Sube la foto o el PDF del documento, o al menos anota su fecha de vencimiento.
+Subió {s}{s}{s}
+Tiene hora de llegada anotada. Bórrala primero si en verdad no llegó.
+Ya registraste tu llegada a las {s}.
+Ya tienes un proveedor con el RUC {s}.
+crédito de {s} a {s}
+datos del banco
+llegó a las {s}{s}
+sin límite
+ya no es preferido
+🚚 {s} llegó a {s} a las {s}{s}.
+Bueno
+Calificación (estrellas)
+Calificación: el promedio de estrellas (5 estrellas = 100). Puntualidad: el % de llegadas y momentos del cronograma a tiempo, con {s} minutos de tolerancia. Cumplimiento: el % de eventos en que cumplió (con observaciones cuenta la mitad).
+Con una incidencia grave, el nivel no pasa de {s}.
+El puntaje va de 0 a 100 y junta: {s}.
+Elige el nivel máximo con una incidencia grave.
+Elige el periodo que se evalúa.
+Escribe un número entero para {s}.
+Excelente
+Incidencias: empieza en 100 y cada problema resta: leve {s}, media {s}, grave {s} puntos.
+Los niveles van de mayor a menor: Excelente más que Bueno, y Bueno más que Regular.
+Los pesos deben sumar 100 %. Ahora suman {s} %.
+Malo
+Niveles: Excelente desde {s}, Bueno desde {s}, Regular desde {s}, y menos es Malo.{s}
+No se toma en cuenta: {s}.
+Puntaje de proveedores: {s}
+Puntualidad
+Regular
+Se evalúa: {s}.{s}
+Se muestra el puntaje desde {s}{s}
+Si algo todavía no se pudo medir (por ejemplo, nadie lo ha calificado), su peso se reparte entre lo demás.
+Sin incidencias
+Todo el historial
+Una incidencia más grave debe restar igual o más: leve ≤ media ≤ grave.
+el mínimo de eventos
+el peso de {s}
+el puntaje para Bueno
+el puntaje para Excelente
+el puntaje para Regular
+evento trabajado.
+la tolerancia (minutos)
+lo que resta una incidencia grave
+lo que resta una incidencia leve
+lo que resta una incidencia media
+mínimo de eventos
+nivel máximo con incidencia grave
+peso de la calificación
+peso de la puntualidad
+peso de las incidencias
+peso del cumplimiento
+resta por incidencia grave
+resta por incidencia leve
+resta por incidencia media
+tope con incidencia grave
+va de {s} a {s}.
+· con incidencia grave no pasa de {s}
+· sin tope por incidencias graves
+Últimos 12 meses
+Últimos 6 meses
+Código QR
+Falta la extensión GD de PHP para crear imágenes.
+Falta la librería de códigos QR en el servidor (TCPDF).
+No hay nada que poner en el código QR.
+No se pudo crear el código QR (el texto es muy largo).
+(fecha retenida hasta el {s}, sin pago)
+Año {s}
+Cliente: {s} Espacios: {s} Invitados: {s} Estado: {s}{s} Abrir: {s}/?r=evento&id={s}
+Clientes
+Cobrado en el mes: {s} Consultas nuevas: {s} · se vendió el {s} % Eventos realizados: {s}{s} Por cobrar de eventos vendidos: {s} Sábados vendidos en los próximos 12 meses: {s} %
+Confirmadas o realizadas
+Consultas
+Cotizadas
+Cuotas por cobrar
+Cédula o RUC
+Cómo llegó
+Ese reporte no existe.
+Este año
+Este mes
+Eventos
+Eventos vendidos: {s} por {s}{s}
+Fecha del evento
+Fin
+Gastos
+Inicio
+Lo que más vende: {s}
+Mira el detalle en TuPlanner → Reportes.
+Motivo de pérdida
+Quién lo registró
+Registrado
+Satisfacción de los clientes: NPS {s} ({s} {s})
+Se perdieron {s}; el motivo más común: {s}
+Sin dato
+Sin motivo
+Último evento
+📊 Reporte de {s} — {s}
+El enlace ya se usó o caducó. Pide uno nuevo desde TuPlanner → Mi cuenta.
+Para conectar tu cuenta, entra a TuPlanner → Mi cuenta → Conectar mi Telegram.
+¡Listo, {s}! Desde ahora recibirás aquí los avisos de TuPlanner (pagos, firmas, consultas nuevas).
+(lo que ya pagaste)
+(lo que ya pagó)
+Cancelando su plan… espere unos segundos, no cierre esta página.
+Cancelando tu plan… espera unos segundos, no cierres esta página.
+Estamos avisando al sistema de pagos: si pagaba con tarjeta, el cobro automático se cancela en unos minutos. No hace falta que vuelva a tocar nada.
+Estamos avisando al sistema de pagos: si pagabas con tarjeta, el cobro automático se cancela en unos minutos. No hace falta que vuelvas a tocar nada.
+Google Play → Pagos y suscripciones → Suscripciones
+No se renovará.
+Pediste cancelar tu plan
+Pidió cancelar su plan
+Puede cancelar cuando quiera, sin multas.
+Puedes cancelar cuando quieras, sin multas.
+Seguir con mi plan
+Si paga con Google Play, cancele en
+Si paga con tarjeta, no se le vuelve a cobrar. Sus datos no se borran: si cambia de idea, vuelve cuando quiera.
+Si pagaba con tarjeta, ya no se le volverá a cobrar.
+Si pagabas con tarjeta, ya no se te volverá a cobrar.
+Si pagas con Google Play, cancelas en
+Si pagas con tarjeta, no se te vuelve a cobrar. Tus datos no se borran: si cambias de idea, vuelves cuando quieras.
+Sigue usando todo hasta el
+Sigue usando todo hasta el fin de lo que ya pagó y después no se cobra más.
+Sigue usando todo hasta el fin del período que ya pagó.
+Sigues usando todo hasta el
+Sigues usando todo hasta el fin de lo que ya pagaste y después no se cobra más.
+Sigues usando todo hasta el fin del período que ya pagaste.
+Su plan quedó cancelado.
+Sus datos se guardan por si vuelve.
+Sí, quiero cancelar mi plan
+Tu plan quedó cancelado.
+Tus datos se guardan por si vuelves.
+Un momento…
+y después no se cobra más.
+{s} y después no se cobra más.
+¿Por qué se va? (opcional)
+¿Por qué te vas? (opcional)
+(no vale ante el SRI) y pasar a facturas reales cuando estés listo.
+) y pégala aquí.
+, {s} todavía con problemas (mira el motivo en la lista).
+0 % (no grava IVA)
+Ambiente de pruebas (no valen ante el SRI)
+Anulada
+Autorizada
+Borrador en TuFactura
+Clave de TuFactura
+Conecta tu cuenta de TuFactura
+Conectado con TuFactura: {s} (punto {s}, {s}).
+Conectar y probar
+Configuración → Conexiones con otros sistemas
+Copia la clave (empieza con
+El IVA debe ser 15 %, 5 % o 0 %.
+El SRI la devolvió
+El SRI no la autorizó: {s}
+El administrador del negocio debe conectar la cuenta de TuFactura.
+El cobro no tiene nada que facturar (sin servicios ni productos con valor).
+Entra a
+Escribe «{s}», elige el punto de emisión y toca
+Esperando al SRI
+Factura
+Facturar
+Guardado.
+IVA de lo que vendo
+La clave de TuFactura empieza con tf_ y tiene 43 letras y números. Cópiala otra vez desde TuFactura → Configuración → Conexiones.
+La clave de TuFactura guardada no se puede leer (cambió la llave del programa). Pégala otra vez.
+La clave de TuFactura guardada no se puede leer. Pégala otra vez.
+La clave de TuFactura no es válida o la desactivaron. Pega una nueva.
+La dirección de TuFactura debe empezar con https://
+La dirección de TuFactura no es válida (ejemplo: {s}).
+La factura todavía no está autorizada.
+Mis precios ya incluyen el IVA
+No autorizada
+No se encontró ese cobro.
+No se encontró la factura o la conexión con TuFactura.
+No se pudo hablar con TuFactura ({s}). Se reintenta después.
+Número
+Otra dirección de TuFactura (casi nunca hace falta)
+Por reintentar
+Primero conecta tu cuenta de TuFactura (pega la clave).
+Quitar la conexión
+Reintentar
+Reintentar la factura
+Reintentar las pendientes
+Revisar
+Saldrán solas con el próximo cobro.
+Se quitó la conexión con TuFactura. Las facturas ya hechas siguen en TuFactura.
+Servicio
+Sin escribir dos veces: los datos del cliente y lo que cobraste pasan solos.
+Toca «Facturar» en un cobro.
+Todavía no hay facturas. {s}
+TuFactura (facturación electrónica del SRI): Próximamente.
+TuFactura no deja facturar con esta clave (cuenta vencida, suspendida o sin el módulo «Conexión con otros sistemas»).
+TuFactura no entregó el PDF ({s}).
+TuFactura respondió {s}.
+TuFactura tuvo un problema (error {s}). Se reintenta después.
+TuFactura ya no tiene esta factura (¿se borraron las pruebas?). Vuelve a facturar.
+Tus facturas, notas de crédito y el paquete para el contador quedan en TuFactura.
+ambiente de pruebas
+cada cobro (sin tocar nada)
+factura electrónica autorizada por el SRI
+para facturar este cobro.
+sin motivo
+Último problema: {s}
+🧾 Conectado con TuFactura
+🧾 Conectar con TuFactura
+🧾 ¿Factura electrónica del SRI?
+Administrador
+Administrador (mismos permisos que el dueño)
+Atiende consultas, cotiza, hace contratos y registra cobros.
+Coordinador
+Dueño
+El celular no es válido. Escríbelo así: 0991234567.
+El correo no es válido. Con ese correo va a entrar al sistema.
+Escribe el nombre de la persona.
+Escribe tu nombre.
+Ese tipo de usuario no existe. Elige qué va a hacer: administrador, vendedor, coordinador o solo consulta. No se guardó nada.
+La contraseña actual no es correcta.
+La contraseña nueva debe ser distinta de la actual.
+La contraseña nueva debe tener al menos 8 caracteres.
+La cuenta del dueño no se puede cambiar desde aquí. Escríbenos si necesitas pasarla a otra persona.
+Las dos contraseñas nuevas no son iguales. Escríbelas otra vez.
+Mismos permisos que el dueño: todo, incluida la configuración, los usuarios, el plan y el dinero. No cuenta en el límite de usuarios del plan.
+No puedes quitarte permisos ni desactivarte a ti mismo.
+No se encontró ese usuario.
+Puede tener hasta 4 administradores además del dueño.
+Todo, incluida la configuración, los usuarios y el plan.
+Tu plan {s} permite {s} usuarios activos (contando al dueño; los administradores no cuentan). Desactiva a alguien que ya no use el sistema o cambia de plan en Mi plan (el plan Completo no tiene límite de usuarios).
+Ve los eventos y organiza el día: personal, proveedores, invitados y mobiliario. No ve dinero.
+Ve todo (eventos, cobros, reportes) pero no puede cambiar nada. Ideal para el contador o un socio.
+Vendedor
+Ya existe un usuario con ese correo (en tu negocio o en otro). Usa otro correo.
+El orden debe ser un número.
+Elige el cliente de la lista, o marca "Cliente nuevo".
+Elige la fecha de tu evento.
+Elige la fecha que vas a cerrar.
+Elige la nueva fecha y hora.
+Elige qué vas a celebrar.
+Elige un usuario de tu equipo.
+Elige un vendedor de tu equipo.
+Elige una fecha dentro de los próximos 3 años.
+Envió una consulta desde la página web
+Esa fecha ya estaba cerrada.
+Esa fecha ya pasó.
+Escribe cuántos invitados tendrás (aproximado).
+Escribe tu celular (ej. 0991234567) para poder responderte.
+La fecha ya pasó. Elige una fecha desde hoy.
+La foto no es válida.
+No se encontró esa fecha cerrada.
+No se pudo enviar la consulta.
+Nombre que escribió: {s}{s}
+Nueva consulta desde tu página: {s} — {s} para el {s}, {s} invitados. Respóndele pronto por WhatsApp.
+Responder la consulta que llegó por la página web{s}
+Revisa el celular (ej. 0991234567).
+Revisa el celular del cliente (ej. 0991234567).
+Revisa el precio base (solo números).
+Revisa el precio base.
+Revisa el valor: escribe solo el número (ej. 5000).
+Revisa la capacidad de pie (solo números).
+Revisa la capacidad sentados (solo números).
+Revisa tu correo.
+Ya enviaste varias consultas. Si necesitas algo más, escríbenos por WhatsApp.
+evento separado
+sin preferencia
+{s} está retenido por {s} · {s}{s} hasta el {s} (tiene cotización, sin pago).
+{s} ya está separado por {s} · {s}{s}.
+{s}: también preguntó {s} · {s}{s} (solo consulta).
+Hola {s}, te recordamos tu cita en {s} el {s} a las {s} con {s}. Responde SÍ para confirmar. ¡Te esperamos!
+(con datos de ejemplo)
+Anexo por extras
+Cuando apruebas extras que el cliente pidió desde su portal y el evento ya tiene el contrato firmado, se prepara solo un anexo con este texto para que el cliente lo firme desde su celular. Lleva los extras, su valor, el nuevo total y la cuota nueva.
+Deja una línea en blanco entre cláusulas. Las líneas que empiezan con • salen como lista.
+Guardar anexo
+Restaurar el texto de fábrica
+Texto del anexo
+Toca una para ponerla donde está el cursor.
+Variables del anexo
+¿Volver al texto de fábrica del anexo? Se pierden tus cambios.
+Anexos del contrato
+Copiar enlace de firma
+Extras por {s} · preparado el {s} {s}
+Se preparan solos cuando apruebas extras que el cliente pidió desde su portal y el contrato ya estaba firmado.
+Sin efecto (contrato anulado)
+Configure el correo de Tukán
+Correo del cliente
+Correo enviado a
+En el servidor, una sola vez:
+Enviar por correo
+Este correo ya se envió. La contraseña se muestra una sola vez: si hace falta otra, usa
+Le llega «Su demo de TuPlanner está lista» con sus datos de entrada, desde info@tukansoftware.com.
+Nueva contraseña del dueño
+desde info@tukansoftware.com. Que revise también la carpeta de spam.
+en la ficha del negocio.
+Abrir el menú
+Buscar evento o cliente
+Demo:
+Menú principal
+Renovar
+Renueva en los próximos días para no perder el acceso.
+Salir
+Tu acceso {s}
+Volver al panel
+como administrador de Tukán.
+termina en {s} {s}
+{s} avisos sin leer
+🔍 Buscar evento o cliente…
+🛠️ Estás viendo
+Formulario y extras
+Resumen
+Secciones del evento
+{s} · {s} a {s} · {s} · {s} invitados
+(para sus PDF y mensajes)
+Idioma del cliente
+— El del negocio —
+Dónde deberías ir hoy ({s} % del mes)
+Meta de
+Tu meta de
+Vas al día o adelantado para este mes.
+Vas atrasado: a esta altura del mes deberías ir en {s} %.
+Vas {s} por encima.
+Vendido contra la meta
+Ver detalle
+hoy es el último día del mes
+queda 1 día
+quedan {s} días
+{s} del año pasado: {s}
+¡Meta cumplida!
+· {s} de {s} eventos
+🎯 Ponle una meta de ventas a {s} y mira aquí cuánto te falta cada día.
+Año anterior
+Cambio
+Contra el año anterior ({s})
+Cumplimiento de la meta
+Descargar metas para Excel
+El dueño o un administrador las pone.
+Metas de ventas
+Metas por mes
+Metas por vendedor
+Metas y comparación con el año anterior
+Ponlas en
+Sin meta
+Todavía no hay metas de ventas.{s} Abajo igual puedes comparar con el año anterior.
+Todavía no llega
+Total{s}
+Tu avance
+Vendido igual que en Ventas (por el mes en que se separó o confirmó el evento, con IVA). Se cuentan los meses completos {s}.
+del periodo
+hasta este mes
+para ver cuánto te falta cada mes.
+: las mesas que crees ahí aparecen aquí.
+Abrir el plano
+Arma el plano del salón
+{s} mesas · {s} puestos · en cada mesa: sentados / puestos
+¿Quieres verlo dibujado?
+¿Qué es?
+Extras por {s} · {s}
+Sin responder
+: suma a tu contrato los extras que aprobamos ({s}). Toma un minuto desde tu celular.
+Cuéntanos en un minuto qué te pareció la comida, la atención y la organización.
+Dar mi opinión
+Leer y firmar el anexo
+Nos ayuda mucho a seguir mejorando.
+Tienes un anexo por firmar
+Tienes {s} anexos por firmar
+Ver mis pedidos
+Ver mis respuestas
+Ver y pedir extras
+y más
+¡Gracias por tu opinión!
+¡Respondiste todo! Puedes revisar y cambiar tus respuestas.
+· hasta el {s}
+· ya se cerró
+(una por línea)
+Agregar pregunta
+Ayuda para el cliente
+Ej.: Música
+Ej.: Si no la tienen todavía, déjenla en blanco
+Ej.: ¿Cuál es la canción de entrada?
+El cliente no puede enviar el formulario sin responderla.
+Opciones
+Pregunta
+Sección
+Tipo de respuesta
+(lo marcó el proveedor)
+Buena música, llegó un poco tarde
+Calificación
+Cambiar evaluación
+Comentario
+Guardar evaluación
+Hora en que llegó
+Llegó a esa hora
+Llegó ahora
+Llegó {s}{s}
+Reportar un problema
+¿Borrar la hora de llegada?
+¿Cumplió?
+¿Cómo cumplió? Evaluar
+(si fue de un proveedor)
+Costo del problema ($)
+Costo y descuento al proveedor
+De qué compra se descuenta
+Descontar al proveedor ($)
+El DJ llegó sin el micrófono inalámbrico
+Guardar el problema
+Quién lo resuelve
+Según el proveedor
+¿Qué pasó?
+¿Qué tan grave?
+— Sin evento —
+Actualizar o resolver
+Cómo se resolvió
+Descuento al proveedor ($)
+{s} {s} · reportó {s}
+· descuento {s} en
+· lo resuelve {s}
+Pagos a proveedores
+Pagos a proveedores: {s} {s}, {s} esta semana
+Con los cambios
+Todavía ningún proveedor tiene datos (llegadas, calificaciones o incidencias). Cuando los tengan, aquí verás cómo cambia su puntaje.
+· tiene una incidencia grave: nivel limitado
+Encuesta que recibe el cliente después de su evento. NPS = % que nos recomendaría con 9 o 10 − % que puso 6 o menos (va de −100 a 100; más de 50 es excelente).
+Encuestas
+Lo que dicen los clientes
+No contentos (0-6): {s}
+Por mes del evento
+Respondieron · de {s} eventos
+Satisfacción de los clientes
+Todavía no hay encuestas de eventos de este periodo. La encuesta sale en "Mensajes por WhatsApp" el día después de cada evento.
+Ver los {s} comentarios
+La página caducó. Recárguela e intente de nuevo.
+Los anexos de contrato los ve el dueño o el vendedor.
+No se encontró el anexo.
+Archivo no encontrado.
+Ayuda
+Descárguelos para leerlos con calma o imprimirlos.
+Diga qué quiere hacer: «¿Cómo envío la cotización por WhatsApp?», «¿Cómo separo una fecha?».
+Escriba su pregunta (máximo {s} letras).
+Escriba su pregunta, por ejemplo: «¿Cómo registro un pago?».
+Escríbanos a
+Escríbanos por WhatsApp 098 366 2181
+Hizo muchas preguntas seguidas. Espere un minuto y vuelva a preguntar.
+Hola, necesito ayuda con TuPlanner{s}
+La pregunta es muy larga: máximo {s} letras.
+Manual y primeros pasos
+Para preguntar mejor
+Una pregunta a la vez.
+¿Algo urgente o que no funciona?
+¿Cómo registro un pago?
+¿En qué le ayudamos? Pregunte cómo hacer algo en TuPlanner y le respondemos al instante con el manual.
+¿Le sirvió? Si no,
+¿Le sirvió? Si no, escríbanos a
+¿Qué necesita hacer?
+Esa información no está disponible en la app. Pregúntenos cómo hacer algo en TuPlanner: eventos, cotizaciones, contratos, cobros y más.
+Esta acción no está disponible en la app.
+La página caducó. Vuelve atrás y recarga antes de enviar.
+Panel Tukán
+Sin permiso · TuPlanner
+Tu usuario no tiene permiso para esta acción.
+Cliente{s}
+Alguien preguntó, pero no tiene cotización vigente. Se puede vender.
+Calendario
+Cerrado
+Cerrar el detalle del día
+Dom
+Día que no se alquila.
+Este día ya pasó.
+Eventos de {s} {s}
+Fecha separada con pago: no se puede vender.
+Forma de ver el calendario
+Hay consultas
+Hay consultas · vender
+Hay una cotización vigente que guarda la fecha unos días (no está bloqueada).
+Hoy
+Jue
+Los sábados son los días que más se venden. Úsalo cuando un cliente pregunte "¿qué sábados tienen libres?".
+Lun
+Mar
+Marcaste este día como cerrado.
+Mié
+Nada para vender
+Nadie ha preguntado por esta fecha.
+Nuevo evento este día
+Ocupado
+Próximos sábados
+Qué significa cada color
+Retenido
+Sáb
+Vie
+se puede vender
+se pueden vender
+sin eventos
+{s} Toca para crear un evento.
+(opcional, sale en la cotización)
+(sin IVA)
+(solo lo ves tú)
++ Agregar producto
+5 = sube 5 %. Para bajar, escribe con menos: −10.
+Activar
+Agrega lo que vendes (menú, barra, DJ, decoración…) con su precio. Después lo juntas en paquetes.
+Agregar al catálogo
+Agregar el primero
+Así los paquetes no se quedan con el precio viejo.
+Automático
+Bajaste
+Buscar en el catálogo…
+Catálogo y precios
+Catálogo y precios · TuPlanner
+Desactivado
+Desactivar
+Desmárcalo si este servicio no paga IVA (0 %).
+Ej.: Menú tres tiempos
+El producto vuelve a estar disponible.
+Extras del portal
+Las cotizaciones que ya enviaste no cambian. Los precios se redondean al centavo.
+Lo que te cuesta
+Mostrar también los desactivados
+No hay productos con ese filtro.
+No se encontró ese producto.
+Nuevo producto o servicio
+Orden en la lista
+Paquetes
+Porcentaje
+Precio al cliente
+Producto agregado al catálogo. Ya lo puedes usar en cotizaciones y paquetes.
+Producto desactivado. Ya no sale para cotizar, pero las cotizaciones anteriores lo siguen mostrando.
+Qué incluye. Ej.: Entrada, plato fuerte y postre
+Se cobra
+Sirve para ver cuánto ganas en cada evento.
+Solo el dueño o un administrador puede cambiar todos los precios a la vez.
+Solo el dueño y los vendedores pueden cambiar el catálogo.
+Subir precios en bloque
+Subir también los precios especiales de los paquetes
+Subiste
+Todas las categorías ({s})
+Todo el catálogo
+Todo lo que vendes: menús, bebidas, decoración, música… Con esto armas paquetes y cotizaciones en segundos.
+Tu catálogo está vacío.
+Ver todo el catálogo
+de todo el catálogo
+se pide en el portal
+{s} los precios de {s} {s}{s}. Las cotizaciones ya hechas no cambian.
+¿Desactivar «{s}»? Ya no saldrá para cotizar. Lo puedes volver a activar cuando quieras.
+¿Qué productos?
+— por ejemplo +5 % a todo el menú a inicio de año
+(para el contrato)
+(vacío = ya se hizo)
+Agendado:
+Agendar para
+Atrasado:
+Cliente desde {s}{s}
+Cédula/RUC
+Datos
+Ese evento no es de este cliente.
+Guardar ficha
+Hecho
+No encontramos ese cliente.
+Nuevo evento
+País
+Quedó agendado.
+Qué fue
+Seguimiento
+Sin seguimiento todavía.
+Sus eventos
+Todavía no tiene eventos.
+Tu usuario solo puede ver la ficha.
+· nos conoció por {s}
+¿Cómo nos conoció?
+— General del cliente —
+Buscar cliente
+Buscar por nombre, celular, cédula o correo
+Cliente guardado.
+Ese celular o cédula ya era de un cliente: abrimos su ficha.
+Guardar cliente
+Nadie coincide con "{s}".
+Nuevo cliente
+Registrar un evento
+Se crean solos cuando registras un evento o cuando alguien te escribe desde tu página.
+Se muestran los 300 más recientes. Usa la búsqueda para encontrar a alguien.
+Sin celular
+Solo el dueño y los vendedores pueden crear clientes.
+Todavía no tienes clientes.
+Ver todos
+WhatsApp a {s}
+{s} {s}. Se agregan solos al crear eventos o al llegar consultas de tu página.
+· último {s}
+Además hay {s} en eventos cotizados que todavía no pagan la reserva.
+Cobrado en {s}
+Cobros
+Confirmar
+Devolver
+Días
+Garantías por devolver
+Guardar pago
+Lo que te deben, lo que ya cobraste y a quién recordarle hoy.
+Los cobros los ven el dueño y los vendedores.
+Mensajes de hoy{s}
+No hay cuotas que venzan en los próximos {s} días.
+No tienes garantías pendientes de devolver.
+Pago de {s} registrado (recibo N.º {s}).{s}
+Por vencer
+Registrar pago
+Resumen de cobros
+Revisa en tu banco que el dinero llegó antes de confirmar.
+Solo el dueño y los vendedores pueden registrar o confirmar pagos.
+Ver evento
+día)
+días)
+evento separado o confirmado
+eventos separados o confirmados
+{s} días
+{s} · {s} · evento el {s}
+{s} · {s} · fue el {s}{s}
+¡Nadie está atrasado! No hay cuotas vencidas.
+(a mano)
+(foto o PDF, opcional)
+(la orden era de {s})
+(lo que le retienes; baja lo que le pagas)
+(n.º de transferencia o de cheque)
+(por cobrar)
+(por el proveedor)
+(si es posfechado)
+A mano
+Cambiar condiciones o evento
+Cambiar el detalle
+Cheque para el
+Clave de acceso
+Compra cancelada. Ya no suma a la deuda ni al costo del evento.
+Con el XML (lo más fácil)
+Crédito del proveedor
+Descuentos por problemas
+Deshacer la entrega
+El archivo debe ser el XML de la factura electrónica.
+El cliente cambió el menú
+El proveedor (desde su portal)
+El proveedor confirmó
+El proveedor dijo: “{s}”
+El proveedor quedó confirmado en el día del evento.
+El proveedor también la puede subir desde su portal.
+Entregó / cumplió
+Factura del proveedor
+Factura electrónica leída: {s}.
+Guardar detalle
+Guardar factura
+Historia de la compra
+La subió
+Listo.
+Listo: quedó como pedida. Envíale la orden al proveedor.
+No se encontró esa compra. Puede que sea de otro negocio.
+PDF o foto
+Pago anulado. Queda en la lista como anulado.
+Pago registrado. {s}
+Pagos al proveedor
+Pasar a compra (pedida)
+Pedir el precio por WhatsApp
+Problemas con esta compra
+Reabrir como pedido de precio
+Retención ($)
+Se llenan solos el número, la fecha y el total. Revisa que el RUC sea el del proveedor.
+Sin movimientos.
+Sin ítems.
+Solo el dueño y los vendedores pueden cambiar compras y registrar pagos.
+Todavía no hay factura.{s}
+Todavía no le has pagado.
+Total ($)
+Total de la orden
+Total facturado
+Volver a pedida
+el pedido de precio
+la compra
+¡Bien! El proveedor cumplió con la entrega.
+¡Compra pagada por completo!
+· cheque para el {s}{s}
+· sin IVA
+¿Por qué se cancela?
+✓ Esta compra está pagada por completo.
+($; vacío = el habitual)
+(para comparar precios)
+(vacío = según su crédito)
+({s}). Al elegir uno, pasa a compra y los demás se cancelan.
++ Otra línea
+A nombre de
+Compra (orden de compra)
+Compra ya confirmada por el proveedor
+Con saldo por pagar
+Descripción de la línea {s}
+El RUC {s} no es de ningún proveedor de tu lista. Se creará
+El del proveedor
+El más barato
+Elegir este
+Elegiste {s}. {s}Envíale la orden al proveedor.
+Elige el archivo XML de la factura.
+En una compra nueva (ya entregada)
+Es de tu proveedor
+Factura electrónica leída
+Factura {s} guardada en {s}.
+Fecha, pago y notas
+Guardar la factura
+La factura que subiste ya no está. Súbela otra vez.
+Leer la factura
+Listo, no se guardó la factura.
+Los otros {s} pedidos de precio quedaron cancelados.
+Necesitas al menos 2 pedidos de precio de este rubro para comparar.
+No guardar
+No hay compras con ese filtro.
+Notas para el proveedor
+Nueva compra o pedido de precio
+Pedidas, confirmadas y entregadas
+Primero agrega tus proveedores.
+Qué compras
+Registra lo que les compras a tus proveedores para saber cuánto les debes y cuánto ganas de verdad en cada evento.
+Se creó el proveedor {s} con los datos de la factura.
+Sin calificaciones ·
+Solo el dueño y los vendedores pueden registrar compras.
+Solo pedir el precio
+Sube el XML que te mandó el proveedor (o que bajaste del SRI): se llenan solos el número, la fecha, los valores y el RUC.
+Subir factura electrónica
+Todavía no hay compras.
+Todos
+con los datos de la factura.
+creada. Envíasela al proveedor por WhatsApp o en PDF.
+¿Dónde la guardo?
+¿Elegir a {s} por {s}? Los otros pedidos de precio se cancelan.
+¿Es de un evento?
+Órdenes de compra y pedidos de precio a tus proveedores, con su factura y sus pagos.
+ítem
+ítems
+— Compra general del negocio —
+⚖️ Tienes {s} precios de {s} para {s} (de {s} a {s}). Compararlos
+(como dice tu RUC)
+(es largo) y el
+, toca el
+0 = el mismo día · negativo = después (ej. -8 para devolver la garantía).
+; las fotos, en
+A la izquierda, junto a
+Abre
+Agregar tarea
+Agregar una tarea
+Ajustes → Calendario → Cuentas → Agregar cuenta → Otra → Agregar calendario suscrito → pega el enlace.
+Al pagar esto, la fecha queda separada y bloqueada.
+Aquí te escriben los clientes desde tu página.
+Avisar para revisar el precio (meses antes)
+Azul petróleo
+Boda en vivo (transmisiones)
+Cambiar el logo
+Celular de DeUna
+Cobros en línea
+Color de tu marca
+Comisión del vendedor (%)
+Compartir por WhatsApp
+Con la cámara del celular se abre tu página. Para imprimirlo, haz una captura de pantalla o imprime esta página.
+Condiciones que salen en la cotización
+Configuración
+Configuración · TuPlanner
+Contando la reserva y el saldo. Ej.: 3 = reserva, una cuota y el saldo.
+Copia el
+Crea uno nuevo: el anterior deja de funcionar al instante. Después tendrás que agregar el nuevo en Google Calendar.
+Cuando un cliente pide la transmisión en vivo de su evento, se escribe a este WhatsApp para coordinarla. Por defecto es el de QF Producciones.
+Cámbiale la descripción, el logo y el color en la pestaña
+Código QR de tu página
+Cómo te pagan tus clientes
+Datos de cobro guardados. Tus clientes los ven en su portal de pagos.
+Datos del negocio
+Datos del negocio guardados. Ya salen en tus cotizaciones, contratos y en tu página.
+Datos para transferencia
+Descripción para tu página pública
+Durante estos días la fecha aparece "retenida" (sin bloquearla). Si no pagan la reserva, se libera sola y te avisamos.
+Días antes
+Días antes del evento
+Días que se retiene una fecha cotizada
+Días que vale una cotización
+Editar plantillas de contrato
+Ej.: Prueba de peinado y maquillaje
+El saldo se paga hasta (días antes del evento)
+El texto del contrato que firman tus clientes en el celular, con los datos del evento puestos solos.
+Elige la foto de tu logo.
+En "Dominio web" escribe
+En iPhone:
+En tu perfil de Google → Pedir reseñas → copiar el enlace. Se usa en el mensaje de agradecimiento después del evento.
+Enlace de tu página
+Enlace para dejar reseña en Google
+Es el idioma de los PDF, mensajes y portal de los clientes que no tienen uno propio (se elige en la ficha de cada cliente).
+Esto lo ve tu cliente en su portal, junto con su plan de pagos. Ahí mismo puede subir la foto de su transferencia o pagar con tarjeta.
+Foto JPG o PNG, de preferencia cuadrada y con fondo blanco.
+Google Calendar no está en tu plan. Agrégalo en Mi plan.
+Guardar datos de cobro
+Guardar datos del negocio
+Guardar logo
+Guardar reglas
+Horas de desmontaje después
+Horas de montaje antes del evento
+Ideas para usarla
+Idioma del negocio
+Imprimir
+Invitados por mesero
+La boda en vivo no está en tu plan. Agrégala en Mi plan.
+La foto pesa demasiado. Usa una de menos de 10 MB.
+La que permite la ordenanza de tu ciudad. Sale en el contrato.
+Lista de tareas de cada evento
+Listo: creamos un enlace nuevo. El anterior ya no funciona; vuelve a agregarlo en Google Calendar.
+Listo: en unos minutos aparecen tus eventos, también en la app de Google Calendar del celular.
+Los datos y reglas de {s}. Solo el dueño y los administradores ven esta pantalla.
+Los primeros pasos vuelven a aparecer en el Inicio.
+Mi plan de TuPlanner
+Negocio
+Negro
+No hay tareas. Agrega la primera.
+No se pudo crear el código QR en este servidor.
+Número de pagos
+Pago con tarjeta (Payphone)
+Para qué eventos
+Para sugerir cuántos meseros necesita cada evento.
+Paso a paso (en una computadora)
+Payphone cobra su comisión por cada pago y te deposita en tu cuenta.
+Pega aquí el token
+Pega el enlace y toca
+Plantillas de contrato
+Ponla en la biografía de tu Instagram y en tu página de Facebook.
+Página pública
+Quitar Payphone (dejar de cobrar con tarjeta)
+Quitar logo
+Quitar {s}
+Reglas
+Reglas guardadas. Se aplican a las cotizaciones y planes de pago nuevos.
+Reserva para separar la fecha (%)
+Salen en tus cotizaciones, contratos, recibos y en tu página pública.
+Se pide aparte y se devuelve después del evento. 0 = no se pide.
+Se usa en tu página pública, cotizaciones y contratos.
+Se usan para las cotizaciones, el plan de pagos y la organización del día. Los cambios valen para lo nuevo; lo que ya está hecho no cambia.
+Secciones de la configuración
+Si vendiste un evento con mucha anticipación, te avisamos cuando falten estos meses para que revises tus costos.
+Sobre lo vendido sin IVA. Se ve en Reportes. 0 = sin comisión.
+Solo el dueño o un administrador puede cambiar la configuración del negocio.
+Subir tu logo
+Tarea agregada. Se creará en los eventos nuevos.
+Tarea quitada de la plantilla. Los eventos que ya la tienen la conservan.
+Toca
+Token de Payphone
+Tu color
+Tu enlace secreto del calendario
+Tu logo
+Tu página pública
+Tus eventos separados, confirmados y las fechas retenidas aparecen solos en el calendario de tu celular. Se actualizan cada pocas horas (lo decide Google).
+Usuarios del equipo
+Usuarios y plan
+Ve a
+Ver mi página
+Ver tus eventos en Google Calendar
+Verde jardín
+Volver a ver los primeros pasos en el Inicio
+Vía a Tumbaco km 5, junto a…
+WhatsApp de transmisiones guardado.
+WhatsApp del negocio
+WhatsApp para transmisiones
+con tu cuenta de Google.
+con tu cuenta de negocio (si no tienes, créala; Payphone revisa tus datos en 1 o 2 días).
+días después
+el mismo día
+y elige
+y en "URL de respuesta" pega:
+y pégalos aquí.
+{s} días antes
+¡Bien! Marcamos tus precios como revisados.
+¿Alguien vio tu enlace?
+¿Crear un enlace nuevo? El anterior dejará de funcionar en todos los calendarios donde lo agregaste.
+¿Dónde saco estas claves?
+¿Quitar "{s}" de la plantilla?
+¿Quitar el logo?
+•••••• (guardado; déjalo vacío para no cambiarlo)
+→ crea una aplicación de tipo
+✅ Payphone está activo: tus clientes pueden pagar con tarjeta desde su portal.
+Hola, soy {s}. Acabo de enviar una consulta desde su página: {s} para el {s}, {s} invitados.
+Escribir ahora por WhatsApp
+La fecha todavía no está separada: se asegura con el pago de la reserva.
+Recibimos tu consulta para
+Volver a la página
+{s} te escribirá pronto por WhatsApp con precios y disponibilidad.
+¡Gracias, {s}!
+Agregarlo
+Al enviarlo, el texto ya no se puede cambiar. ¿Dejarlo listo para firmar?
+Al enviarlo, el texto ya no se puede cambiar. ¿Enviar el contrato para firmar?
+Anular este contrato
+Así el contrato sale con el valor, lo contratado y el plan de pagos.
+Cambiar las plantillas de contrato
+Con su nombre, cédula y la firma con el dedo. Te llega un aviso.
+Contrato anulado. Si hace falta, prepara uno nuevo.
+Contrato con firma en el celular
+Contrato listo para firmar. El cliente no tiene celular guardado: copia el enlace y mándaselo.
+Contrato listo para firmar. El texto ya no se puede cambiar. Mándale el enlace al cliente.
+Contrato preparado con los datos del evento. Léelo, corrige lo que haga falta y envíalo para firmar.
+Contratos de este evento
+Copiar enlace de verificación
+Corrigió el texto del contrato
+Cotización aceptada: N.º {s} por
+Dejar listo para firmar
+Desde ese momento el texto queda fijo.
+Ej.: Cambio de fecha del evento
+El cliente acepta la cotización
+El cliente firma en su celular
+El cliente firmó el contrato. {s}
+El cliente no tiene celular guardado.
+El contrato necesita el valor del evento y lo que se contrató.
+El evento está confirmado.
+El último contrato fue anulado
+Enlace para firmar
+Enviar para firmar por WhatsApp
+Ese contrato no es de este evento.
+Falta que pague la reserva para que el evento quede confirmado.
+Firma de {s}
+Firma del cliente
+Firmó
+Generas el contrato
+Hola {s}, te envío el contrato de {s} ({s}) para que lo leas y lo firmes desde tu celular.
+Huella
+Las plantillas de contrato las cambia el dueño o un administrador.
+Listo para firmar. Mándale el enlace al cliente: lo abre en su celular, lo lee y firma con el dedo.
+Lo revisas y lo envías
+Los contratos los ve el dueño o el vendedor.
+No se encontró el contrato.
+No se encontró esa plantilla.
+No se puede borrar la plantilla predeterminada. Elige otra como predeterminada primero.
+Plantilla
+Plantilla borrada. Los contratos ya hechos no cambian.
+Plantilla del anexo guardada. Los anexos nuevos usarán este texto.
+Plantilla guardada. Los contratos nuevos usarán este texto.
+Plantillas de contrato · TuPlanner
+Prepara el contrato
+Preparado el {s}
+Preparar un contrato nuevo
+Primero el cliente debe aceptar una cotización.
+Revisa el texto
+Salón principal
+Se llena solo con los datos del cliente y del evento.
+Se restauró el texto de fábrica del anexo.
+Se restauró el texto de fábrica en «{s}».
+Se usa el contrato de fábrica de TuPlanner.
+Se usa la plantilla «{s}».
+Solo el dueño y los vendedores pueden cambiar contratos.
+Solo necesitas tu nombre, tu cédula y firmar con el dedo: {s}
+Texto del contrato
+Texto del contrato guardado.
+Tu usuario solo puede mirar.
+Ver PDF
+Ver como el cliente
+Ver el contrato anulado N.º {s}
+Ver la página de verificación
+Ya está FIRMADO por el cliente.
+Ya tiene los datos del evento. Corrige lo que necesites (por ejemplo una cláusula especial para este cliente). Cuando lo envíes, el texto queda fijo.
+¡El texto no coincide con su huella!
+«{s}» es ahora la plantilla predeterminada.
+· firmado el {s} por {s}
+¿Anular el contrato N.º {s}? {s}Su enlace de firma deja de funcionar.
+— si cambió algo importante (fecha, valor) o hubo un error
+(versión {s})
+Aceptar cotización
+Acepto la cotización por {s}
+Cotización N.º {s}{s} · hecha el {s} · válida hasta el
+Esta cotización fue actualizada
+Esta cotización quedó sin efecto
+Esta cotización venció el {s}
+Hola {s}, esta es tu cotización
+Hola, soy {s}. Mi cotización N.º {s} de {s} ya venció. ¿Me pueden enviar una actualizada, por favor?
+Hola, soy {s}. Tengo unas dudas sobre la cotización N.º {s} de {s} ({s}).
+Los precios pueden haber cambiado. Pide una cotización actualizada y te la enviamos enseguida.
+Marca la casilla para aceptar la cotización.
+Pedir la cotización nueva por WhatsApp
+Pedir una actualizada por WhatsApp
+Si todavía te interesa, escríbenos y te preparamos una nueva.
+Tu nombre completo
+con lo que incluye y sus condiciones.
+{s} Pídeles el enlace actualizado para verla y aceptarla.
+{s} aceptó la cotización de {s} ({s}) por {s}. Ya puedes cobrar la reserva y preparar el contrato.
+¿Todo bien? Acepta tu cotización
+($, antes del IVA)
+(opcional, te sirve para vender mejor)
+(solo tú)
+. Revisa las líneas y, cuando esté bien, envíala al cliente.
+: escribe ahí cualquier cosa que quieras cobrar. Las filas sin descripción no se guardan.
+Aceptar en nombre del cliente
+Agregar del catálogo
+Agregar paquete
+Agregar un paquete completo
+Al mandarlo, márcala como enviada.
+Aquí puedes ver el detalle, descargarla en PDF y aceptarla: {s}
+Arma la cotización en un minuto con un paquete y ajústala a lo que pidió el cliente. Después se la mandas por WhatsApp con un enlace para que la vea y la acepte desde su celular.
+Armar
+Bajar
+Buscar en el catálogo
+Carga todo el paquete con los invitados del evento ({s}).
+Cobro
+Confirmo que el cliente aceptó esta cotización
+Copiar la versión anterior
+Costo
+Cotización aceptada. El evento ya tiene su valor ({s}) y su plan de pagos. Siguiente paso: cobrar la reserva y preparar el contrato.
+Cotización enviada. El cliente no tiene celular: copia el enlace y mándaselo por donde puedas.
+Cotización guardada.
+Cotización lista
+Cotización marcada como enviada. {s}
+Cotización marcada como rechazada. Si el cliente pide cambios, crea una nueva versión.
+Crea una nueva versión, envíala y, cuando la acepte, el valor del evento y el plan de pagos se actualizan solos. Si ya hay contrato, prepara uno nuevo.
+Crear cotización
+Crear nueva versión
+Cómo va la cotización
+Desde un paquete
+Ej.: Incluye degustación para 4 personas.
+Ej.: Le pareció caro, eligió otro local
+El cliente abre este enlace en su celular: ve la cotización con tu logo, la descarga en PDF y la acepta con su nombre. {s}
+El cliente acepta
+El cliente aceptó
+El cliente aceptó esta cotización. El evento ya tiene su valor y su plan de pagos.
+El cliente no aceptó esta cotización. Si pide cambios, crea una nueva versión.
+El cliente no la aceptó
+El evento pasó a "Cotizado" y la fecha queda retenida unos días.
+Elige el paquete que quieres agregar.
+Elige el paquete.
+Elige el producto que quieres agregar.
+En blanco
+Enlace de la cotización
+Enlace para el cliente
+Enviar al cliente
+Envió la cotización N.º {s} al cliente
+Es válida hasta el {s}. Cualquier duda, me escribes. {s} · {s}
+Esa cotización no es de este evento.
+Esta versión fue reemplazada por una más nueva.
+Este evento está {s}. Cámbialo de estado en el
+Este evento todavía no tiene cotización
+Guardar y enviar por WhatsApp
+Guardar y marcar como enviada
+Hecha el {s} · válida hasta el {s}
+Hola {s}, te comparto la cotización de {s} ({s}) para {s} invitados: {s} con IVA ({s} por persona).
+La validez de esta cotización ya pasó ({s}). El cliente no la puede aceptar en línea: cambia la fecha de validez abajo o crea una nueva versión con precios al día.
+La última fila es una
+Las condiciones de siempre se cambian en Configuración.
+Las cotizaciones las ve el dueño o el vendedor.
+Las líneas "por persona" se recalculan solas.
+Los paquetes no están en tu plan. Agrégalos en Mi plan.
+Línea libre: escribe lo que quieras cobrar
+Línea quitada.
+Marca la casilla para confirmar que el cliente aceptó.
+Marcó como rechazada la cotización N.º {s}{s}
+Mándale el enlace al cliente.
+Nombre de quien acepta
+Notas para el cliente
+Nueva versión
+Nueva versión de la cotización
+Nueva versión lista
+Para corregir precios, invitados o lo que pidió el cliente.
+Preparar el contrato
+Preparó la cotización N.º {s} (versión {s})
+Producto del catálogo
+Productos
+Se agregaron los productos del paquete.
+Se guarda como aceptada, el valor pasa al evento ({s}) y se arma el plan de pagos. Las otras versiones quedan reemplazadas.
+Solo el dueño y los vendedores pueden cambiar cotizaciones.
+Subir
+Tienes cambios sin guardar.
+Todas
+Totales
+Tu usuario solo puede mirar. Pide al dueño o a un vendedor que prepare la cotización.
+Ver la última
+Versiones
+Versión {s}
+Válida hasta
+bajó respecto a la versión anterior.
+este tipo de evento
+línea libre
+para cotizar.
+subió ·
+· aceptada por
+¿Cómo quieres empezar?
+¿El cliente pidió cambios después de aceptar?
+¿Marcar esta cotización como rechazada? El cliente ya no podrá aceptarla desde su enlace.
+— por teléfono, en persona o por WhatsApp
+— si el cliente pide cambios. La actual queda reemplazada y su enlace se lo avisa.
+★ = paquete para {s}.
+(solo la ves tú)
+Agregar una pregunta
+Cada evento recibe una copia de este formulario. Si cambias algo aquí, vale para los eventos que todavía no lo tienen; los formularios ya copiados no cambian.
+Después, solo tu equipo puede cambiar las respuestas.
+El cliente lo llena hasta
+Este formulario no tiene preguntas.
+Fechas del formulario
+Formulario desactivado: los eventos de este tipo usarán el formulario de "Otro".
+Formularios del evento
+Formularios del evento · TuPlanner
+Guardar pregunta
+Las preguntas que el cliente responde desde su portal: música, decoración, menú, horarios… Un formulario por tipo de evento.
+Listo: el cliente puede llenar el formulario hasta {s} días antes del evento.
+Nombre del formulario (lo ve el cliente)
+Preguntas
+Recordarle por WhatsApp desde
+Sale en "Mensajes por WhatsApp" si no lo ha llenado.
+Se pusieron otra vez las preguntas de ejemplo.
+Si lo apagas, los eventos de este tipo usan el formulario de "Otro".
+Sin sección
+Solo el dueño o un administrador configura los formularios del evento.
+Solo el dueño o un administrador puede cambiar los formularios del evento.
+Usar este formulario
+Volver a las preguntas de ejemplo
+días antes del evento
+¿Borrar «{s}»?
+¿Volver a las preguntas de ejemplo? Se borran las preguntas que tiene este formulario (los eventos que ya lo tienen no cambian).
+Esa fecha ya pasó. Elige una fecha desde hoy.
+Inicia sesión.
+Tu plan no está al día.
+Califica de 1 a 5 estrellas
+Del 0 al 10, ¿qué tanto nos recomendarías a un amigo o familiar?
+Enviar mi opinión
+Lamentamos que no todo haya salido como esperabas. {s} leyó tu opinión y se comunicará contigo para escucharte.
+Lo que más te gustó, lo que podríamos mejorar…
+Nos alegra muchísimo que {s} haya sido como lo soñaste.
+Tu opinión nos ayuda a que el próximo evento sea todavía mejor.
+Ya recibimos tu opinión
+{s} · {s}. Son unas preguntas rápidas.
+¿Algo que quieras contarnos?
+¿Cómo te fue en tu evento?
+¿Nos ayudas con una reseña en Google? Toma un minuto y ayuda a otras familias a encontrarnos.
+⭐ Dejar mi reseña en Google
+No se pudo completar
+Volver al inicio
+No se pudo abrir
+(JPG o PNG, se ve en tu página pública)
+(cóctel)
+(sale en tu página pública)
+Actual
+Azul
+Capacidad de pie
+Cerrar fecha
+Color en el calendario
+Completo
+Crea al menos uno (por ejemplo "Salón principal") para empezar a registrar eventos.
+Dorado
+Días que no alquilas (mantenimiento, feriado propio, uso familiar). No se pueden separar y en tu página salen como ocupados.
+Ej. Mantenimiento del jardín
+Ej. Salón cubierto con pista de baile, tarima y aire acondicionado.
+Enlace de Google Maps
+Espacio desactivado. Ya no aparece para nuevos eventos ni en tu página.
+Fecha cerrada: {s}.
+Foto
+Foto actual de {s}
+Gris
+La fecha vuelve a estar abierta.
+Morado
+No tienes fechas cerradas.
+Nuevo espacio
+Ojo: ese día ya hay {s} {s} ({s}). No se borran: avisa a esos clientes o cámbialos de fecha.
+Para agregar más, desactiva uno o cambia de plan (el plan
+Para agregar más, desactiva uno.
+Plano y distribuciones
+Quitar foto
+Rojo
+Salones, jardines, capillas, terrazas… Cada uno se reserva por separado: nunca se vende dos veces el mismo a la misma hora.
+Sin capacidad escrita
+Tu plan {s} permite {s} {s} (tienes {s}).
+Turquesa
+Verde
+Vino
+¿Abrir otra vez el {s}? Se podrá vender.
+¿Qué se cierra?
+El estado de cuenta lo ven el dueño, los vendedores y el usuario de consulta.
+El estado de cuenta del proveedor lo ven el dueño, los vendedores y el usuario de consulta.
+(del día siguiente)
+(obligatorio: sirve para saber por qué se pierden ventas)
+, tu contrato
+. Si no paga la reserva antes, la fecha se libera.
+Actualizó el menú elegido y los detalles del cliente
+Agrégalo en la ficha para escribirle por WhatsApp con un toque.
+Asignó como coordinador a {s}
+Cambio de planes
+Camino del evento
+Cancelar evento
+Colores, música, alergias, horarios especiales…
+Confirmar cancelación
+Confirmar evento
+Coordinador del día
+Copiar a otra fecha
+Cotización y contrato
+Creado como copia de {s}
+Datos del evento
+Dinero
+Ej. Cambio de planes de los novios
+Ej. Llamar para confirmar la visita del sábado
+Ej. Precio alto, eligió otro local
+Ej. Prueba de menú con los novios
+El cliente quiere retomar.
+El cliente ve sus pagos, su contrato y su lista de invitados, sin claves.
+El cliente volvió a escribir.
+El contrato está firmado: el evento va.
+El evento quedó sin coordinador.
+El primero que pague la reserva se queda con la fecha.
+El valor del evento se pone cuando el cliente acepta la cotización.
+Elige la fecha del nuevo evento.
+Elige una fecha desde hoy.
+Eligió otro local
+Enlace del portal del cliente
+Estado cambiado a {s}.
+Evento cancelado. La fecha queda libre.
+Evento copiado al {s} como consulta. Revisa los datos y arma su cotización.
+Evento marcado como perdido. La fecha queda libre.
+Evento marcado como realizado. Recuerda devolver la garantía.
+Extendió la retención de la fecha hasta el {s}
+Fecha ocupada
+Fecha retenida hasta el
+Guardar detalles
+Hacer cotización
+Historial de cambios
+Hola {s}, este es el enlace de tu evento en {s}: ahí puedes ver tus pagos{s}{s}. Guárdalo: {s}
+La fecha no tiene retención.
+La fecha queda retenida hasta el {s}.
+La retención venció el {s}. La fecha ya no está guardada para este cliente.
+Le llega un aviso. El coordinador ve el evento y el día del evento, pero no el dinero.
+Listo: el evento está cotizado y la fecha queda retenida unos días.
+Menú y detalles del cliente
+No encontramos ese evento. Puede que el enlace esté mal o que sea de otro negocio.
+No respondió
+Nos conoció
+Nueva fecha
+Nueva tarea
+Otros eventos a la misma hora
+Pasar a {s}
+Por ejemplo, si se anuló el contrato.
+Pospuso el evento
+Pospuso sin fecha
+Preparar
+Presupuesto
+Problemas de salud
+Problemas económicos
+Próxima cuota:
+Quedó agendado. Lo verás en Seguimiento.
+Quita la retención de la fecha.
+Quitó el coordinador
+Retener
+Retiene la fecha otra vez unos días.
+Saldo a favor del cliente: {s}
+Se copió a otra fecha: {s} ({s})
+Separar la fecha
+Si lo marcaste como realizado por error.
+Sin asignar
+Sin asignar.
+Sin cambios registrados.
+Sin celular registrado. {s}
+Sin detalles todavía.
+Sin espacio
+Sin seguimiento todavía. Anota cada llamada, mensaje o visita para no perder el hilo.
+Sin tareas. Agrega lo que hay que hacer antes del evento (degustación, música, invitados…).
+Tareas
+Te asignaron como coordinador de {s} ({s}), {s}.
+Todavía no hay contrato.
+Todavía no hay cotización.
+Todavía no se define.
+Tu usuario solo puede ver este evento. Pide al dueño o a un vendedor que haga el cambio.
+Tu usuario solo puede ver. El estado lo cambia el dueño o un vendedor.
+Venció
+Ver ficha
+Ver pagos
+Ver {s} tareas más
+Volver a confirmado
+Volver a consulta
+Volver a cotizado
+Volver a pendiente
+Volver a separado
+Volver a separar
+Ya le enviaste la cotización. La fecha queda retenida unos días.
+y la lista de invitados
+{s} coordina este evento.
+{s} de {s} hechas
+{s} días más
+{s} en comprobantes por revisar.
+¡Evento confirmado!
+· supera la capacidad ({s})
+· {s} · vence el {s}
+¿Marcar como perdido? La fecha queda libre para otros clientes.
+¿Por qué?
+— Sin asignar —
+(YouTube, Facebook o el que mande QF Producciones)
+(canción, quién habla…)
+(para saber si cumplió a tiempo)
+(uno cada {s} invitados aprox.). Puedes cambiar la regla en Configuración.
+(ya trabaja ese día)
+: tienes {s} y para {s} invitados se sugieren {s}.
+Abrir modo en vivo
+Agrega a tus meseros y demás personal
+Agrega más personas
+Agrega tus sillas, mesas y mantelería
+Agregar al cronograma
+Agregar al evento
+Agregar proveedor
+Agregar un momento
+Al coordinador
+Al fotógrafo
+Asignado. Mándale el aviso por WhatsApp para que confirme.
+Asignados
+Asignar
+Asignar los {s} meseros que faltan
+Asistió
+Avisó que no puede ir
+Borra este cronograma y carga uno de ejemplo desde la hora de inicio.
+Cambiar hora o notas
+Cambiar horario o pago
+Canción: Perfect – Ed Sheeran
+Cargar cronograma de ejemplo
+Cargó el cronograma de ejemplo
+Comida especial de los invitados
+Confirmaron
+Confirmó
+Cronograma ordenado por hora.
+Cuenta lo que volvió. Por cada ítem dañado se cobra su costo de reposición.
+Daños registrados: {s} a cobrar. Descuéntalo de la garantía en la pestaña Pagos.
+De mi lista de proveedores
+Después del evento: dañados o perdidos
+Editar montaje, menú y detalles en el resumen
+El de siempre
+Elige automáticamente meseros activos que no trabajan en otro evento ese día.
+Elige el proveedor de tu lista.
+Empieza con uno de ejemplo armado desde la hora de inicio ({s}) y ajústalo a lo que pidió el cliente.
+En Pagos registra un “cargo por daños” de {s} y devuelve el resto de la garantía ({s}).
+En curso: {s}
+Enlace de la transmisión
+Escribe la hora en que llegó, o toca "Llegó ahora".
+Escribir otra vez a QF Producciones
+Ese módulo no está en tu plan. Agrégalo en Mi plan.
+Este enlace ya aparece en el portal del cliente y en las invitaciones digitales (botón “Ver en vivo”).
+Este evento está {s}: lo que anotes aquí todavía no aparta el mobiliario para otros eventos. Se aparta cuando el evento queda separado.
+Esto se llena el día del evento o después, al recoger y contar todo.
+Evaluación guardada. Cuenta para el puntaje del proveedor.
+Faltan
+Florería de la tía
+Guardar daños
+Guardar mobiliario
+Hoja del evento (PDF)
+Hola, te comparto el cronograma en vivo de {s} ({s}). Ábrelo el día del evento: muestra qué va ahora, qué sigue y cuánto vamos de atraso. Se actualiza solo. {s}
+Hora de llegada
+Inventario
+Ir a Proveedores
+Libres ese día
+Listo: no hubo daños.
+Listo: se cargaron {s} momentos desde la hora de inicio. Ajusta las horas y los responsables a lo que pidió el cliente.
+Lo que pidió el cliente
+Lo trae el cliente (o es nuevo)
+Marcar todos pagados
+Meseros completos: {s} de {s} sugeridos para {s} invitados.
+Minutos
+Mobiliario para el {s}
+Mobiliario reservado. Alcanza para todo.
+Modo en vivo
+Montaje y menú
+Nadie asignado todavía. Elige abajo a tus meseros y demás personal.
+Necesita toma de 220 V
+Ningún invitado anotó restricciones de comida. Se llenan cuando confirman su asistencia.
+No alcanza para este día: {s}. Consigue o alquila lo que falta.
+No había pagos pendientes.
+No tienes mobiliario registrado.
+No vino
+Ordenar por hora
+Para
+Para el coordinador, el DJ y el fotógrafo: qué va ahora, qué sigue y el atraso. Con un botón grande para pasar al siguiente momento.
+Para este evento
+Partes del día del evento
+Pedir confirmación a {s} por WhatsApp
+Pedir transmisión a QF Producciones
+Persona
+Personal del evento
+Problemas del evento
+Proveedor a cargo
+Proveedor a tiempo
+Proveedor agregado al evento.
+Proveedor quitado del evento.
+Proveedores del evento
+Quitar
+Quitar del evento
+Qué pasa
+Reemplazar por el de ejemplo
+Retener de la garantía en Pagos
+Rol en este evento
+Sale
+Se abre WhatsApp con los datos del evento listos para enviar.
+Se agregó {s} al cronograma.
+Se asignaron {s} meseros libres.
+Se asignó 1 mesero libre.
+Se borra el cronograma actual ({s} momentos). ¿Seguir?
+Se borraron las horas reales del modo en vivo.
+Se borró la hora de llegada.
+Se guardó, pero no alcanza: {s}. Consigue o alquila lo que falta.
+Se marcó como pagado a {s} {s}
+Se quitó del cronograma.
+Se quitó del evento.
+Se ubica solo según la hora. Lo de madrugada (después de las 00:00) va al final.
+Si dejas la hora de entrada vacía, entra 2 horas antes del evento. El pago vacío usa su tarifa.
+Sin detalles anotados (colores, música, alergias, decoración…).
+Sin problemas registrados. Si pasa algo (un proveedor llega tarde, se daña algo, falta comida), anótalo aquí con una foto.
+Sin proveedores todavía. Agrega al DJ, al fotógrafo, la florería… y también los que trae el cliente, con su hora de llegada.
+Su tarifa
+También faltan {s} personas para el mínimo de {s}.
+Terminado
+Tienes
+Tipo de cronograma
+Todavía no tienes personal registrado.
+Todavía no tienes proveedores en tu lista.
+Todos tus proveedores ya están en este evento.
+Total a pagar
+Transmisión guardada. El enlace aparece en el portal del cliente y en las invitaciones.
+Transmisión privada en HD para la familia que no puede asistir, desde cualquier país. La hace
+Valor a cobrar por daños
+Ver en Incidencias
+Volver a empezar el modo en vivo
+WhatsApp al DJ
+Ya asignaste a todo tu personal activo.
+faltan {s} {s} (hay {s} libres ese día)
+se sugieren
+y vuelve aquí.
+{s} en otro evento
+{s} · empezó {s}
+{s}Confirmó
+¿Borrar las horas reales y volver a empezar el modo en vivo?
+¿De dónde viene?
+¿Marcar como pagado a todos los que faltan ({s})?
+¿Quitar a {s} de este evento?
+¿Quitar «{s}» del cronograma?
+“Libres ese día” ya descuenta lo que reservaron otros eventos separados o confirmados de la misma fecha.
+Editó el evento{s}
+No encontramos ese evento. Puede que lo hayan borrado o que el enlace esté mal.
+Solo el dueño y los vendedores pueden editar eventos.
+cliente: {s}
+fecha {s} → {s}
+horario {s} a {s}
+(dueño)
+(lo que conversaron, ideas, pedidos)
+(lo que piensa gastar, opcional)
+(opcional, para el contrato)
+(para WhatsApp)
+Buscar en mis clientes
+Cancelar
+Cliente nuevo
+Con nombre, celular y fecha basta para empezar. Lo demás se completa después.
+Crear evento
+Editar evento
+Ej. Ana Torres y Luis Pérez
+Ej. Boda de Ana y Luis (si lo dejas vacío, lo ponemos solo)
+Empieza
+Escribe el nombre, celular o cédula
+Guardar cambios
+Presupuesto del cliente
+Primera vez que nos escribe
+Queda en lista de espera: no se podrá separar mientras el otro evento tenga la fecha.
+Si el celular o la cédula ya están registrados, usamos ese mismo cliente (no se duplica).
+Si termina después de medianoche, pon la hora (ej. 02:00): entendemos que es el día siguiente.
+Termina
+Todavía no tienes clientes registrados. Marca "Cliente nuevo".
+Venta
+Ya está registrado
+· {s} de pie
+¿Cliente nuevo o ya registrado?
+¿Qué celebran?
+— Por definir —
+✨ Desde un mensaje de WhatsApp
+(lo ve el cliente)
+Agregar o quitar preguntas de este evento
+Agrégalas abajo o carga el formulario de su tipo de evento.
+Aprobar y sumar al evento
+Avisar al cliente por WhatsApp
+Avísale al cliente por WhatsApp.
+Cargar el formulario de {s}
+Como el contrato ya está firmado, se prepara un anexo para que el cliente lo firme.
+Como el contrato ya está firmado, se preparó un anexo para que el cliente lo firme: envíale el enlace por WhatsApp.
+Configurar
+Confirmar: no aprobar
+Después del evento, el cliente recibe una encuesta corta (¿nos recomendarías?, comida, atención, instalaciones, organización). Si le encantó, se le pide la reseña en Google.
+Ej.: Ese día la fotocabina ya está reservada
+Ej.: ¡Listo! La fotocabina llega a las 20:00
+El cliente dice:
+El cliente lo envió el {s}
+El cliente lo llena desde su portal hasta el
+El cliente lo verá en su portal cuando la fecha esté separada (al pagar la reserva).
+El cliente todavía no pide extras desde su portal. Elige qué extras se ofrecen en
+El cliente todavía no responde la encuesta. Sale sola en "Mensajes de hoy" el día después del evento.
+El contrato ya está firmado: al aprobar se prepara un anexo para que el cliente lo firme.
+El evento todavía no tiene contrato firmado: los extras entran en el contrato cuando lo generes.
+Enviar al cliente por WhatsApp
+Enviar la encuesta por WhatsApp
+Este evento no tiene preguntas. {s}
+Extras aprobados: el evento sube {s} (nuevo total {s}). Se creó la cotización N.º {s} (versión {s}){s}. {s}
+Extras que pidió el cliente
+Formulario
+Formulario y extras ·
+Guardar respuestas
+Hay {s} cotización{s} en borrador o enviada sin aceptar: al aprobar quedará{s} reemplazada{s}.
+Hola {s}, gracias por celebrar con nosotros en {s}. ¿Nos cuentas cómo te fue? Toma un minuto: {s}
+Hola {s}, te saludamos de {s}. Para preparar cada detalle de tu evento, llena el formulario aquí (se guarda solo): {s}{s}
+Lo puedes completar hasta el {s}.
+No aprobar
+No quedó contento
+Nos recomendaría
+Nota para el cliente
+Nota para el cliente:
+Ojo: el contrato N.º {s} (sin firmar) no incluye estos extras; anúlalo y prepara uno nuevo para que los incluya.
+Opinión del cliente
+Pedido no aprobado. El cliente ve tu nota en su portal; avísale por WhatsApp.
+Pregunta agregada al formulario de este evento. El cliente ya la ve en su portal.
+Pregunta quitada del formulario de este evento.
+Quedó conforme
+Quitar: {s}
+Respuestas guardadas ({s} de {s}).
+Se sumó {s} al evento · cotización N.º {s} (versión {s}){s}.
+Se volvió a cargar el formulario del tipo de evento.
+Sin anexo: cuando se aprobó, el evento no tenía contrato firmado. Los extras entran en el contrato cuando lo generes.
+Solo el dueño o un vendedor pueden cambiar el formulario y responder los pedidos del cliente.
+Todavía no hay contrato firmado: los extras entran en el contrato cuando lo generes (no hace falta anexo).
+Total con IVA (aprox.)
+Ver el anexo
+Volver a cargar el formulario de {s}
+Ya tiene respuesta: se pierde.
+de 10
+por firmar
+sin efecto
+y una cuota nueva en el plan de pagos
+· respondió el {s}
+· respondió {s}
+¿Aprobar estos extras? Se crea una versión nueva de la cotización aceptada y se suma una cuota al plan de pagos.{s} Un pedido aprobado no se puede deshacer.
+¿Quitar «{s}» del formulario de este evento?{s}
+¿Volver a cargar el formulario de {s}? Se cambian todas las preguntas de este evento.
+Útil si cambiaste el tipo de evento. Solo mientras no haya respuestas.
+— solo cambia el formulario de este evento, no la plantilla
+Creó el evento {s} para el {s}
+Evento creado: {s}. Siguiente paso: arma la cotización.
+No se encontró el cliente. Búscalo otra vez.
+Nuevo evento · TuPlanner
++ Agregar otro pago
++ Registrar un gasto
+. Para quitar un pago, deja su valor vacío.
+Anular
+Anular pago
+Armar el plan automático
+Cambiar el plan a mano
+Cambiar el valor pedido
+Cambió el plan de pagos a mano ({s} pagos)
+Compras
+Compras a proveedores
+Comprobante confirmado: ya suma a lo pagado.{s}
+Comprobante rechazado. Avísale al cliente para que suba otro o te escriba.
+Comprobantes por revisar
+Comprobantes por revisar ({s})
+Con los costos del catálogo en la cotización.
+Confirmar: el dinero llegó
+Copiar enlace del portal
+Cuando el cliente acepte una cotización, aquí aparece su plan de pagos (reserva, cuotas y saldo).
+Cómo se devolvió
+Devolución de la garantía registrada.
+Devolver la garantía
+Ej.: 3 copas rotas y un mantel manchado
+Ej.: Flores para la ceremonia
+El cliente los subió desde su portal. Revisa en tu banco que el dinero llegó y confírmalos; recién ahí suman a lo pagado.
+El cliente no tiene celular registrado: agrégalo en el evento para mandarle recordatorios por WhatsApp.
+El evento ya está pagado por completo. Si recibes algo más, quedará como saldo a favor del cliente.
+El evento ya pasó: devuelve la garantía o registra lo retenido por daños.
+Enviar portal por WhatsApp
+Es un depósito aparte del valor del evento: se recibe antes, y después del evento se devuelve o se retiene lo que se dañó.
+Escribe cada pago con su fecha. La suma debe ser igual al valor del evento:
+Escribe qué se dañó (por ejemplo: "3 copas rotas").
+Estado de cuenta (PDF)
+Este evento está {s}. Puedes ver sus pagos, devolver la garantía o anular pagos, pero ya no se le cobran cuotas.
+Este evento todavía no tiene valor
+Falta
+Falta recibir {s} de garantía.
+Fecha del pago
+Foto del comprobante
+Foto del comprobante de {s}
+Ganancia del evento
+Garantía ($)
+Garantía por daños
+Garantía recibida.
+Gastos del evento
+Gastos registrados + compras a proveedores + pagos al personal{s}.
+Guardar garantía recibida
+Guardar gasto
+Guardar pago y generar recibo
+Guardar plan
+Hola {s}, te saludamos de {s}. Este es tu portal del evento, donde ves tu plan de pagos, tus documentos y puedes subir tus comprobantes: {s}
+Ingreso sin IVA
+Ir a la cotización
+Lo que calculaste
+Lo que gastaste de verdad
+Lo que pagas a proveedores o compras para este evento. Sirve para saber cuánto ganaste de verdad.
+Motivo
+Motivo (ej.: no llegó a la cuenta)
+N.º de comprobante (opcional)
+N.º de comprobante o referencia
+No se encontró el evento. Puede que lo hayan borrado o que sea de otro negocio.
+Nueva compra
+Número de comprobante
+Número de pagos (con reserva y saldo)
+Pago anulado. Las cuotas se recalcularon.
+Pago registrado (recibo N.º {s}).{s}
+Pagos del evento
+Plan de pagos armado de nuevo. Lo que ya pagó el cliente se volvió a repartir.
+Plan de pagos guardado.
+Rechazar
+Recordar el pago por WhatsApp
+Registra los gastos y el personal del evento para ver la ganancia real.
+Registrar devolución
+Registrar garantía recibida
+Registrar un pago
+Registrar un pago recibido
+Reserva hoy + cuotas repartidas hasta el saldo, que vence unos días antes del evento (según tu configuración). Lo ya pagado se vuelve a repartir.
+Resumen de pagos
+Retener por daños
+Saldo a favor del cliente
+Saldo por pagar a proveedores
+Se registró lo retenido por daños.
+Sin compras para este evento.
+Sin gastos registrados todavía.
+Solo el dueño y los vendedores pueden registrar o cambiar pagos.
+Subido el {s} a las {s}{s}
+Sugerido: lo que falta de "{s}".
+Tipo de gasto
+Todavía no hay pagos. Cuando registres uno (o el cliente suba su comprobante), aparece aquí con su recibo en PDF.
+Todavía no hay plan de pagos. Ármalo abajo con el número de pagos que acordaste con el cliente.
+Total de gastos
+Total en compras
+Valor de la garantía guardado.
+Valor que se retiene ($)
+Vencido
+Ver el portal del cliente
+Ver foto
+Ver la foto grande
+no se pudo
+¡Evento pagado por completo!
+· Próximo pago:
+· pagó con tarjeta
+· subido por el cliente
+¿Anular este pago de {s}? Se resta de lo pagado y no se puede deshacer.
+¿Borrar el gasto "{s}"?
+¿En qué se gastó?
+¿Por qué se anula?
+¿Qué se dañó?
+¿Rechazar este comprobante? No sumará a lo pagado.
+¿Registrar la devolución de la garantía?
+¿Retener este valor de la garantía por daños?
+Órdenes de compra de este evento (DJ, catering, flores…). Las pedidas, confirmadas y entregadas cuentan en la ganancia real; los pedidos de precio y las canceladas, no.
+(presupuesto del cliente)
+Activos
+Busca, filtra y abre cualquier evento
+Cancelados
+Cotizados
+Crea uno cada vez que alguien pregunte por una fecha. Así nunca se te olvida responder y ves el calendario siempre al día.
+Crear el primer evento
+Cuando un cliente pregunte por una fecha, créale un evento: aparecerá aquí en "Consulta" y lo irás moviendo hasta "Confirmado".
+De hoy en adelante.
+Filtrar
+Filtrar por estado
+Forma de ver los eventos
+Limpiar
+Nada por aquí.
+No hay eventos con estos filtros.
+Nombre, código, cliente o celular
+Orden:
+Realizados
+Retención vencida
+Se muestran los primeros 500. Usa los filtros para encontrar el que buscas.
+Separados
+Tablero de ventas
+Tablero de ventas por estado
+Todavía no hay ventas en camino{s}.
+Todavía no tienes eventos.
+Tus ventas en camino, de la consulta a la confirmación
+Ver por qué se perdieron
+Ver también los pasados
+Ver todos los activos
+con estos filtros
+evento perdido
+por fecha
+recién creados
+✨ Desde un mensaje
+Ese reporte no existe. Vuelve a Reportes y elige uno de la lista.
+Las descargas de ventas y cobros no están disponibles para el coordinador.
+(opcional; si no, sale la descripción del catálogo)
+Ej.: Fotos ilimitadas impresas al instante
+Extras del portal · TuPlanner
+Foto de {s}
+Guardado. Este producto no sale en el portal.
+Listo: tus clientes ya lo pueden pedir desde su portal.
+Lo que tus clientes pueden pedir desde su portal: hora extra, barra libre, fotocabina, mesa de dulces… Tú apruebas cada pedido y se suma solo a su plan de pagos.
+Los extras del portal los maneja el dueño o un vendedor.
+Marca los productos que el cliente puede pedir solo. Se muestran con el precio del catálogo más IVA. Un texto corto y una foto venden más.
+No hay pedidos esperando respuesta.
+Pedidos por responder
+Quitar la foto
+Responder
+Sin foto
+Solo el dueño o un vendedor pueden cambiar los extras del portal.
+Texto para el cliente
+Texto y foto para el cliente
+{s} · aprox. {s} · pedido el {s}
+¿Qué se puede pedir desde el portal?
+Últimos pedidos respondidos
+(cédula/RUC {s}) el {s}.
+1. Lee tu contrato
+10 dígitos (cédula) o 13 (RUC)
+Abrir en PDF
+Borrar y firmar de nuevo
+Dibuja tu firma en el recuadro antes de continuar.
+El contrato todavía se está preparando
+Este contrato fue reemplazado
+Firma con el dedo aquí
+Hola, soy {s}. Tengo una duda sobre el contrato de {s} ({s}).
+Leí y acepto el contrato
+Mi firma electrónica tiene el mismo valor que mi firma a mano.
+Se guardan tu nombre, tu cédula, la imagen de tu firma, la fecha y hora, y la dirección de internet desde donde firmas, para dar validez al contrato.
+Usa el dedo (o el mouse en computadora).
+para leerlo con calma o guardarlo.
+¡Gracias! Tu contrato quedó firmado. Descarga tu copia en PDF.
+· {s} a {s}{s} · {s} invitados
+¿Tienes dudas? Escríbenos por WhatsApp
+1. Lee el anexo
+Este anexo ya no se firma
+Firma del anexo · TuPlanner
+Firma del anexo · {s}
+Hola, soy {s}. Tengo una duda sobre el {s} de {s}.
+Leí y acepto el anexo
+Nuevo valor del evento
+Se guardan tu nombre, tu cédula, la imagen de tu firma, la fecha y hora, y la dirección de internet desde donde firmas, para dar validez al anexo.
+Suma a tu contrato N.º {s} los extras que aprobamos. Todo lo demás de tu contrato sigue igual.
+Ver el texto del anexo
+¡Gracias! Tu anexo quedó firmado. Descarga tu copia en PDF.
+, más el paquete
+Boda de Ana y Luis
+Borrador: revise los datos antes de guardar. Nada se envía al cliente.
+Cantidad de {s}
+Copie el mensaje desde WhatsApp y péguelo aquí (hasta {s} letras). No se envía nada al cliente.
+Cotización
+Cotización desde un mensaje · TuPlanner
+Creó el evento {s} y su cotización desde un mensaje del cliente (Asistente IA)
+El mensaje no dice la fecha: escríbala.
+Evento y cotización creados desde el mensaje. Revise la cotización y envíela cuando esté lista.
+Falta preguntarle al cliente
+Guardar evento y cotización
+Guardarlo igual como consulta (lista de espera)
+Hacerlo a mano
+Mensaje del cliente
+Notas (lo que pidió y no está en su catálogo)
+Paquete
+Producto
+Productos sueltos: {s} antes de IVA{s}. El total exacto lo ve en la cotización al guardar.
+Proponer la cotización
+Sin productos sueltos: se arma con {s}. Puede agregar más en la cotización.
+Solo el dueño y los vendedores pueden crear eventos.
+Usar
+el paquete
+no está libre
+✨ Cotización desde un mensaje
+Abiertas y en proceso
+Incidencia grave registrada. Le llegó un aviso al dueño.
+Los problemas de cada evento (proveedores, invitados, instalaciones…): quién lo reportó, quién lo resuelve y cómo quedó.
+No hay incidencias con ese filtro.
+No hay problemas abiertos. 👍
+Resueltas
+Algo falló al abrir esta página. Intenta de nuevo en un momento.
+Algo falló al procesar esta página. Intenta de nuevo; si sigue pasando, escríbenos por WhatsApp.
+Esta página no está disponible.
+No disponible
+No disponible.
+No encontrado.
+Página no disponible
+Temporalmente no disponible
+Temporalmente no disponible. Intenta más tarde.
+Código QR de ingreso
+Código no válido
+Este código no es de ningún invitado. Busca a la persona por su nombre en el modo puerta.
+Ingreso
+Muestra este código en la entrada.
+Tiene {s} pases{s}. ¿Cuántos entran ahora?
+Ver mi invitación
+Volver a la puerta
+Ya ingresó completo ({s} de {s}). Este código ya se usó.
+· ya entraron {s}
+Accesos rápidos
+Acción
+Agenda un seguimiento desde cada evento.
+Aquí verás a quién cobrarle y cuánto.
+Aquí verás pagos, firmas y consultas nuevas.
+Atender
+Avance de los primeros pasos
+Aviso
+Buenos días
+Cambiar contraseña
+Consultas nuevas sin atender
+Cuando separes una fecha, aparece aquí.
+Cuándo
+Descarga el manual y la guía de primeros pasos.
+Descargar el manual
+Estás al día.
+Eventos en los próximos 30 días
+Eventos este mes
+Fechas retenidas por liberarse y consultas que nadie ha contestado
+Hacerlo
+Hola {s}, te saludamos de {s}. Te tenemos guardada la fecha {s} hasta el {s}. Con el pago de la reserva queda separada para ti. ¿Te ayudamos?
+Instala TuPlanner en tu celular
+Instalar
+La fecha retenida ({s}) se libera {s} si no pagan la reserva
+Las tareas salen solas al crear cada evento.
+Listo. Puedes volver a ver estos pasos en Configuración.
+Llamadas y visitas que tienes pendientes
+Lo que hay que dejar listo en los próximos 7 días
+Lo que te deben pagar esta semana
+Los eventos vendidos y las fechas retenidas de esta semana
+No hay cuotas que venzan esta semana. 👏
+No hay eventos esta semana.
+No hay tareas pendientes esta semana.
+No tienes llamadas ni visitas pendientes para hoy.
+Pagos, firmas y consultas nuevas
+Qué hay que hacer
+Recordar a {s}
+Recordar por WhatsApp
+Tarea
+Tu demo
+Tu demo dura hasta el {s}.
+Tu usuario es solo de consulta: puede ver, pero no cambiar.
+Tus eventos y lo que tienes que hacer hoy
+Tus eventos, cobros y lo que tienes que hacer hoy
+Vencido por cobrar
+Ver ahora
+Ver calendario
+Ver consultas
+Ver eventos
+Y {s} más en cada evento.
+Ya lo hice
+Ya sé usarlo, ocultar
+comprobante de pago subido por un cliente espera
+comprobantes de pago subidos por clientes esperan
+cuotas que ya pasaron su fecha
+hace {s} días
+nadie les ha contestado todavía
+separados y confirmados
+separados, confirmados y realizados
+{s} de {s} listos
+{s} · {s} invitados{s} · llegó {s}
+¡Bien! Un paso menos.
+Ábrelo como una app, con su ícono en la pantalla de inicio.
+✅ Tareas por vencer
+✉️ Consulta nueva:
+➕ Nuevo evento
+＋ Anotar una consulta
+💳 {s} {s} tu revisión.
+📅 Próximos 7 días
+📞 Seguimientos de hoy
+📥 Para atender
+🔑 Entraste con una contraseña temporal. Cámbiala por una tuya en Mi cuenta.
+🔔 Avisos sin leer
+🚨 Cuotas vencidas o por vencer
+(tu invitación es para {s})
+Al final sí puedo ir
+Código QR de ingreso de {s}
+Descargar código
+Esta invitación no es válida o el evento fue cancelado. Escribe a quien te invitó.
+Este evento ya pasó. ¡Gracias por acompañarnos!
+Gracias por avisar. ¡Te vamos a extrañar!
+Invitación
+La fecha para confirmar era hasta el {s}. Escribe directamente a quien te invitó.
+Muestra este código en la entrada:
+Nos avisaste que no podrás asistir. ¡Gracias!
+Por favor confirma hasta el {s}.
+Toma una captura de pantalla o guarda esta página. {s}
+Tu mesa
+Ya registramos tu ingreso. Disfruta la fiesta.
+¡Bienvenido(a)!
+¡Es hoy!
+¡Gracias por confirmar! Guarda esta página: tu código QR es tu entrada.
+¡Te esperamos, {s}!
+· Invitación
+Hola {s}, aquí pueden armar su lista de invitados desde el celular: agregar invitados, pegar la lista, armar las mesas y mandar las invitaciones digitales por WhatsApp. Cada invitado confirma y recibe su código QR para la entrada. {s}
+Hola, este es el control de ingreso de {s} ({s}). Ábrelo en el celular el día del evento: buscas al invitado por su nombre y marcas su ingreso. Después puedes escanear los códigos QR de las invitaciones con la cámara. {s}
+Mandar a {s}
+Para los novios u organizadores
+Para quien recibe en la entrada: buscador grande, marca el ingreso y lee los QR con la cámara del celular.
+Plano de mesas (PDF)
+Que armen su lista, las mesas y manden las invitaciones desde su celular, sin usuario ni contraseña.
+Agrega invitados en la lista para sentarlos en las mesas.
+Agrega invitados uno por uno o pega la lista completa (desde WhatsApp, Excel o el bloc de notas). Después mandas la invitación digital a cada uno por WhatsApp.
+Al abrirla, cada invitado ve la fecha, la hora y el mapa, confirma cuántos van y recibe su código QR para la entrada. {s}
+Ana Pérez; 0991234567; 2; Familia de la novia Luis Mora, 0987654321, 3 Tía Rosa
+Así llega por WhatsApp
+Con la bendición de Dios y de nuestros padres, queremos compartir contigo este día tan especial.
+Confirmó {s} de {s}
+Crear las mesas
+Entró {s}
+Hay mesas que se pasan
+La lista está vacía.
+La lista tiene {s} pases y el evento está contratado para {s} invitados. Revisa con el cliente.
+Mensaje para los invitados
+Nadie coincide con la búsqueda.
+Por enviar
+Primero agrega invitados en la lista.
+Reenviar
+Se pasa por {s}. Mueve a alguien a otra mesa.
+Sin celular: eliges el contacto en WhatsApp
+También ve el botón “Ver en vivo” de la transmisión.
+Texto de la invitación
+Toca “Invitar” en cada uno: se abre WhatsApp con el mensaje listo y queda marcado como enviado.
+Todavía no hay mesas. Créalas arriba y después sienta a cada invitado eligiendo su mesa.
+Ver la invitación de {s}
+invitación enviada
+{s} mesas · {s} de {s} puestos ocupados{s}.
+¡Listo! Ya se mandaron todas las invitaciones de los que no han respondido.
+· {s} invitados todavía sin mesa
+¿Borrar {s}? Sus invitados quedan sin mesa.
+¿Restar 1 al ingreso de {s}?
+Código de 2 pasos
+Demasiados intentos. Espera unos minutos y vuelve a probar.
+El correo o la contraseña no coinciden.
+Entró escribiendo su clave y código de 2 pasos (login del programa) · IP {s}
+Escribe otra vez tu contraseña y el código de 6 dígitos de tu app (o uno de respaldo).
+Política de privacidad
+Tu contraseña es temporal. Cámbiala por una tuya para seguir.
+Términos y condiciones
+¿No tienes cuenta? Pídesela al dueño o al administrador de tu negocio.
+¿Todavía no tienes cuenta?
+Todas las secciones de TuPlanner
+Aquí aparecen cada día los recordatorios de cuotas, contratos por firmar, cotizaciones sin respuesta, personal por confirmar, listas de invitados y reseñas.
+Consejo: pon el enlace de tus reseñas de Google en Configuración para que vaya en el mensaje.
+El cliente todavía no firma. El mensaje lleva su enlace para firmar desde el celular.
+Enviadas hace 3 días o más sin respuesta. Un mensaje a tiempo cierra más eventos.
+Eventos de los próximos 10 días: pide la lista para organizar mesas y puerta.
+Eventos de los últimos días: agradece y manda la encuesta de satisfacción. A quien le encantó, la encuesta le pide la reseña en Google.
+Eventos que se acercan y el cliente todavía no llena su formulario (música, decoración, menú…). Vuelve a salir en 4 días si sigue pendiente.
+Extras aprobados con el contrato ya firmado: el cliente tiene que firmar el anexo. Vuelve a salir en 3 días si sigue sin firmar.
+Ir a cobros
+Los mensajes a clientes los manda el dueño o un vendedor.
+Mensajes por WhatsApp de hoy
+Mensajes por WhatsApp · TuPlanner
+Personas asignadas a los eventos de mañana que no han confirmado.
+Reseña
+Se volvió a poner en la lista.
+Sin celular registrado
+Tienes {s} {s} para enviar. Toca "Enviar", revisa el texto en WhatsApp y mándalo.
+Vencen en los próximos 3 días o ya vencieron. Si lo marcas como enviado, vuelve a salir en 3 días si siguen sin pagar.
+Ver el mensaje
+Ya enviados hoy ({s})
+¡No hay mensajes pendientes hoy!
+Cláusulas y variables del contrato
+Consultas, cotizados y vendidos
+Contraseña y Telegram
+Cuánto quieres vender cada mes
+DJ, fotógrafos, floristas
+Datos, reglas, cobros, página pública
+Factura del SRI de cada pago, con TuFactura
+Factura electrónica
+Fechas libres y ocupadas
+Llamadas y visitas pendientes
+Lo de hoy y las cifras del mes
+Lo que debes a proveedores y cuándo vence
+Lo que el cliente pide en línea: hora extra, fotocabina…
+Lo que te deben y lo que ya cobraste
+Mensajes por WhatsApp
+Operación
+Preguntas para el cliente por tipo de evento
+Pregunte cómo hacer algo y le respondemos al instante
+Principal
+Problemas de los eventos y cómo se resolvieron
+Recordatorios listos para enviar
+Tu plan y tus módulos
+Tus módulos, lo que pagas y lo que puedes agregar
+Vendedores y coordinadores
+Ventas, cobranza, ocupación
+(vendido, en dólares con IVA)
+Año
+Cada vendedor ve su meta en el Inicio. Cuenta lo que vende como "vendedor" del evento.
+Cuánto quieres vender cada mes. Se compara con lo vendido (igual que en Reportes: eventos que se separaron o confirmaron ese mes) y con el mismo mes del año anterior.
+Eventos de {s}
+Eventos de {s} cada mes
+Eventos por mes
+Guardar metas de los vendedores
+Las metas de ventas no están disponibles para el coordinador.
+Meta al mes
+Meta de cada vendedor
+Meta de todos los meses
+Meta de {s}
+Meta de {s} cada mes
+Meta del mes
+Meta del mes guardada.
+Metas de los vendedores guardadas.
+Metas de ventas · TuPlanner
+Se quitó esa meta: ese mes vale la meta de siempre.
+Solo el dueño o un administrador pone las metas de ventas. Mira cómo vas en Reportes → Metas.
+Un mes distinto para un vendedor
+Ver cómo vamos
+¿Un mes vendes más (diciembre, temporada de bodas)? Ponle una meta distinta abajo. Vacío = usa la meta de todos los meses.
+(mínimo 8 caracteres)
+(si necesitas cambiarlo, pídeselo al dueño o escríbenos)
+Abrir Telegram y conectar
+Avisos en Telegram
+Borrar mi cuenta de TuPlanner
+Cambiar mi contraseña
+Contraseña actual
+Contraseña nueva
+Correo para entrar
+Cómo se borran los datos
+Elige un idioma de la lista.
+Es una cuenta de demostración: aquí no se cambia la contraseña.
+Escríbela otra vez
+Este enlace sirve una sola vez. Si no funciona, vuelve a pedir uno.
+Estás usando una contraseña temporal. Cámbiala por una que solo tú sepas.
+Guardar mi idioma
+Guardar mis datos
+Idioma de las pantallas
+Iniciar
+Listo: el bot te confirmará con un mensaje.
+Listo: tu contraseña cambió. Úsala la próxima vez que entres.
+Listo: tu idioma quedó guardado.
+Los avisos por Telegram no están en tu plan. Agrégalos en Mi plan.
+Los avisos por Telegram se activan pronto en este servidor. Mientras tanto, los verás en la campana de Avisos.
+Los avisos por Telegram todavía no están activos en este servidor. Escríbenos y los activamos.
+Necesitas tener la app de Telegram instalada en tu celular.
+Negocio: {s} Correo de la cuenta: {s}
+Para quitar tu usuario, pídele al dueño del negocio que te desactive en Usuarios, o escríbenos para borrar tus datos.
+Pedir que borren mi cuenta
+Quiero que borren {s}
+Recibe al instante en tu celular los pagos, firmas de contrato, consultas nuevas y tu lista de seguimientos de cada mañana.
+Sesión
+Si quieres dejar TuPlanner, pide que se borre la cuenta de {s} y todos sus datos. Lo hacemos en un máximo de 15 días (solo se guarda lo que la ley obliga, como contratos y registros de pagos).
+También lo cambias con el botón 🌐 de arriba.
+Toca el botón: se abre Telegram.
+Tus datos quedaron guardados.
+Ya no recibirás avisos por Telegram.
+la cuenta del negocio y todos sus datos.
+mi usuario y mis datos.
+¿Dejar de recibir avisos por Telegram?
+Último ingreso: {s} a las {s}
+✅ Tu Telegram está conectado.
+Lo que siempre tienes
+Tu cuenta
+Tu cuenta trae lo de siempre (abajo).
+Tu plan:
+Tus módulos encendidos
+está activa
+está activa hasta el
+no está activa. Tus datos están guardados
+· activo hasta el
+(por unidad)
+Agrega tus sillas, mesas y mantelería con la cantidad que tienes y lo que cuesta reponer cada una.
+Agregar mobiliario
+Costo de reposición
+Desmárcalo si ya no lo tienes.
+Días con faltantes
+El costo de reposición es lo que cobras si se daña o se pierde. Se calcula solo después de cada evento.
+El {s} se reservan {s}: faltan {s}.
+Listo, se agregó {s}.
+Lo que tienes y cuánto se usa en los próximos eventos. Si dos eventos el mismo día piden más de lo que hay, te avisamos.
+Todavía no registras mobiliario.
+Tu inventario
+Valor de reposición
+Ver todo
+· {s} dañados en total
+¿Cuántos tienes?
+Ítems
+Pedir cotización
+Pide la cotización y Tukán te escribe con el valor para agregarlo a tu plan.
+Pídele al dueño del negocio que lo agregue en
+Si ya lo usaste antes, tus datos siguen guardados: al encenderlo, todo vuelve como estaba.
+Ver Mi plan
+Ya pediste este módulo. Tukán te escribe para activarlo.
+Esta página no está disponible en este momento.
+Si necesitas algo, comunícate directamente con el local.
+Esta página está temporalmente no disponible. Intenta de nuevo más tarde.
+Si necesitas algo urgente, comunícate directamente con el local.
+(sin leer)
+Abrir evento {s}
+Ayer
+Cuando un cliente pague, firme o te escriba, lo verás aquí.
+Listo: todos los avisos quedaron como leídos.
+Marcar todos como leídos
+Tienes {s} sin leer.
+Todavía no tienes avisos.
+{s} Aquí llegan los pagos, firmas, consultas nuevas y recordatorios.
+Las órdenes de compra las ven el dueño, los vendedores y el usuario de consulta.
+(sale en la cotización)
+* Total para el número de invitados de arriba, sin IVA.
++ Agregar otro producto
+Calcular
+Calcular para
+Catálogo
+Copiar respuesta para el cliente
+Crear el primero
+Cualquier evento
+Ej.: Salón, menú tres tiempos, barra libre, DJ y decoración.
+El paquete vuelve a estar disponible para cotizar.
+Este paquete es desde {s} invitados: se calcula como si fueran {s}.
+Guardar paquete
+Junta productos del catálogo en paquetes listos (Boda Oro, Quince años…). Al cotizar, se cargan con un toque.
+Lo que es
+Mínimo de invitados
+No se encontró ese paquete.
+Nombre del paquete
+Normal
+Nuevo paquete
+Paquete copiado. Cámbiale el nombre y ajusta lo que necesites.
+Paquete creado. Ya lo puedes usar al cotizar.
+Paquete desactivado. Ya no sale al cotizar.
+Para qué tipo de evento
+Primero agrega productos en el
+Productos del paquete
+Quitar producto
+Respuesta rápida para el cliente que pregunta por WhatsApp.
+Si el evento tiene menos, se cobra como si fueran este número. 0 = sin mínimo.
+Solo el dueño y los vendedores pueden cambiar los paquetes.
+Todavía no tienes paquetes.
+Un paquete junta varios productos con precio especial: el vendedor cotiza en un toque y el cliente entiende rápido qué incluye.
+Ver el detalle ({s} productos)
+catálogo
+para {s} invitados: {s} con IVA ({s} por persona).{s}
+se multiplica por los invitados. Deja el precio especial vacío para usar el precio normal del catálogo.
+· {s} para {s} invitados, con IVA
+¿Cuánto sale el {s}?
+¿Cuánto sale?
+¿Desactivar «{s}»? Ya no saldrá al cotizar (las cotizaciones hechas no cambian).
+Cancelaste el pago con tarjeta. Puedes intentarlo de nuevo o pagar por transferencia.
+El pago con tarjeta no se aprobó. Puedes intentarlo de nuevo o pagar por transferencia.
+¡Pago con tarjeta aprobado! Ya se sumó a tus pagos.
+Ese documento no existe.
+(talla de uniforme, si tiene carro…)
+Abrir
+Activo
+Agrega a tus meseros, cocineros y guardias con su celular. Después los asignas a cada evento desde “Día del evento” y les mandas el aviso por WhatsApp con un toque.
+Agrega su celular para mandarle el enlace por WhatsApp.
+Agregar al personal
+Agregar persona
+Ahí ve sus próximos eventos con horario, dirección y mapa, confirma si va y revisa sus pagos. No necesita usuario ni contraseña.
+Desmárcalo si ya no trabaja contigo (se guarda su historial).
+Hola {s}, te escribe {s}. Aquí ves los eventos a los que estás asignado, los horarios, la dirección y tus pagos. Guárdalo: {s}
+Le pagas por evento
+Listo, {s} está en tu personal. Mándale su enlace por WhatsApp para que vea sus eventos.
+Mandar por WhatsApp
+Meseros, cocina, seguridad y más. Cada persona tiene su enlace para ver sus eventos y confirmar.
+No está asignado a ningún evento próximo. Asígnalo desde la pestaña “Día del evento” de cada evento.
+No puede
+Pagos
+Para marcar un pago, abre el evento → Día del evento → Personal.
+Qué hace
+Su enlace “Mis eventos”
+Todavía no tienes personal.
+Tu equipo
+Ver como lo ve
+Ya le pagaste
+evento próximo
+eventos próximos
+{s} · {s} por evento
+{s} · {s} por evento{s}
+· Le debes {s}
+(el tuyo)
+(los administradores no cuentan)
+(valores sin IVA):
++ IVA al mes
++ tus módulos extra {s}
+, con el Asistente IA
+: lo que tienes, lo que pagas y lo que puedes agregar.
+: se abre WhatsApp con el mensaje listo.
+: te {s}. Elígelo abajo con «Elegir este módulo».
+Agregado a tu plan
+Al aprobarse el pago, tu demo pasa a ser tu cuenta: nada de lo que cargaste se pierde.
+Al contratar te quedas con los módulos de tu plan y los que agregues; nada de lo que cargaste se pierde.
+Cada año
+Cada plan trae la base y un grupo de módulos. Puedes cambiar de plan o agregar módulos sueltos: pide la cotización y Tukán te escribe con el valor.
+Cancelar este pago
+Con este módulo pagarías {s} + IVA al mes y el plan Completo, con todo, cuesta {s} + IVA. ¿Pedir este módulo igual?
+Con este módulo pagarías {s} + IVA al mes. El plan Completo cuesta {s} + IVA y trae todos los módulos y el Asistente IA: te sugerimos el Completo.
+Con tarjeta, tu plan cambia apenas se aprueba el pago.
+Con tus módulos {s}.
+Cubre
+Cuánto pagas
+Demo hasta el
+Desde la app solo se eligen los módulos incluidos en tu plan.
+El pago anual incluye un dominio propio para tu página (ej. tuquinta.com) a nombre de Tukán mientras tengas el plan.
+El pago no se completó. Puedes intentarlo otra vez, con la misma tarjeta o con otra.
+El plan Completo cuesta {s} + IVA y trae
+Elegir este módulo
+Elegir este plan y pagar con tarjeta
+Elige tu plan y cada cuánto pagas
+En la app cancelas en Google Play → Pagos y suscripciones.
+Encendido
+Encendido en tu cuenta
+Enciende solo lo que necesitas y paga solo eso.
+Envíanos la foto del comprobante y lo activamos el mismo día. Tus datos se mantienen.
+Ese plan no existe.
+Ese plan no te suma módulos. Escríbenos por WhatsApp y te ayudamos.
+Espacios sin límite
+Estás en tu demo: {s}. {s}
+Extra · {s} + IVA al mes
+Gracias: aceptaste los términos y la política de privacidad.
+Hola, quiero cotizar el cambio de mi TuPlanner al plan {s}
+Hola, quiero pagar TuPlanner {s} ({s} + IVA). ¿Cómo hago el pago?
+Hola, quiero pasarme al plan Completo de TuPlanner ({s}, {s})
+Hola, tengo una pregunta sobre mi plan de TuPlanner
+Incluido en tu plan
+Incluido · lo elegiste
+La base + {s} módulos
+La base + {s} módulos que tú eliges
+La base + {s}{s} módulos que tú eliges
+La diferencia es menor a $1: no se cobra.
+Listo: elegiste {s} entre los módulos de tu plan. Tukán lo enciende y te avisa; tus datos no cambian.
+Listo: ese pago con tarjeta quedó cancelado. Ya puedes elegir otro.
+Listo: pediste la cotización de {s}. Tukán te escribe con el valor y para activarlo; tus datos no cambian.
+Listo: pediste la cotización del plan {s}. Tukán te escribe con el valor; tus datos no cambian.
+Listo: tu plan no se renovará.{s} Tus datos no se borran. Si cambias de idea, toca «Seguir con mi plan».
+Listo: ya tienes el plan Completo. La diferencia es menor a $1: no se cobra. Tu vencimiento no cambia.
+Lo elige entre los módulos incluidos en su plan.
+Los módulos de tu cuenta los administra Tukán Software.
+Nada de lo que cargues se pierde.
+No está en tu plan
+No está encendido
+No se pudo cobrar el cambio, así que tu plan sigue igual. {s}
+Pagado hasta el
+Pagar {s} con tarjeta
+Pagas solo la diferencia por los días que te faltan. Tu fecha de vencimiento no cambia; en la renovación pagas el plan Completo.{s}
+Pago con tarjeta
+Pagos con tarjeta en
+Para cancelar, marca «Sí, quiero cancelar mi plan».
+Para seguir, marca «Leí y acepto los términos y la política de privacidad».
+Pasar a este plan
+Pasar al Completo
+Pasar al Completo:
+Pasarme ahora (no se cobra)
+Pasarme al Completo
+Pasaste al plan Completo.
+Pide cotización del plan {s}. {s}
+Plan
+Planes
+Por {s} más tienes el plan Completo
+Precio acordado con Tukán:
+Precio por cotización
+Preguntar por WhatsApp
+Próximamente
+Puedes elegirlo en tu plan
+Pídalo y le cotizamos
+Sigues usando todo hasta el {s}.
+Solo el dueño o un administrador puede ver y cambiar el plan de TuPlanner.
+Solo esta vez:
+Suscripción:
+Te enviamos los datos para pagar por
+Te llevamos a la página de pago segura. Los valores son sin IVA: el IVA se suma al pagar y la factura te llega al correo.{s}
+Tienes un pago con tarjeta sin terminar: termínalo con «Pagar ahora» o cancélalo para elegir otro plan u otro período.
+Tienes un pago con tarjeta sin terminar: termínalo o cancélalo abajo para pagar este cambio con tarjeta.
+Tienes un pago con tarjeta sin terminar: termínalo o cancélalo y vuelve a tocar «Pasarme al Completo».
+Tienes un precio acordado con Tukán: escríbenos por WhatsApp para cambiar de plan.
+Todos los módulos{s}
+Todos los planes traen la base de TuPlanner:
+Tu plan se activa solo al aprobarse el pago.
+Tu plan trae
+Tus módulos
+Tus módulos de TuPlanner para {s}{s}
+Tus pedidos de módulos
+Viene junto con: {s}.
+Ya tienes el plan Completo.
+Ya tienes una suscripción con tarjeta: se cobra sola y no hace falta pagar otra vez. Para dejarla, usa «Cancelar mi plan», al final de esta página.
+con todos los módulos y el Asistente IA.
+los módulos y el Asistente IA. Te sugerimos pasarte al Completo.
+modo de prueba: no se cobra de verdad
+módulos
+módulos +
+módulos extra +{s}
+módulos quitados −{s}
+pagarías
+pagas este período y no se vuelve a cobrar sola.
+precio acordado con Tukán
+queda 1 por elegir
+quedan {s} por elegir
+se cobra sola a tu tarjeta cada período que elegiste (ese valor + IVA), hasta que la canceles. Cancelas cuando quieras.
+te faltan {s} {s} (hasta el {s}). Diferencia: {s} + IVA =
+tienes encendidos los módulos que elegimos contigo
+tienes todos los módulos encendidos para que veas todo
+transferencia, DeUna o tarjeta
+usuarios sin límite
+{s} + IVA al mes
+{s} Si apagamos un módulo, tus datos se guardan y vuelven al encenderlo.
+{s} de {s} módulos · {s} espacios y {s} usuarios activos
+{s} módulos a tu elección
+{s} · {s} con IVA{s}{s}
+{s}Por WhatsApp pagas por transferencia: tu plan cambia cuando Tukán registra tu pago.
+¡Pago recibido! Ya tienes el plan {s} con todos los módulos. Tu vencimiento no cambia: en la renovación pagas el plan {s}.
+¡Qué bueno! Tu plan sigue como siempre.
+· pagada hasta el {s}
+· precio por cotización
+· sale a {s} + IVA al mes
+· se cobra sola a tu tarjeta
+¿Cómo quieres pagar?
+¿Pasarte al plan Completo? Tienes todos los módulos desde ahora. Si el Completo cuesta más, hoy se cobra aparte lo proporcional de los días que faltan; si cuesta menos, pagas el valor nuevo desde el próximo cobro.
+− módulos quitados {s}
+✅ ¡Pago recibido! Tu plan se actualiza en unos segundos (vuelve a abrir esta página). La factura te llega al correo.
+Copia creada. Cámbiale el nombre y lo que necesites.
+Distribución borrada. Los planos de los eventos que la usaron no cambian.
+Distribución creada. Agrega y mueve los elementos; se guarda solo.
+Distribución · {s}
+La página caducó. Recarga para seguir (tus últimos cambios no se guardaron).
+No puedes cambiar este plano.
+No se encontró el plano. Puede que lo hayan borrado.
+Plano borrado. Las mesas y los invitados sentados se mantienen.
+Plano listo. Las mesas del plano son las mesas de los invitados: lo que cambies aquí se ve allá.
+Planos del salón · TuPlanner
+Solo el dueño o un administrador puede borrar distribuciones.
+Solo el dueño o un administrador puede copiar distribuciones.
+Tu usuario no puede armar el plano de este evento.
+Tu usuario no puede borrar el plano de este evento.
+Tu usuario solo puede mirar el plano.
+(confirmados + por responder)
+Acercar
+Acercar o alejar
+Agregar al plano
+Ajustar
+Alejar
+Borra este plano para elegir otra distribución. Las mesas y los invitados sentados no se pierden.
+Borrar el plano
+Deshacer
+Deshacer el último cambio
+Empezar de nuevo
+Esta distribución
+Girar a la derecha
+Girar a la izquierda
+Guardar medidas
+Hacer una copia
+Herramientas del plano
+Nombre y medidas del salón
+PDF para imprimir
+Planos del salón
+Quitar la selección
+Si achicas el salón, lo que quede afuera se acerca a la pared.
+Solo para mirar
+Ver el salón completo
+invitados sin mesa
+puestos en
+¿Borrar el plano de este evento? Las mesas y los invitados sentados se mantienen.
+¿Borrar la distribución «{s}»? Los planos de eventos que ya la usaron no cambian.
+Dibuja cómo va a quedar el salón para este evento: mesas, pista, tarima, barra… Las mesas del plano son las mesas de los invitados.
+Empezar el plano
+Empezar plano vacío
+Escribe el tamaño del salón en metros. Después agregas y mueves todo con el dedo o el mouse.
+Este evento todavía no tiene plano.
+Este evento ya tiene {s} {s} en invitados: al usar una distribución, se ubican en sus mesas en orden (con sus invitados sentados).
+O empezar desde cero
+Se copia para este evento: lo que cambies aquí no cambia la distribución original.
+Usar esta
+y úsala en cada evento.
+Abrir y cambiar
+Ancho del salón (m)
+Boda 150 en mesas redondas
+Crear distribución
+Crear la primera
+Largo del salón (m)
+Nueva distribución
+Todavía no tiene distribuciones.
+¿Cómo empiezas?
+, aquí verás lo que falta pagar y cuándo vence.
+: pasaste su cupo de crédito de {s}.
+Al día (no vencido)
+Antigüedad de saldos
+Cheques por cobrar ({s})
+Cheques posfechados por cobrar
+Cuando registres una compra en
+Falta el anticipo de {s}
+Hola, te escribe {s}. Te contamos que tenemos pendiente {s} contigo. Te confirmamos la fecha de pago. ¡Gracias!
+Las cuentas por pagar las ven el dueño y los vendedores.
+Le debes {s} a
+Lo que les debes a tus proveedores{s}.
+No les debes nada a tus proveedores.
+Pasa el cupo
+Por pagar
+Por pagar · TuPlanner
+Por proveedor
+Próximos pagos
+Ten la plata en la cuenta para el día en que el proveedor puede cobrarlos.
+Todos (también compras generales)
+Total que debes
+Vence esta semana ({s})
+Ver solo un evento
+sin fecha
+vence en {s} días
+vence mañana
+· próximo pago {s}
+, hasta el {s}.
+Aquí verás tu cotización y tu contrato cuando estén listos.
+Carga tu lista de invitados: cada uno recibe su invitación con QR para confirmar y entrar el día del evento.
+Cargar mi lista de invitados
+Comparte este enlace con la familia que no puede asistir para que vea el evento desde cualquier lugar.
+Copiar
+Cotización N.º {s}
+Cotizado: la fecha se asegura con el pago de la reserva
+Cuando pagues, sube aquí la foto o captura del comprobante.
+Es un depósito aparte, que se devuelve después del evento si no hay daños.
+Escríbele a {s}{s}.
+Estamos preparando tu propuesta
+Este evento no se llegó a contratar.
+Evento realizado
+Fecha separada
+Foto o captura del comprobante
+Garantía
+Hola, soy {s} ({s} · {s}). Te escribo desde mi portal del evento.
+Listo para que lo firmes desde tu celular
+Logo de {s}
+Máximo {s}.
+No se encontró ese recibo.
+No se pudo validar
+Pagar con tarjeta
+Por aceptar
+Por transferencia o DeUna
+Retenido por daños
+Sin contratar
+Tu contrato todavía no está firmado.
+Tu plan de pagos aparece aquí cuando aceptes la cotización.
+Tu próximo pago es
+Ver en vivo
+Ver y aceptar
+o llama al {s}
+{s} Si crees que es un error, escríbele a {s}.
+¡Hoy es el gran día!
+· ¡Gracias, tu evento está pagado por completo!
+¿Cuánto pagaste? ($)
+¿Cuánto quieres pagar? ($)
+¿Cómo pagaste?
+💳 Con tarjeta de crédito o débito
+🔴 Transmisión en vivo
+Cambios guardados. {s} ya tiene tus respuestas actualizadas.
+El formulario se abre cuando tu fecha queda separada (al pagar la reserva). Ahí podrás contarnos la música, la decoración, el menú y cada detalle.
+El formulario todavía no está disponible para tu evento.
+Guardado
+Guardar y avisar
+La página caducó. Recárgala para seguir.
+Si cambias algo, se actualiza solo.
+Tus respuestas quedaron guardadas ({s} de {s}).
+¡Gracias! Enviamos tus respuestas a {s}. Puedes volver y cambiar algo hasta el {s}.
+✅ Enviaste tus respuestas el {s}. {s}
+(en tu plan de pagos: «{s}»)
+Aprox.
+Cancelaste el pedido.
+Ej.: la hora extra es para seguir bailando hasta las 3:00
+Horas
+Para mis {s} invitados
+Personas
+Revisar y enviar
+Se sumaron
+Total aprox.
+Total aproximado:
+a tu evento{s}.
+¡Listo! Enviamos tu pedido a {s}. Te avisaremos cuando lo revisen; aquí verás la respuesta.
+¿Algo que debamos saber?
+¿Cancelar este pedido?
+El cliente empezó su lista de invitados
+El evento ya pasó. Puedes ver tu lista, pero ya no cambiarla.
+El evento ya pasó: la lista ya no se puede cambiar.
+Este enlace no es válido o ya no está activo. Pide uno nuevo al lugar del evento.
+Este evento todavía no tiene plano del salón.
+Al terminar vuelves a tu portal y el pago se suma solo.
+Cargando la cajita de pago…
+Pagar con tarjeta · {s}
+Pago con tarjeta: {s}
+Volver · prefiero transferencia o DeUna
+¡Recibimos tu comprobante! {s} lo revisará y, cuando lo confirme, se sumará a tus pagos.
+(obligatorio si no puedes)
+(si subes PDF o foto)
+Avisamos que no puedes con la orden {s}.
+Confirmaste la orden {s}. ¡Gracias!
+Confirmo la orden
+Ej.: confirmado, llego a las 15:00
+Factura recibida para la orden {s}. ¡Gracias!
+Hola {s}, soy {s} (proveedor) para {s}.
+Listo, avisamos que llegaste a las {s}.{s}
+Lo que te toca en el cronograma
+No se encontró esa orden.
+No tienes eventos con nosotros por ahora. Cuando te contraten, aparecerán aquí.
+Número de factura
+Tienes {s} {s} de compra por confirmar.
+XML de la factura electrónica, PDF o foto
+Ya llegué
+¡A tiempo!
+¡Gracias! Confirmaste que vas a {s}.
+· pago hasta el {s}
+órdenes
+✓ Llegaste a las {s}{s}.
+(opcional: aseguradora, número…)
+({s} de {s} a tiempo)
+Agrégala
+Banco
+Bitácora
+Cambiar el enlace
+Compra
+Comprado este año
+Comprobante
+Crédito
+Cuenta
+Cupo
+Cédula
+Cómo cumple
+Cómo se calcula el puntaje
+Documentos
+El enlace actual dejará de servir. ¿Crear uno nuevo?
+Enviar por WhatsApp
+Eventos donde trabajó
+Foto o PDF
+Gastos anotados con este proveedor
+Guardar documento
+Historial de precios
+Hola {s}, te escribe {s}. Este es tu enlace para ver tus eventos con nosotros, confirmar órdenes, subir tus facturas y ver tus pagos. Guárdalo, es solo tuyo: {s}
+Inactivo
+Incidencias
+Le debes
+Le debes {s}: pasaste su cupo de crédito de {s}.
+Listo: el enlace anterior ya no sirve. Envíale el nuevo al proveedor.
+Los que se registraron como gasto del evento (aparte de las compras).
+No pide
+No se encontró ese proveedor.
+Pagado (total)
+Para transferirle
+Partes de la ficha
+Precios
+Preferido
+Sin confirmar
+Sin cuenta de banco.
+Sin datos de contacto
+Sin datos suficientes:
+Sin documentos. Sube su RUC, permisos (sanitario/ARCSA si es de comida), póliza de seguro o contrato, con la fecha en que vencen: te avisamos 30 días antes.
+Sin eventos próximos.
+Sin fecha de vencimiento
+Sin límite
+Sin pagos todavía.
+Sin problemas registrados con este proveedor. 👍
+Solo el dueño o un vendedor cambian el enlace del portal.
+Te avisaremos 30 días antes de que venza.
+Todavía no ha trabajado en un evento contigo.
+Todavía no hay movimientos.
+Todavía no le has comprado nada.
+Todavía sin puntaje: califícalo en el día del evento → Proveedores, después de cada evento.
+Todo lo que le compraste, con la fecha y el precio unitario. La flecha compara con la compra anterior del mismo ítem.
+Todo lo que pasó con {s}: compras, facturas, pagos, documentos, llegadas, calificaciones e incidencias.
+Tolerancia
+Un documento
+Un enlace solo para {s}, sin contraseña: ve sus eventos con la dirección y la hora de llegada, confirma las órdenes de compra, sube sus facturas, ve sus pagos y marca "Ya llegué" el día del evento.
+Ver documentos
+Ver {s}
+Vigente
+a tiempo
+el puntaje se muestra desde {s} eventos trabajados y lleva {s}.
+para pagarle por transferencia.
+{s} · subido el {s}
+· cheque para el {s}
+· llegó {s}
+· nivel limitado por una incidencia grave
+· {s} próximos
+¿Quitar este documento?
+¿Qué documento es?
+📄 {s} vencido{s} o por vencer: {s}.
+Tu usuario no puede ver este archivo.
+(como sale en la factura)
+(precios, qué incluye…)
+Agrega a los que trabajan contigo seguido (DJ, fotógrafo, florería). Los que trae el cliente se anotan directo en cada evento.
+Agregó el proveedor {s}
+Cupo de crédito
+DJ Fiesta Total
+DJ, fotógrafos, florerías, catering y más: lo que les compras, lo que les debes, sus documentos y cómo cumplen.
+Desmárcalo si ya no trabajas con este proveedor.
+Días de crédito
+Ficha
+Le debes {s}
+Listo, {s} está en tus proveedores. Sube sus documentos o hazle una compra desde su ficha.
+Nombre o empresa
+Número de cuenta
+Persona de contacto
+RUC o cédula
+RUC, cuenta del banco y crédito
+Ranking de proveedores
+Sale con ★ y primero cuando eliges a quién comprar.
+Tipo de cuenta
+Titular de la cuenta
+Todavía no tienes proveedores.
+Tus proveedores
+Vista de proveedores
+{s} Se califica en el día del evento → Proveedores, después del evento.
+{s} doc. por vencer
+· comprado este año {s}
+Cerrar sesión
+Contáctanos para contratar
+Cuando la cuenta vuelva a estar activa, entras aquí mismo con tu correo y tu contraseña.
+El acceso de demostración de esta cuenta terminó.
+Eliges tu plan y tus módulos y sigues justo donde lo dejaste.
+Escribir a Tukán por WhatsApp (+{s})
+Escríbenos para reactivarla.
+Esta cuenta está pausada temporalmente.
+Esta cuenta ya no está activa.
+Hola, mi cuenta de TuPlanner está pausada ({s}, {s}). ¿Me ayudan a reactivarla?
+Hola, {s} de TuPlanner ({s}, {s}) y quiero contratar un plan.
+Mientras está pausada no puedes trabajar en TuPlanner y tus páginas públicas dicen "temporalmente no disponible".
+Motivo:
+Pídele al dueño del negocio que renueve el plan.
+Si quieres volver, escríbenos y la reactivamos con todos tus datos.
+Todo está guardado:
+Tu acceso terminó
+Tu cuenta está cerrada
+Tu cuenta está pausada
+Tu cuenta · TuPlanner
+Tu demo terminó
+Tu demo terminó — contáctanos para contratar
+Tu plan estaba pagado hasta el {s}. Renuévalo y sigues donde lo dejaste.
+Tu plan estuvo activo hasta el {s}.
+Tu plan venció
+Ver mi plan y pedir cotización
+mi cuenta está pausada
+terminó mi demo
+venció mi plan
+{s} eventos ({s} próximos), {s} clientes, cotizaciones, contratos y pagos. Nada se borra.
+Entraron {s} · lleva {s} de {s}
+Este enlace de la puerta no es válido o el evento fue cancelado.
+Me equivoqué: restar 1
+Puerta
+Se restó 1 ingreso.
+Ya entró completo
+Últimos que entraron
+(hasta cuántos minutos tarde todavía cuenta "a tiempo")
+. Pon 0 en lo que no quieras tomar en cuenta.
+Aquí decides qué pesa más.
+Así quedarían tus proveedores con lo que estás probando (todavía no se guardó).
+Así se calcula hoy
+Aunque sume muchos puntos, no sale como el mejor.
+Cada local mide a sus proveedores a su manera. {s}
+Cambia los valores y mira aquí, antes de guardar, cómo quedarían 3 de tus proveedores.
+Cambiar el cálculo
+Con menos eventos que ese mínimo sale "Sin datos suficientes". 0 = siempre que haya algo medido.
+Con una incidencia grave, el nivel tiene un tope
+Configuración propia
+Cómo se calcula el puntaje · TuPlanner
+El nivel no pasa de
+Empieza en 100 y cada problema reportado le resta.
+La parte de incidencias empieza en 100 y cada problema le resta estos puntos (nunca baja de 0).
+La vista previa se actualiza sola,
+Las estrellas que le pones después del evento.
+Listo: el puntaje de tus proveedores ya se calcula así ({s}{s}).
+Listo: volviste a los valores recomendados.
+Los pesos deben sumar
+Menos que "Regular" sale como
+Minutos de tolerancia
+Mostrar el puntaje desde
+Niveles
+No cambiaste nada.
+Periodo
+Qué se evalúa
+Ranking
+Si crees que algo debería pesar distinto, coméntalo con el dueño: él lo cambia aquí mismo.
+Si cumplió con lo que se le pidió (con observaciones cuenta la mitad).
+Si llega a la hora pactada y empieza a tiempo lo que le toca en el cronograma.
+Solo el dueño o un administrador cambia cómo se calcula el puntaje.
+Ver cómo quedaría
+Volver a los valores recomendados
+Ya tenías los valores recomendados.
+abajo, junto a Guardar
+¿Cuánto pesa cada cosa?
+¿Volver a los valores recomendados? Se reemplaza tu configuración.
+Los recibos de pago los ven el dueño, los vendedores y el usuario de consulta.
+Entrar
+Gracias, {s}. La demo de
+Hola, quiero una demo de TuPlanner{s}.
+La demo dura {s} días.
+No se pudo enviar el pedido.
+Prueba TuPlanner {s} días: la clave te llega al correo
+Revisa los datos marcados: todos son obligatorios.
+Todos los planes traen la base: {s}…
+Volver a Entrar
+dura {s} días y la clave va a
+los datos y te armamos la demo con datos de ejemplo.
+¡Listo! Estamos preparando tu demo: toma entre 5 y 10 minutos aproximadamente. Cuando esté lista te llega al correo tu clave, el manual y la guía de primeros pasos. Revisa también la carpeta de spam.
+¡Recibimos tu pedido!
+¿No te llegó? Escríbenos por WhatsApp
+¿Ya tienes cuenta?
+% sábados
+Archivos del periodo elegido. Se abren directo en Excel o Google Sheets, con tildes y columnas en su lugar.
+Cobrado
+Cobrado en el periodo
+Cobrado por mes
+Comisiones
+Comisión
+Comisión de vendedores
+Conversión
+Conversión · {s} de {s} consultas
+Costo estimado de la cotización
+Cómo te pagaron ({s} pagos)
+De las consultas que llegaron en el periodo, cuántas se vendieron. Sirve para saber qué red social y qué tipo de evento te traen clientes de verdad.
+De los eventos que se hacen en el periodo: lo cobrado sin IVA, menos los gastos y las compras a proveedores del evento, y lo pagado al personal. Si todavía no registraste gastos ni compras, usamos el costo estimado de la cotización (marcado con *).
+Descargar clientes para Excel
+Descargar cuotas para Excel
+Descargar eventos para Excel
+Descargar gastos para Excel
+Descargar pagos para Excel
+Descargar para Excel
+Descargas
+Desde
+Embudo
+Embudo de ventas y conversión
+Eventos que se hacen en el periodo
+Fechas
+Fechas vendidas (separadas o confirmadas) desde hoy hasta el {s}. Los sábados son los días que más se venden.
+Ganancia
+Ganancia por evento
+Gastos generales del negocio en el periodo (luz, agua, arriendo…):
+Gastos y compras
+Ir a
+Ir a Cobros
+Lo que falta pagar de los eventos vendidos (a hoy).
+Los reportes de ventas y cobros no están disponibles para el coordinador.
+Margen
+Metas
+No hay eventos vendidos en este periodo.
+No hubo cobros en este periodo.
+No hubo ventas en este periodo.
+No llegaron consultas en este periodo.
+No se perdió ninguna consulta. 🎉
+No tienes comisión configurada.
+Ocupación
+Ocupación de los próximos 12 meses
+Origen
+Pagos de eventos confirmados (sin contar garantías).
+Perdidos
+Periodo del reporte
+Ponerla en Configuración → Reglas
+Por cómo llegaron
+Por qué se pierden
+Por tipo de evento
+Por vendedor
+Precio promedio por invitado
+Reportes
+Satisfacción
+Sin IVA
+Sin datos en este periodo.
+Sábados
+Sábados vendidos (próximos 12 meses)
+Sábados vendidos por mes
+Ticket promedio por evento
+Todas las pendientes y pagadas
+Total a pagar en comisiones
+Total por cobrar
+Un evento se cuenta como vendido el día que se separó (pagó la reserva) o se confirmó.
+Valen
+Vendido (con IVA)
+Vendido sin IVA
+Vendidos
+Ventas
+Ventas por mes
+Ver los {s} eventos vendidos
+Y {s} más en Cobros.
+Ya vencido
+de conversión · {s} vendidos, {s} perdidos, {s} todavía abiertos {s}
+{s} % sobre lo vendido sin IVA en el periodo (por fecha de venta). El dueño no lleva comisión.
+· Ganancia después de gastos generales:
+A quién llamar, escribir o recibir. Nada se queda sin respuesta.
+Agéndalas desde cada evento, en la parte de Seguimiento.
+Atrasadas
+Consultas sin atender
+De quién
+Fechas retenidas que vencen
+Hecha
+N.º {s} · {s} · enviada el {s} ·
+Ninguna vence en los próximos 3 días.
+Ninguna. ¡Bien!
+No hay cotizaciones esperando respuesta.
+Nueva fecha y hora
+Para hoy
+Preguntar
+Preguntaron por una fecha y nadie les escribió en los últimos 3 días (ni hay algo agendado).
+Próximos 7 días
+Reagendado.
+Reagendar
+Recordar
+Si no pagan la reserva, la fecha se libera. Recuérdales o extiende la retención desde el evento.
+Solo lo mío
+Te escribimos por tu consulta para el {s}. ¿Seguimos con tu evento?
+Te guardamos el {s} hasta el {s}. Para asegurarla, solo falta el pago de la reserva.
+Todo el equipo
+Tu usuario solo puede ver el seguimiento.
+Vence el
+Venció el
+Visitas y degustaciones de la semana
+Ya pasó la fecha: hazlas primero.
+llegó el {s}
+{s}{s} · evento {s} · {s}
+¡Todo al día! No hay llamadas ni visitas pendientes para esta semana.
+· desde tu página
+¿Pudiste revisar la cotización para tu evento del {s}? Cualquier duda, aquí estamos.
+último contacto {s}
+Cuéntanos qué te imaginas: horario, menú, decoración…
+Cómo llegar
+Hola, vi su página y quiero información para un evento.
+No llenar
+Esta página no está disponible
+Avisaste que no puedes ir.
+El evento es de {s} a {s}.
+Escribir al coordinador
+Este enlace no es válido. Pide uno nuevo a quien te contrató.
+Hola {s}, soy {s} ({s}) para {s}.
+Hola, soy {s} del personal.
+Listo, avisamos que no puedes ir a {s}.
+No tienes eventos asignados por ahora. Cuando te asignen uno, aparecerá aquí.
+Ya no puedo ir
+¡Gracias! Confirmaste para {s}.
+¡HOY!
+✓ Confirmaste que vas.
+Factura electrónica · {s}
+Solo el dueño o un administrador conecta TuFactura.
+🧾 Factura electrónica
+: el certificado del servidor no es válido para {s}. Pruebe con el servidor {s}.
+Contraseña
+Contraseña: {s}
+Correo de prueba: ENVIADO a {s}
+Correo de prueba: ERROR - {s}
+El correo de Tukán no está configurado (falta {s}). En el servidor: bash /var/www/tukan-central/deploy/configurar_correo.sh
+El correo del destinatario no es válido.
+El correo para responder (Reply-To) no es válido.
+Enlace
+Entrar a su demo
+Enviado el {s}.
+Este es un correo de prueba. Si lo está leyendo, el correo de Tukán funciona.
+Le recomendamos
+Le recomendamos cambiar la contraseña la primera vez que entre.
+Prueba del correo de Tukán Software
+Su demo de {s} está lista
+Su demo de {s}{s} ya está lista. Estos son sus datos de entrada:
+Su demo termina el
+Su demo termina el {s}.
+Usuario
+cambiar la contraseña
+la primera vez que entre.
+miércoles
+sábado
+¿Dudas? Escríbanos:
+En este momento no pudimos procesar {s} automáticamente; puede hacerlo a mano{s}.
+Escriba su pregunta con un poco más de detalle, por ejemplo: «¿Cómo registro un pago?».
+Esto dice el manual de {s}:
+No encontramos eso en el manual de {s}. Por favor, {s} y le ayudamos.
+Si necesita más ayuda, {s}.
+aquí: {s}
+en esta misma pantalla
+escríbanos por WhatsApp 098 366 2181
+sí
+(con este entra)
+(el plan Completo no tiene límite de usuarios).
+(para enviarle el acceso)
+(tú)
+, los usuarios y el dinero.
+. Envíasela ahora; cuando entre, el sistema le pedirá cambiarla.
+Acceso de {s}
+Administradores: {s} de {s}
+Agregar a alguien
+Contraseña nueva creada. La anterior ya no sirve.
+Contraseña nueva de {s}
+Contraseña temporal:
+Copiar el mensaje
+Desactiva a alguien que ya no lo use o
+Desactiva a alguien que ya no lo use.
+El dueño y hasta {s} administradores manejan todo. Los administradores no cuentan en el límite de usuarios de tu plan.
+El sistema crea una contraseña temporal y te la muestra para que se la envíes.
+Entró por última vez el {s}
+Hola {s}, ya tienes acceso a TuPlanner de {s}. Entra aquí: {s} Correo: {s} Contraseña temporal: {s} Cuando entres, cámbiala en Mi cuenta.
+Las personas de tu equipo que entran a TuPlanner, cada una con su correo y su contraseña.
+Listo: cambió lo que puede hacer en el sistema.
+Llevas {s} de {s}.
+Nueva contraseña
+Qué hace {s}
+Se muestra
+Solo el dueño o un administrador puede crear y cambiar usuarios.
+Todavía no ha entrado
+Todavía puedes agregar administradores: no cuentan en el plan.
+Tu plan {s} permite {s} usuarios activos y ya los tienes.
+Usuario activado: ya puede entrar.
+Usuario desactivado: ya no puede entrar. Sus datos y lo que hizo se guardan.
+Usuarios
+cambia de plan en Mi plan
+solo esta vez
+y los usuarios.
+ya puede entrar. Envíale su contraseña temporal (se muestra una sola vez).
+{s} Ya tienes {s}.
+{s} {s} activos del plan ·
+· con contraseña temporal
+¿Crear una contraseña nueva para {s}? La anterior deja de funcionar.
+¿Desactivar a {s}? Ya no podrá entrar. Lo que hizo se guarda.
+¿Qué va a hacer?
+. Ya no tiene validez.
+Comprueba que un contrato de TuPlanner es auténtico y que nadie cambió su texto.
+El contrato existe, pero su texto fue cambiado después de prepararlo.
+El texto NO coincide
+El texto está íntegro, pero el cliente aún no lo ha firmado.
+El texto está íntegro: no fue cambiado desde que se preparó.
+Fecha de la firma
+Firmado por
+La huella es un "resumen" único del texto. Si alguien cambia una sola letra del contrato, la huella deja de coincidir.
+Local
+No confíes en este documento
+No, el texto fue cambiado
+Sí, el texto no fue cambiado
+anuló
+{s} auténtico y firmado
+{s} auténtico, sin firmar todavía
+{s} · cédula/RUC {s}
+Íntegro
+(está debajo del QR)
+Emitida por
+No encontramos una orden con el código {s}. Puede que no sea auténtica.
+Ojo: esta orden fue cancelada.
+Revisa que una orden de compra sea auténtica.
+Verificar orden de compra
+Verificar orden de compra · TuPlanner
+✓ Esta orden de compra es auténtica.
+Empezó: {s}
+Enlace no válido
+Este enlace del cronograma no es válido o el evento fue cancelado.
+Otra persona acaba de actualizar el cronograma. Revisa antes de tocar otra vez.
+Pasado por {s} min
+Planificado {s} · empezó
+Se deshizo el último paso.
+Terminar el evento
+Todavía no hay cronograma para este evento. Pídele al lugar que lo arme en TuPlanner.
+Todos los momentos del cronograma se cumplieron.
+¡Cronograma terminado!
+¡Terminado!
+¿Deshacer el último paso?
+Arco de ceremonia
+Asesoría por horas
+Auto clásico para los novios
+Base dorada para centro de mesa
+Camino de mesa de yute
+Candelabro de 5 brazos
+Capilla del Valle
+Capilla y jardín de ejemplo para la ceremonia y el cóctel.
+Con chofer, 3 horas
+Con prueba previa
+Coordinación del día del evento
+Diseño personalizado con sobre
+Escribe el nombre de tu negocio de eventos (ej. Ana Pérez Wedding Planner).
+Flores naturales de temporada
+Hacienda La Herradura
+Hacienda de ejemplo con salón cubierto, pista de baile y tarima. Cámbiala por los lugares donde trabajas.
+Maquillaje y peinado de la novia
+Organización integral
+Organización integral de boda
+Para quien ya tiene proveedores: tomamos el control 1 mes antes y el día del evento
+Planificación completa, coordinación del día, ramo y auto de los novios. El banquete y el lugar se cotizan aparte.
+Planificación desde el primer día: presupuesto, proveedores, diseño, cronograma y coordinación del evento
+Ramo de novia
+Reunión para armar el presupuesto, elegir proveedores o el diseño
+Valle de los Chillos (ejemplo)
+Vía a Tumbaco, km 5 (ejemplo)
+• Precios en dólares, válidos hasta la fecha indicada. • La fecha se separa con el pago de la reserva; sin pago, la fecha no queda asegurada. • Los proveedores que el cliente contrata directo se pagan aparte, según cada contrato. • El número final de invitados se confirma 15 días antes del evento. • El saldo se cancela hasta 15 días antes del evento.
+El texto del anexo fue alterado. Pide al negocio que lo revise.
+Este anexo ya no se puede firmar: su contrato fue reemplazado. Pide al negocio el contrato nuevo.
+TuPlanner tareas: no se pudo marcar realizado el evento {s}: {s}
+· negocios {s} · cotizaciones vencidas {s} · fechas liberadas {s} · avisos de cobro {s} · revisar precio {s} · eventos en 7 dias {s} · realizados {s} (garantias {s}) · reportes {s} · seguimientos {s}{s}{s}{s}
+↩️ Devuelve la garantía de {s}: el negocio tiene {s} del cliente. Revisa si hubo daños y registra la devolución en la pestaña Pagos del evento.
+· pagos a proveedores {s} · documentos por vencer {s} · proveedores sin confirmar {s}
+El token de Payphone parece incompleto. Cópialo otra vez completo, sin lugares.
+Elige cómo cobras tus honorarios.
+Revisa tus lugares y precios
+el máximo de eventos por día
+el porcentaje de tus honorarios
+la comisión de proveedores (%)
+Dirección del negocio
+El texto del contrato fue alterado. Pide al negocio un contrato nuevo.
+Nombre comercial del negocio
+RUC del negocio
+Escribe la descripción.
+Flores
+Invitaciones y recuerdos
+Maquillaje y peinado
+Organización (honorarios)
+Pastel y postres
+Vestido y traje
+El formulario se cerró el {s}. Si necesitas cambiar algo, escríbele al negocio.
+Para coordinar la llegada de los invitados al lugar.
+Religiosa Civil Simbólica No habrá ceremonia en el negocio
+Esa fecha está cerrada para todo el negocio{s}. Elige otra fecha o abre ese día en Lugares.
+Otra persona acaba de separar ese lugar en ese horario. Revisa el calendario.
+Pagó la reserva: la fecha y el lugar quedan bloqueados.
+Uno de los lugares no existe.
+Visita al negocio
+{s} ya está separado ese día por {s} ({s}, {s} a {s}). Elige otra fecha, otra hora u otro lugar.
+Ese pedido ya fue respondido por el negocio o no existe.
+Por ahora el negocio no recibe pedidos en línea. Escríbele por WhatsApp.
+Ya tienes {s} pedidos esperando respuesta. Espera a que el negocio los revise o cancela uno.
+el negocio
+Esa foto la subió tu organizador: solo él la puede borrar.
+Estilo del evento: {s}{s}
+No se encontró la foto.
+Ya hay {s} fotos. Borra las que ya no van.
+Ya subiste {s} fotos. Borra alguna para subir otra.
+sin temática
+Todo el negocio
+Comisiones de proveedores
+Ideas e inspiración
+Lista de tareas por meses para ti y para tu cliente (lista típica de boda, quince años y más), con "Tu planificación" en el portal del cliente.
+Lo que cada proveedor te debe de comisión, lo cobrado por periodo y el recordatorio por WhatsApp.
+Lugares (quintas, haciendas, iglesias), espacios y catálogo de servicios con precios
+Organización del evento
+Partidas por proveedor (quién paga, estimado y contratado), pagos directos del cliente a proveedores, tus honorarios fijos o por porcentaje y el dinero del evento.
+Planificación
+Presupuesto por proveedor
+Próximamente. TuFactura (facturación electrónica del SRI): cada pago del evento saldrá como factura electrónica autorizada por el SRI, a nombre de tu cliente, con un toque o sola al registrarlo, y le llegará por correo con el PDF y el XML.
+Tablero de fotos tuyo y de tu cliente (me encanta / no va), temática y paleta de colores; el cliente sube sus fotos desde su portal.
+(el valor ya es el total, sin IVA)
+(sin IVA).
+(valores sin IVA)
+Hola, soy {s} (TuPlanner). Quiero pasar al plan {s} pagando por transferencia. Me faltan {s}{s} (hasta el {s}). Valor del cambio: {s}{s}
+Los valores no llevan IVA (venta al exterior): lo que ves es lo que pagas, y la factura te llega al correo.
+Los valores son sin IVA: el IVA se suma al pagar y la factura te llega al correo.
+Venta al exterior: los precios no llevan IVA.
+con IVA
+con IVA.
+TuPlanner Payphone: confirmación falló (HTTP {s})
+Alemania
+Austria
+Bélgica
+Corea del Sur
+Dinamarca
+Escribe el pasaporte o la identificación del exterior (5 a 20 letras y números).
+Finlandia
+Grecia
+Haití
+Irlanda
+Japón
+La cédula debe tener 10 dígitos o el RUC 13. Si es del exterior, elige su país.
+Noruega
+Países Bajos
+Polonia
+Rusia
+Suecia
+Suiza
+Turquía
+Ucrania
+Comprobantes en revisión por el negocio: {s} por {s} (no se suman hasta que se confirmen).
+En manos del negocio
+Escribe el nombre de tu negocio de eventos.
+El máximo de lugares debe ser 1 o más (vacío = sin límite).
+12 meses antes o más
+Armar el plano de mesas
+Armar el tablero de ideas: temática y colores
+Auto de los novios
+Banquete
+Banquete o bocaditos
+Bar y bebidas
+Borró el pago directo de {s} dólares · {s}
+Cerrar cuentas con proveedores
+Comisión cobrada borrada · {s}
+Comisión cobrada: {s} dólares · {s}{s}
+Confirmar horarios con todos los proveedores
+Confirmar la lista final de invitados
+Contratar DJ y hora loca
+Contratar banquete y degustación
+Contratar comida y bebidas
+Contratar decoración y flores
+Contratar decoración y mesa de dulces
+Contratar el banquete y agendar la degustación
+Contratar fotografía y video
+Contratar música (DJ, orquesta o banda)
+Contratar música, foto y decoración
+Contratar transporte de los novios
+Cronograma del día (vals, cambio de zapatos, brindis)
+Cronograma del día y confirmación de proveedores
+Cronograma minuto a minuto del día
+DJ, hora loca y coreografía
+DJ, orquesta o banda
+Decoración y ambientación
+Decoración y temática
+Definir presupuesto total y lista de invitados preliminar
+Definir presupuesto, fecha e invitados
+Definir presupuesto, temática e invitados
+Degustación del menú
+Descartado
+Después del evento
+Devolver lo alquilado y cerrar cuentas con proveedores
+Diseñar y pedir las invitaciones
+El cliente le paga directo
+El porcentaje debe ser entre 1 y 100.
+El último mes
+Elegir el vestido
+Elegir el vestido de novia
+Elegir la corte de honor y empezar ensayos de coreografía
+Elegir padrinos y damas
+Elegir y separar el lugar de la recepción
+Elige para quién es la tarea.
+Elige quién le paga al proveedor.
+Ensayo de la ceremonia
+Ensayo general del vals
+Entregar las invitaciones
+Entregar recuerdos, detalles y documentos al organizador
+Enviar "reserva la fecha" (save the date)
+Es más de lo que falta cobrar ({s} dólares).
+Es más de lo que falta pagarle ({s} dólares). Revisa el valor o cambia el precio contratado.
+Esa tarea la marca tu organizador.
+Escribe cuánto se pagó.
+Escribe cuánto te pagó el proveedor.
+Escribe el presupuesto total del cliente.
+Escribe qué es (ej. "Fotografía y video").
+Ese pago lo anotó tu organizador: pídele que lo corrija.
+Esta partida está descartada.
+Esta partida no tiene comisión (o todavía no está contratada).
+Esta partida va en el contrato del organizador: se paga en "Tus pagos".
+Esta partida ya tiene pagos directos del cliente. Bórralos antes de pasarla a "Va en nuestro contrato".
+Este evento ya tiene partidas. Agrega o cambia una por una.
+Este evento ya tiene {s} partidas.
+Este evento ya tiene {s} tareas. Borra las que ya no sirven.
+Flores y ramo
+Honorarios a la cotización: {s} dólares
+Idea
+Iglesia o ceremonia civil
+Imprevistos
+La comisión no puede pasar del 100 %.
+La fecha del pago no puede ser futura.
+Los honorarios deben ser mayores que 0. Revisa las partidas del presupuesto.
+Lugar de la fiesta
+Lugar de la recepción
+Misa de acción de gracias
+No se encontró la partida.
+Organización y coordinación integral del evento
+Organización y coordinación integral del evento ({s} % del presupuesto)
+Pagar saldos pendientes a proveedores
+Pago directo a proveedor: {s} dólares · {s}{s}
+Pastel y mesa de dulces
+Pastel y mesa de postres
+Pedir el pastel y la mesa de postres
+Porcentaje del presupuesto
+Presupuesto repartido: {s} dólares en {s} partidas
+Presupuesto: borró «{s}»
+Presupuesto: cambió «{s}»{s}
+Presupuesto: nueva partida «{s}» ({s} dólares)
+Primera prueba del vestido y del traje
+Prueba de maquillaje y peinado
+Reservar iglesia o ceremonia civil
+Reservar la misa de acción de gracias
+Revisa el presupuesto.
+Revisa la fecha de pago al proveedor.
+Revisa la fecha del pago.
+Revisa la fecha.
+Separar el lugar
+Separar el lugar de la fiesta
+Tarea nueva ({s}): {s}
+Tiene pagos anotados. Márcala como "Descartado" o borra primero sus pagos.
+Trámites del registro civil y de la iglesia
+Va en nuestro contrato
+Vestido de novia y traje
+Vestido y cambio de zapatos
+Ya cobraste comisión de esta partida. Márcala como "Descartado".
+el porcentaje de comisión
+el precio contratado
+el valor de la comisión
+lo estimado
+Última prueba del vestido
+Elige una distribución de tus lugares.
+Este lugar ya tiene {s} distribuciones. Borra una que ya no uses.
+No se encontró el lugar.
+Solo se pueden copiar las distribuciones de los lugares.
+Banco General Rumiñahui
+Banco de Loja
+Banco del Austro
+Banco del Pacífico
+Cooperativa 29 de Octubre
+Cooperativa Jardín Azuayo
+Cooperativa Policía Nacional
+Produbanco
+Registrado por
+TuPlanner Telegram: {s} falló (HTTP {s})
+, con un toque o sola al cobrar. Le llegará al cliente por correo con el PDF y el XML.
+Cada cobro de {s} podrá salir como
+Podrás empezar en
+TukanFactura: falta la llave del programa para cifrar las claves.
+el salvador
+nueva zelanda
+🧾 Factura electrónica del SRI con TuFactura · Próximamente
+Consulta desde la página web. Lugar preferido: {s}
+Debes tener al menos un lugar activo.
+El enlace del mapa debe empezar con https:// (cópialo de Google Maps).
+Escribe el nombre del lugar (ej. Hacienda La Herradura, Iglesia de Guápulo).
+Tu plan permite hasta {s} {s}. Desactiva uno o cambia de plan en Mi plan (el plan Completo no tiene límite de lugares).
+Ya tienes un lugar llamado "{s}".
+{s} tiene {s} {s} a futuro. Cámbialos de lugar antes de desactivarlo.
+Bodas, quince años y eventos
+Tu acceso
+Tu plan
+⚠️ {s} venció el {s}.
+Ideas
+(Ecuador por defecto)
+(cuando ya cerraste)
+(de tu lista)
+(la paga el proveedor)
+Agregar al presupuesto
+Ej. Fotografía y video
+El cliente la ve en su portal
+Qué incluye, horas, condiciones…
+Tu comisión (%)
+Vacío = se calcula con el %
+Vacío si todavía no
+¿Quién le paga al proveedor?
+— Sin elegir o escrito abajo —
+…o comisión fija ($)
+…o escribe el proveedor
+Aquí verás tu lista de tareas, el presupuesto por proveedor y lo que falta pagar.
+Presupuesto: {s} de {s} proveedores contratados{s}.
+Próxima reunión:
+Ver mis tareas
+foto{s} en el tablero.
+(todo el negocio)
+Crear un lugar
+Los próximos 12 sábados, lugar por espacio
+Lugares
+No tienes lugares activos.
+Toca un día para ver qué lugares están libres
+Todavía no tienes lugares activos.
+Todos los lugares
+Cédula, RUC o pasaporte
+Eventos que ya pasaron y cuya garantía sigue en manos del negocio. Devuélvela o registra lo retenido por daños.
+Cobradas
+Hola, te escribo por las comisiones pendientes: {s} Total: {s}. ¡Gracias!
+Lo que te pagan los proveedores por llevarles clientes. Se anota en cada partida del presupuesto del evento.
+No cobraste comisiones en este periodo.
+No tienes comisiones por cobrar. Se calculan cuando una partida del presupuesto queda "Contratado" con un porcentaje o valor de comisión.
+Recordarle por WhatsApp
+Sin proveedor
+Solo el dueño o un vendedor ven las comisiones.
+Te deben los proveedores
+Ya me pagó
+· cobrada el {s}
+(o identificación fiscal si el negocio es del exterior)
+Catálogo y lugares
+Comisión que pides a los proveedores (%)
+Conoce {s}, mira nuestros lugares y consulta tu fecha aquí: {s}
+Cuando creas un evento, estas tareas se copian solas con su fecha (ej. "Degustación" 60 días antes). Te avisamos cuando estén por vencer. Si un tipo de evento (ej. Boda) tiene su propia lista, se usa solo esa; "Los demás eventos" es para los tipos sin lista propia. Las tareas "para el cliente" las marca él en su portal. Cambiarlas aquí no afecta a los eventos que ya existen.
+Cuántos eventos puede atender tu equipo el mismo día. Te avisamos si te pasas y la página pública dice "sin cupo".
+Cómo cobras tus honorarios (para eventos nuevos)
+Developer
+Ej.: Organizamos bodas, quince años y eventos en Quito y los valles. Nos encargamos de todo: proveedores, presupuesto, decoración y el día del evento.
+El lugar queda ocupado desde antes (decoración, cocina). Evita que dos eventos choquen.
+En Google Maps busca tu negocio → Compartir → Copiar enlace, y pégalo aquí.
+Imprime el código QR en tus tarjetas, en la feria de bodas o en la entrada del negocio.
+Logo
+Los demás eventos
+Máximo de eventos por día
+No lo compartas en redes: quien lo tenga ve tus eventos (nombres de clientes, lugares e invitados, sin montos).
+Para quién
+Se propone en cada partida nueva del presupuesto. 0 = no cobras comisión.
+Se puede cambiar en cada evento (pestaña Planificación).
+Si el negocio es del exterior, el valor de tu plan sale sin IVA al pagar con tarjeta.
+Sobre lo que suman las partidas del presupuesto. En Ecuador suele ir del 10 % al 15 %.
+Token
+Tus honorarios si cobras por porcentaje (%)
+Tus precios, paquetes y lugares se cambian en sus propias pantallas.
+Una página con tus lugares, fotos y un formulario para que los novios consulten su fecha. Las consultas te llegan directo a TuPlanner.
+Ya revisé mis lugares y precios ✓
+¿Quién la hace?
+• Extras: Hora adicional, Hora loca: $667,00 hasta el {s}
+• Menú tres tiempos — 120 personas · $3.360,00 • Barra libre nacional (5 horas) — 120 personas · $2.160,00 • DJ con sonido e iluminación — 1 x · $650,00 • IVA 15 %: $1.125,00
+Al aceptar, el negocio prepara tu plan de pagos. La fecha queda separada cuando pagues la reserva.
+El negocio está preparando una versión nueva.
+El negocio te preparó una versión más nueva.
+Este enlace de cotización no existe o está mal copiado. Pide al negocio que te lo vuelva a enviar.
+¡Listo! Aceptaste la cotización. El negocio te escribirá para separar la fecha con la reserva.
+Solo con el alquiler del lugar; tú agregas lo demás.
+Este enlace no es válido. Revisa que esté completo o pide uno nuevo al negocio de tu evento.
+Alquiler del lugar
+Celular del contacto
+Ceremonia y recepción
+Contacto del lugar
+Crear el primer lugar
+Ej. Hacienda La Herradura, Iglesia de Guápulo
+Ej. Sra. Martha (administración)
+Ej. Vía a Tumbaco km 5
+El lugar se guardó, pero la foto no: {s}
+Nuevo lugar
+Recepción o fiesta
+Solo el dueño o un administrador puede cambiar los lugares y las fechas cerradas.
+Todavía no tienes lugares.
+data-confirmar="¿Desactivar {s}? Ya no se podrá elegir para eventos nuevos ni saldrá en tu página. Los eventos que ya tiene se mantienen."
+no tiene límite de lugares).
+¿Quitar la foto de este lugar?
+Bloquea el lugar otra vez (revisamos que siga libre).
+Libera el bloqueo del lugar (por ejemplo, si se anuló el pago).
+Listo: la fecha y el lugar quedan separados (bloqueados) para este evento.
+Mientras el otro evento tenga la fecha separada, este no se puede separar. Ofrécele otra fecha u otro lugar.
+Para el mismo cliente (por ejemplo, la fiesta de la empresa cada año). Se crea como consulta, con los mismos lugares y horario.
+¿Cancelar el evento? La fecha y el lugar quedan libres. Los pagos registrados no se borran.
+¿Separar la fecha? Hazlo solo si ya pagó la reserva: el lugar queda bloqueado para este evento.
+¿Volver a cotizado? El lugar deja de estar bloqueado y otra persona podría separarlo.
+Úsalo solo si ya pagó la reserva. Bloquea el lugar.
+Ese lugar no está libre a esa hora. Cambia la fecha, la hora o el lugar, o marca la casilla para guardarlo igual como consulta.
+(si todavía no lo eligen, déjalo sin marcar: queda "por definir")
+Agregar las quintas, haciendas o iglesias donde trabajas
+Este evento ya está {s}: si cambias la fecha, la hora o el lugar, revisamos que siga libre.
+Todavía no tienes lugares guardados.
+. Después solo el negocio puede cambiarlo.
+Se cerró para el cliente el {s}. El negocio todavía puede corregir las respuestas.
+(hasta 12 a la vez)
+(toca cada cuadro para elegir; deja en blanco los que no uses)
+Cambiar temática y colores
+Colores
+Ej. Centro de mesa así, pero en blanco
+Ej. Jardín romántico, tonos rosa antiguo y dorado
+Escribe la temática (ej. "Rústico con flores blancas y velas") y elige hasta {s} colores. El cliente los ve en su portal.
+Fotos de decoración, flores, vestido, pastel… Las ve el cliente en su portal y también puede subir las suyas y marcar ❤️ las que le encantan.
+Nota o borrar
+Paleta de colores
+Sin temática escrita
+Tablero de ideas
+Temática
+Temática y colores
+Temática y colores guardados.
+Todavía no hay fotos.
+Usar el color {s}
+del cliente
+· {s} del cliente
+Ese lugar no está libre a esa hora. Cambia la fecha, la hora o el lugar. Si igual quieres guardarlo como consulta (por ejemplo, en lista de espera), marca la casilla de abajo.
+data-confirmar="Se reemplaza el plan actual por uno nuevo. ¿Seguir?"
+(lo anotó el cliente)
+(o una versión nueva si ya fue aceptada).
+(partidas que van en tu contrato: {s})
++ Agregar partida
+Anotar comisión cobrada
+Anotar pago
+Aparece cuando el cliente acepta la cotización{s}.
+Arma las partidas típicas de {s} (lugar, banquete, foto y video, decoración…) con un estimado. Después cambias lo que quieras.
+Avance de pagos de todo el evento
+Avance de tareas
+Borrar el pago de {s}
+Borrar esta partida
+Borrar lo cobrado (si fue un error)
+Cambiar, pagos y comisión
+Cargar la lista típica de {s}
+Comisión cobrada anotada.
+Comisión cobrada borrada.
+Comisión del proveedor: {s} (cobrado {s})
+Con tu negocio (contrato)
+Costo total del evento
+Del cliente: {s} de {s} (las marca en su portal).
+Dinero del evento
+El presupuesto por proveedor no está en tu plan. Agrégalo en Mi plan.
+En la cotización
+En tu contrato
+Ese día tu equipo tiene {s}:
+Forma de cobro guardada.
+Honorarios ($, sin IVA)
+Honorarios puestos en la cotización ({s} + IVA).
+Las comisiones no están en tu plan. Agrégalas en Mi plan.
+Lista de tareas
+Listo: agregamos {s} tareas con sus fechas. Cambia o borra las que no apliquen.
+Listo: repartimos el presupuesto en {s} partidas con los porcentajes típicos. Cámbialos según lo que pida el cliente.
+N.º {s} versión {s} ({s})
+Oculta al cliente
+Paga el cliente
+Pagarle hasta el {s}
+Pago al proveedor anotado.
+Pagos del cliente a este proveedor
+Para poner los honorarios,
+Partida agregada al presupuesto.
+Planificación · TuPlanner
+Planificación · {s}
+Poner en la cotización
+Presupuesto total del cliente ($)
+Queda del presupuesto
+Repartir con los porcentajes típicos
+Se pasa del presupuesto
+Si la cotización ya tiene una línea de honorarios, se reemplaza por la nueva.
+Sin tareas. Carga la lista típica (con fechas contadas desde el día del evento) o agrega las tuyas.
+Solo el dueño o un vendedor pueden cambiar el presupuesto y los honorarios.
+Suba la foto o el PDF y le proponemos las partidas.
+Tarifa fija: escribe tu valor abajo y lo ponemos en la cotización. También puedes cargarlo como producto "Organización" en tu catálogo.
+Te pagó ($)
+Todavía no hay partidas. Anota cada cosa que hay que contratar (lugar, banquete, fotos, flores…) y quién le paga al proveedor.
+Tus comisiones
+Tus honorarios
+Va en tu contrato: el cliente te paga a ti (pestaña Pagos) y tú le pagas al proveedor en
+Ya llegaste a tu máximo de {s} por día (Configuración → Reglas).
+Ya pagado (todo)
+Ya tenías todas las tareas de la lista típica.
+comisión {s}{s}
+crea una cotización
+eventos más
+otro evento
+{s} % de todo el evento pagado. Falta {s}.
+{s} % de {s} (lo que suman las partidas) =
+{s} · cobrado {s} · por cobrar
+· la marcó el cliente
+¿Cómo cobras en este evento?
+✨ Leer cotización de proveedor
+El negocio anuló este contrato (por ejemplo, por un cambio en el evento). Pídeles el enlace del contrato nuevo.
+El negocio te avisará cuando esté listo para firmar.
+Este enlace de firma no existe o está mal copiado. Pide al negocio que te lo vuelva a enviar.
+El contrato de este anexo fue reemplazado: el contrato nuevo ya incluye los extras. Pide al negocio el enlace del contrato nuevo.
+(si todavía no lo eligen, déjelo sin marcar: queda «por definir»)
+Ese lugar no está libre a esa hora. Cambie la fecha, la hora o el lugar. Si igual quiere guardarlo como consulta (lista de espera), marque la casilla de abajo.
+Hola, quisiera que organicen nuestra boda de 150 personas el 14 de febrero, con DJ y fotógrafo. Soy Ana Pérez, 0991234567.
+Pegue el mensaje de WhatsApp del cliente y le proponemos el evento y la cotización con sus lugares, paquetes y servicios. Usted revisa y guarda.
+Sin paquete (con el precio de los lugares)
+el precio de los lugares
+Agregar a mano
+Agregar {s}
+Borrador: revise los valores antes de agregarlos. Quedan como «Pidiendo precios».
+Cotización de proveedor · TuPlanner
+De tu lista
+Ej.: es del florista, solo la decoración de la iglesia
+El archivo pesa más de 5 MB. Tome la foto otra vez o mándela más liviana.
+Elija la foto o el PDF de la cotización del proveedor.
+Estimado
+Foto o PDF de la cotización
+Hasta 5 MB. Si es un PDF de varias hojas, mejor una foto de la hoja con los valores.
+Leer la cotización
+No encontramos valores en ese documento. Revise que sea la cotización del proveedor o agregue la partida a mano.
+No se pudo subir el archivo. Intente otra vez.
+Partida agregada al presupuesto («Pidiendo precios»).
+Qué es
+Solo el dueño o un vendedor pueden cambiar el presupuesto.
+Suba la foto (o el PDF) de la cotización que le mandó el proveedor y le proponemos las partidas del presupuesto. Usted revisa y agrega.
+{s} partidas agregadas al presupuesto («Pidiendo precios»).
+— No está en mi lista —
+← Presupuesto de {s}
+TuPlanner: {s} en {s}:{s}
+Completa estos pasos y tu negocio queda listo ·
+Bodas, quince años y eventos: tareas, presupuesto, proveedores y cobros
+Decoración y menaje
+Distribución de mesas de cada lugar
+Lo que te pagan los proveedores por llevarles clientes
+Lo tuyo que llevas a los eventos: bases, velas, mantelería
+Organización total, coordinación del día…
+Quintas, haciendas, iglesias y fechas cerradas
+Tus servicios y lo que revendes
+Guardar metas del negocio
+Meta del negocio
+Metas del negocio guardadas.
+Start
+Este módulo no está activo en esta cuenta
+Este módulo no está en tu plan
+No reconocimos este pago. Si se te cobró, escríbele al negocio con la captura de Payphone para que lo revisen.
+Solo el dueño o un administrador puede cambiar las distribuciones de los lugares.
+Solo el dueño o un administrador puede crear distribuciones de los lugares.
+Consejo: arma una vez la distribución de cada lugar en
+Usar una distribución de tus lugares
+Arma una vez cómo se acomoda cada lugar (boda con mesas redondas, corporativo en escuela…) y úsalo en cada evento.
+Primero crea tus lugares en
+El negocio está preparando el cronograma (ceremonia, cóctel, entrada, vals, cena, baile…). Aparecerá aquí.
+Este enlace no es válido o ya no existe. Revisa que esté completo o pide uno nuevo al negocio donde contrataste tu evento.
+Si un comprobante no se pudo validar, revisa los datos y sube otro, o escríbele al negocio.
+✅ Recibimos tu comprobante de {s}. El negocio lo está revisando; cuando lo confirme, se suma a lo pagado.
+El negocio todavía está preparando el formulario de tu evento. Te avisaremos cuando esté listo.
+Por ahora no se pueden guardar cambios. Escríbele al negocio.
+El valor final lo confirma el negocio al aprobar tu pedido. No pagas nada todavía.
+Enviar pedido al negocio
+Enviaste varios pedidos seguidos. Espera un momento o escríbele al negocio por WhatsApp.
+Colores de tu evento
+Ej. los colores de las flores
+Elige una o varias fotos.
+Foto no encontrada.
+Fotos
+Fotos de Pinterest, Instagram o tomadas por ti: decoración, flores, vestido, pastel, invitaciones… (puedes subir hasta {s}; llevas {s}).
+Sin decidir
+Sube lo que te gusta
+Subió {s} foto{s} al tablero de ideas
+Tablero
+Temática:
+Todavía no hay fotos. ¡Sube la primera!
+¡Foto agregada! {s} ya la puede ver.
+¡{s} fotos agregadas! {s} ya las puede ver.
+· no va
+¿De qué es?
+¿Qué te gusta de esta foto?
+✕ No va
+Escribe los datos de tu tarjeta en el recuadro. El pago lo procesa Payphone de forma segura: el negocio no ve los datos de tu tarjeta.
+Este enlace no es válido o ya no existe. Pide uno nuevo al negocio donde contrataste tu evento.
+Anotar mi pago
+Con {s} (tu contrato): {s} · falta {s}.
+Costo del evento
+Directo a proveedores
+Este enlace no es válido o ya no existe. Pide uno nuevo a quien organiza tu evento.
+Esto no está disponible.
+Forma
+Incluido en tu contrato con {s}
+Le pagas directo al proveedor
+Le pagué ($)
+Listo: anotamos tu pago. {s} también lo ve.
+Lo que hace tu organizador:
+Mi planificación · TuPlanner
+Mi planificación · {s}
+Mis pagos a este proveedor{s}
+Pagar hasta el {s}
+Pago borrado.
+Por ahora el evento se pasa {s} de tu presupuesto. Conversa con tu organizador qué ajustar.
+Por ahora no se pueden guardar cambios. Escríbele a {s}.
+Próximas reuniones
+Tu organizador todavía está armando el presupuesto. Aquí verás cada proveedor, cuánto cuesta y qué falta pagar.
+Tu organizador todavía no te asignó tareas.
+Tu presupuesto
+Tus tareas
+Tus tareas hechas
+Ver mis pagos
+Ya pagado
+{s} de {s} hechas. Toca el cuadro cuando termines una.
+Este enlace no es válido. Pide uno nuevo al negocio que te contrató.
+El acceso de esta cuenta terminó. Tus datos están guardados.
+Esto lo decide el dueño del negocio.
+(ej. Ana Pérez Wedding Planner)
+Ej.: organizamos unas 4 bodas al mes y queremos llevar tareas, presupuesto y proveedores en un solo lugar.
+Nombre de tu negocio de eventos
+Por lugar
+No hay visitas al negocio, degustaciones ni reuniones agendadas para estos 7 días.
+Organizamos tu boda, tus quince años o el evento de tu empresa de principio a fin: proveedores, presupuesto, decoración y el día del evento.
+· {s} — Organización de bodas y eventos
+Puede que el enlace esté mal escrito o que el negocio ya no use esta página.
+Si te lo compartieron por WhatsApp o Instagram, pide al negocio que te envíe el enlace otra vez.
+¿Avisar que ya NO puedes ir? Le llega un aviso al negocio.
+El servidor de correo ({s}) no aceptó el ingreso: {s}.
+El servidor de correo ({s}) no aceptó {s}: {s}.
+No se encontró el servidor de correo {s} (revisa el nombre).
+No se pudo conectar con el servidor de correo {s}.{s}
+Este contrato existe y su texto está íntegro, pero el negocio lo
+y consulta con el negocio.
+"Por persona" se multiplica solo por los invitados en la cotización.
+{s} c/u · sin IVA
+(el plan Completo no tiene límite de usuarios). Todavía puedes agregar administradores: no cuentan en el plan.
+(incluidos en el precio)
+(vacío = el calculado)
+(vacío = precio del catálogo)
+(vacío = sin límite)
+({n} de {n})
+Necesita: {s}
+Automática
+Automáticas
+Bajar {s}
+Subir {s}
+{s} · ${n} por persona
+{s} · ${n} por unidad
+{s} · ${n} por hora
+Base · dueño y administradores
+Básico
+Esencial
+{s} · ${n} al mes
+{s} · vence {n}/{n}/{n}
+Calificación (estrellas) {n} (pesa {n} %)
+Puntualidad {n} (pesa {n} %)
+Cumplimiento {n} (pesa {n} %)
+Sin incidencias {n} (pesa {n} %)
+tiene una incidencia grave: nivel limitado
+Cancelar el pedido de precio
+Cancelar la compra
+Cargo · Qué puede hacer · Qué no ve
+Comparar precios: {s}
+Compra {s} creada. Envíasela al proveedor por WhatsApp o en PDF.
+Pedido de precio {s} creada. Envíasela al proveedor por WhatsApp o en PDF.
+Compra confirmada. El proveedor quedó confirmado en el día del evento.
+Comprobante confirmado: ya suma a lo pagado.
+Contraseña nueva creada. La anterior ya no funciona.
+{s} ya puede entrar. Envíale su contraseña temporal (se muestra una sola vez).
+Cortesía (sin costo)
+Cotización lista. Revisa las líneas y, cuando esté bien, envíala al cliente.
+Nueva versión lista. Revisa las líneas y, cuando esté bien, envíala al cliente.
+Demasiados intentos equivocados. Por seguridad espera {n} minutos y vuelve a intentar.
+Demasiados intentos. Espera {n} minutos y vuelve a probar.
+Descripción corta
+Documento guardado. Te avisaremos {n} días antes de que venza.
+El IVA (%) debe estar entre {n} y {n}.
+El ancho debe estar entre {n} y {n} metros.
+El código de {n} pasos no es correcto.
+Escribe también el código de {n} pasos de tu app.
+Es la que se elige sola al generar un contrato.
+Escribe un correo válido (ej. nombre@negocio.com).
+Gastos registrados + compras a proveedores + pagos al personal.
+La fecha se separa sola. Cuando lo pagado completa la reserva, el evento pasa a Separado y el espacio queda bloqueado para ese día y hora.
+La ordenanza no permite pasar de las {n}
+Listo, avisamos que llegaste a las {n}.
+Lo que les debes a tus proveedores.
+Los contratos ya generados no cambian cuando editas una plantilla. Para usar el texto nuevo en un evento, anula su contrato y genera uno nuevo.
+Marcar como hecha: {s}
+Mensajes de hoy
+Mismos permisos que el dueño: todo, incluida la configuración, los usuarios y el dinero. Llevas {n} de {n}.
+Mismos permisos que el dueño: todo, incluida la configuración, los usuarios, el plan y el dinero. No cuenta en el límite de usuarios del plan. Llevas {n} de {n}.
+No llegó a la cuenta
+Me equivoqué al registrar un pago.
+Toca Anular en ese pago y escribe el motivo. No se borra: queda en el historial para que las cuentas cuadren.
+Por WhatsApp pagas por transferencia: tu plan cambia cuando Tukán registra tu pago.
+Productos sueltos: ${n} antes de IVA. El total exacto lo ve en la cotización al guardar.
+Puedes cancelar cuando quieras, sin multas. Sigues usando todo hasta el
+Se agregaron {n} invitados.
+Se evalúa: todo el historial.
+Se reemplaza el plan actual por uno nuevo. ¿Seguir?
+Te falta responder: "{s}".
+Tiene {n} pases. ¿Cuántos entran ahora?
+Todavía no ha pagado.
+Todavía no hay metas de ventas. Ponlas en
+Todavía no hay ventas en camino.
+Todos los módulos
+Tu cuenta está activa hasta el {n}/{n}/{n}.
+Tu cuenta no está activa. Tus datos están guardados.
+Tu meta de {s}
+Tu plan {s} permite {n} espacio activo (tienes {n}). Para agregar más, desactiva uno o cambia de plan (el plan
+Tu plan {s} permite {n} espacio activo (tienes {n}). Para agregar más, desactiva uno.
+Tu plan {s} permite {n} espacios activos (tienes {n}). Para agregar más, desactiva uno o cambia de plan (el plan
+Tu plan {s} permite {n} usuarios activos y ya los tienes. Desactiva a alguien que ya no lo use o
+Tus plantillas
+Términos
+Términos y privacidad
+Usar {s}
+Usar esta plantilla por defecto
+Usar por defecto
+Vacío = precio normal.
+Varias opciones: {s}
+Video de fotos
+Última muñeca
+Cambio de zapatos
+Ramo y liga
+Visita al local con los novios
+{s} · subido por el cliente
+{s} · pagó con tarjeta
+llegada pactada {n}
+llegó {n}
+al mes
+de ${n}
+de Tukán Software.
+de conversión · {n} vendidos, {n} perdidos, {n} todavía abiertos
+de {n} evento separado o confirmado
+de {n} eventos separados o confirmados
+desde {n}/{n}/{n} · se borra el {n}/{n}/{n}
+el {n}/{n}/{n} {n}
+para ver cuánto te falta cada mes. Abajo igual puedes comparar con el año anterior.
+quince años
+vale hasta el {s}
+{n} Configuración del negocio y reglas
+{n} a {n} (del día siguiente)
+{n} activos del plan ·
+{n} compra · próximo pago {s}
+{n} compras · próximo pago {s}
+{n} de {n} pases usados
+{n} de {n} se puede vender
+{n} de {n} se pueden vender
+{n} días después
+{n} evento próximo
+{n} eventos próximos
+{n} mesas · {n} de {n} puestos ocupados.
+{n} módulos
+{n} módulos · precio por cotización
+{n} sentados · {n} de pie
+{n} evento · último {s}
+{n} eventos · último {s}
+{n} próximos
+firmado el {n}/{n}/{n} por {s}
+activo hasta el {n}/{n}/{n}.
+{n} ítems
+¿Algo urgente o que no funciona? Escríbanos a
+¿Anular el contrato N.º {n}? Su enlace de firma deja de funcionar.
+¿Anular este pago? Úsalo solo si se registró por error.
+¿Aprobar estos extras? Se crea una versión nueva de la cotización aceptada y se suma una cuota al plan de pagos. Un pedido aprobado no se puede deshacer.
+¿Borrar la plantilla «{s}»? Los contratos ya hechos no cambian.
+¿Desactivar {s}? Ya no se podrá elegir para eventos nuevos ni saldrá en tu página. Los eventos que ya tiene se mantienen.
+¿Quitar «{s}» del formulario de este evento?
+¿Reemplazar el texto de «{s}» por el de fábrica? Se pierden tus cambios en esta plantilla.
+✅ Enviaste tus respuestas el {s}.
+📄 Un documento vencido o por vencer: {s} (venció el {s}).
+{s} (venció el {s})
+¿En qué le ayudamos?
+Lo que respondió la Ayuda
+(la ve el cliente en Mi plan: sin precios)
+Invitado agregado: {s}.
+Incidencia «{s}»: pasó a resuelta, descuento ${n}, resolución: {s}
+La suscripción con tarjeta queda en ${n} + IVA cada mes desde el próximo cobro. Por los días que faltan se cobra aparte ${n} con IVA: toca «Pagar ahora» en «Pagar con tarjeta».
+Pagas solo la diferencia por los días que te faltan. Tu fecha de vencimiento no cambia; en la renovación pagas el plan Completo.
+La base de TuPlanner + {n} módulos que tú eliges.
+Antes de seguir, lee y acepta
+Leí y acepto los términos y la política de privacidad
+por ${n} más tendría el Completo
+por ${n}, vence el {s}
+por ${n},
+Del {n}/{n}/{n} al {n}/{n}/{n}
+… y {s} más.
+(y {s} más)
++{s} más
+(para el {s})
+{s} · de {s} a {s}{s}
+{s} · del {s} al {s}
+Más {s}
+"Va en nuestro contrato" = tú lo revendes y lo cobras en tu cotización.
+${n} (presupuesto del cliente)
+Al abrirla, cada invitado ve la fecha, la hora y el mapa, confirma cuántos van y recibe su código QR para la entrada.
+Aparece cuando el cliente acepta la cotización.
+Cada persona de tu equipo entra con su propio correo y su contraseña. Lo que ve en el menú depende de su rol y de los módulos que tienes.
+El cliente abre este enlace en su celular: ve la cotización con tu logo, la descarga en PDF y la acepta con su nombre.
+Elegido · incluido en el plan
+En este momento no pudimos procesar el texto automáticamente; puede hacerlo a mano aquí:
+En este momento no pudimos procesar la foto automáticamente; puede hacerlo a mano aquí:
+Estamos avisando al sistema de pagos: si pagabas con tarjeta, el cobro automático se cancela en unos minutos. No hace falta que vuelvas a tocar nada. Tus datos se guardan por si vuelves.
+La pregunta debe tener entre {n} y {n} letras.
+Pediste cancelar tu plan el {n}/{n}/{n}.
+Plan ${n} + tus módulos extra ${n} =
+Plan Básico
+Plan Básico · ${n}
+Plan Salón
+Plan Salón · ${n}
+Plan Salón:
+Sin choquesSi el lugar ya está separado a esa hora, TuPlanner te avisa. Puedes cambiar la fecha, la hora o el lugar, o guardarlo igual como consulta en lista de espera (no se podrá separar mientras el otro evento tenga la fecha).
+Suba una foto (JPG, PNG o WEBP) o un PDF.
+Toma una captura de pantalla o guarda esta página.
+Tu plan Básico permite {n} lugar activo (tienes {n}). Para agregar más, desactiva uno o cambia de plan (el plan
+Tu plan Básico permite {n} lugar activo (tienes {n}). Para agregar más, desactiva uno.
+Tu plan Planner permite {n} lugares activos (tienes {n}). Para agregar más, desactiva uno o cambia de plan (el plan
+Tu plan Salón permite {n} lugares activos (tienes {n}). Para agregar más, desactiva uno o cambia de plan (el plan
+Tus clientes pagan desde su portalCon el portal del cliente, tus datos de transferencia y DeUna salen en su enlace, y el cliente sube la foto de su comprobante. Con Cobros en línea (Payphone) también paga con tarjeta y el pago se registra solo.
+con todo. Se cambia en «Plan» (con suscripción con tarjeta, el Completo se cobra desde el próximo cobro).
+hechas. Presupuesto: {n} de {n} proveedores contratados, falta pagar ${n}.
+y el plan Completo cuesta ${n} con todos los módulos y el Asistente IA: sugiérele pasarse al Completo. Se cambia en «Plan» (con suscripción con tarjeta, el Completo se cobra desde el próximo cobro).
+{n} Tu equipo y sus permisos
+{n} fotos en el tablero. Temática:
+{n} sentados · {n} de pie · ${n}
+{n}/{n}/{n} a las {n}
+{n}/{n}/{n} a las {n} Desde la IP {n}
+· {n} ítems
+¿Hora de la ceremonia?
+¿Quieren lluvia de pétalos?
+¿Traen su propio licor?
+✓ Se usó el micrófono del negocio
+Contrato firmado electrónicamente por el cliente
+Decoración ({n})
+Foto y video ({n})
+Invitaciones y recuerdos ({n})
+Maquillaje y peinado ({n})
+Menú y comida ({n})
+Música y sonido ({n})
+Organización (honorarios) ({n})
+Pastel y postres ({n})
+Vestido y traje ({n})
+Transmisión en vivo ({n})

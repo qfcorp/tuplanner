@@ -50,11 +50,13 @@ No se pudo guardar. Revisa tu conexión.
 Nombre (opcional)
 Nombre de la mesa
 Nos queda un solo cupo para ese día. Escríbenos pronto para separarlo.
+Ocultar
 Ojo: {n} invitados superan la capacidad de {c} {t} de lo que elegiste. Agrega otro lugar o revisa el número.
 Pedir información para esta fecha
 Plano
 Plano del salón:
 Poner
+Procesando…
 Prueba con otra fecha o escríbenos: te ayudamos a encontrar un día libre.
 Puestos
 Quedan pocos cupos
@@ -84,6 +86,7 @@ Ubicar todas
 Un plano puede tener hasta {n} elementos.
 Vacía
 Ver
+Ya entró completo
 de pie
 dijo que no venía
 entraron {n}
