@@ -5362,6 +5362,7 @@ return array (
   '¿Quitar a {s} de la lista?' => 'Remove {s} from the list?',
   '¿Quitar el logo?' => 'Remove the logo?',
   '¿Quitar este documento?' => 'Remove this document?',
+  '¿Quitar la conexión con TuFactura? Las facturas hechas siguen en TuFactura.' => 'Remove the connection with TuFactura? Invoices already issued stay in TuFactura.',
   '¿Quitar la foto de este lugar?' => 'Remove this venue\'s photo?',
   '¿Quitar «{s}» de la cotización?' => 'Remove «{s}» from the quote?',
   '¿Quitar «{s}» del cronograma?' => 'Remove "{s}" from the timeline?',

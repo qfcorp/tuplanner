@@ -56,7 +56,6 @@ Pedir información para esta fecha
 Plano
 Plano del salón:
 Poner
-Procesando…
 Prueba con otra fecha o escríbenos: te ayudamos a encontrar un día libre.
 Puestos
 Quedan pocos cupos

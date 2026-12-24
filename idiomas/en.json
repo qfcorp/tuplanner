@@ -5533,5 +5533,6 @@
 "Organización (honorarios) ({n})": "Organization (fees) ({n})",
 "Pastel y postres ({n})": "Cake and desserts ({n})",
 "Vestido y traje ({n})": "Dress and suit ({n})",
-"Transmisión en vivo ({n})": "Live stream ({n})"
+"Transmisión en vivo ({n})": "Live stream ({n})",
+"¿Quitar la conexión con TuFactura? Las facturas hechas siguen en TuFactura.": "Remove the connection with TuFactura? Invoices already issued stay in TuFactura."
 }

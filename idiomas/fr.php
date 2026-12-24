@@ -663,6 +663,7 @@ return array (
   '¿Quieres cambiar algo? Escríbele al negocio.' => 'Vous voulez changer quelque chose ? Écrivez à l\'entreprise.',
   '¿Quieres sumar algo más? Elige y envía tu pedido: {s} lo revisa y, si lo aprueba, se suma a tu plan de pagos.' => 'Vous voulez ajouter quelque chose ? Choisissez et envoyez votre demande : {s} l\'examine et, si elle est approuvée, elle s\'ajoute à votre échéancier.',
   '¿Quitar a {s} de la lista?' => 'Retirer {s} de la liste ?',
+  '¿Quitar la conexión con TuFactura? Las facturas hechas siguen en TuFactura.' => 'Supprimer la connexion avec TuFactura ? Les factures déjà émises restent dans TuFactura.',
   '¿Quitar «{s}» de la cotización?' => 'Retirer « {s} » du devis ?',
   '¿Qué módulos te interesan?' => 'Quels modules vous intéressent ?',
   '¿Qué necesitas?' => 'De quoi avez-vous besoin ?',

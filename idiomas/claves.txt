@@ -563,3 +563,4 @@ Enlaces cortos para WhatsApp, redes y códigos QR con el acortador de Tukán; ta
 Esta herramienta todavía no está lista. Intente más tarde.
 🔒 Este módulo está apagado para tu negocio
 No cuesta. Si lo quieres de nuevo, pídele a Tukán que lo encienda.
+¿Quitar la conexión con TuFactura? Las facturas hechas siguen en TuFactura.
